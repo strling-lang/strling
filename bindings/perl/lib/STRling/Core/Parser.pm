@@ -1,169 +1,209 @@
-package STRling::Core::Parser;
+package STRling::Core::parser;
 
 # ABSTRACT: STRling Parser - Recursive Descent Parser for STRling DSL
 
 =head1 NAME
 
-STRling::Core::Parser - Recursive Descent Parser for STRling DSL
+STRling::Core::parser - Recursive Descent Parser for STRling DSL
 
 =head1 DESCRIPTION
 
 This module implements a hand-rolled recursive-descent parser that transforms
 STRling pattern syntax into Abstract Syntax Tree (AST) nodes. The parser handles:
+  - Alternation and sequencing
+  - Character classes and ranges
+  - Quantifiers (greedy, lazy, possessive)
+  - Groups (capturing, non-capturing, named, atomic)
+  - Lookarounds (lookahead and lookbehind, positive and negative)
+  - Anchors and special escapes
+  - Extended/free-spacing mode with comments
 
-=over 4
-
-=item * Alternation and sequencing
-
-=item * Character classes and ranges
-
-=item * Quantifiers (greedy, lazy, possessive)
-
-=item * Groups (capturing, non-capturing, named, atomic)
-
-=item * Lookarounds (lookahead and lookbehind, positive and negative)
-
-=item * Anchors and special escapes
-
-=item * Extended/free-spacing mode with comments
-
-=back
-
-The parser produces AST nodes that can be compiled to IR and ultimately emitted
-as target-specific regex patterns. It includes comprehensive error handling with
-position tracking for helpful diagnostics.
+The parser produces AST nodes (defined in nodes.pm) that can be compiled
+to IR and ultimately emitted as target-specific regex patterns. It includes
+comprehensive error handling with position tracking for helpful diagnostics.
 
 =cut
 
 use strict;
 use warnings;
-use Exporter 'import';
 
 our $VERSION = '3.0.0';
-our @EXPORT_OK = qw(parse);
+
+use Exporter 'import';
+our @EXPORT_OK = qw(parse parse_to_artifact);
 
 use STRling::Core::Nodes;
 use STRling::Core::Errors;
+use STRling::Core::HintEngine qw(get_hint);
 
-# ---- Parser ----
+# ---------------- Lexer helpers ----------------
 
-=head1 FUNCTIONS
-
-=head2 parse
-
-Parse a STRling pattern into an AST.
-
-    my ($flags, $ast) = parse($pattern);
-
-Returns a tuple of (Flags object, AST root node).
-
-Raises STRlingParseError if parsing fails.
-
-=cut
-
-sub parse {
-    my ($src) = @_;
+package STRling::Core::parser::Cursor {
+    use Moo;
     
-    my $parser = STRling::Core::Parser::Internal->new($src);
-    my $flags = $parser->{flags};
-    my $ast = $parser->parse_pattern();
+    has 'text' => (
+        is => 'rw',
+        default => sub { '' },
+    );
     
-    return ($flags, $ast);
+    has 'i' => (
+        is => 'rw',
+        default => sub { 0 },
+    );
+    
+    has 'extended_mode' => (
+        is => 'rw',
+        default => sub { 0 },
+    );
+    
+    has 'in_class' => (
+        is => 'rw',
+        default => sub { 0 },
+    );
+    
+    sub eof {
+        my ($self) = @_;
+        return $self->i >= length($self->text);
+    }
+    
+    sub peek {
+        my ($self, $n) = @_;
+        $n //= 0;
+        my $j = $self->i + $n;
+        return '' if $j >= length($self->text);
+        return substr($self->text, $j, 1);
+    }
+    
+    sub take {
+        my ($self) = @_;
+        return '' if $self->eof();
+        my $ch = substr($self->text, $self->i, 1);
+        $self->i($self->i + 1);
+        return $ch;
+    }
+    
+    sub match {
+        my ($self, $s) = @_;
+        my $len = length($s);
+        if (substr($self->text, $self->i, $len) eq $s) {
+            $self->i($self->i + $len);
+            return 1;
+        }
+        return 0;
+    }
+    
+    sub skip_ws_and_comments {
+        my ($self) = @_;
+        return if !$self->extended_mode || $self->in_class > 0;
+        
+        # In free-spacing mode, ignore spaces/tabs/newlines and #-to-EOL comments
+        while (!$self->eof()) {
+            my $ch = $self->peek();
+            if ($ch =~ /[ \t\r\n]/) {
+                $self->i($self->i + 1);
+                next;
+            }
+            if ($ch eq '#') {
+                # skip comment to end of line
+                while (!$self->eof() && $self->peek() !~ /[\r\n]/) {
+                    $self->i($self->i + 1);
+                }
+                next;
+            }
+            last;
+        }
+    }
 }
 
-# ---- Internal Parser Implementation ----
+# ---------------- Parser ----------------
 
-package STRling::Core::Parser::Internal {
-    use STRling::Core::Errors;
-    use STRling::Core::Nodes;
+package STRling::Core::parser::Parser {
+    use Moo;
     
-    sub new {
-        my ($class, $text) = @_;
+    has '_original_text' => (
+        is => 'ro',
+        required => 1,
+    );
+    
+    has 'flags' => (
+        is => 'rw',
+    );
+    
+    has 'src' => (
+        is => 'rw',
+    );
+    
+    has 'cur' => (
+        is => 'rw',
+    );
+    
+    has '_cap_count' => (
+        is => 'rw',
+        default => sub { 0 },
+    );
+    
+    has '_cap_names' => (
+        is => 'rw',
+        default => sub { {} },
+    );
+    
+    has 'CONTROL_ESCAPES' => (
+        is => 'ro',
+        default => sub {
+            {
+                'n' => "\n",
+                'r' => "\r",
+                't' => "\t",
+                'f' => "\f",
+                'v' => "\x{0b}",
+            }
+        },
+    );
+    
+    sub BUILD {
+        my ($self) = @_;
         
-        my $self = bless {
-            original_text => $text,
-            cap_count => 0,
-            cap_names => {},
-        }, $class;
-        
-        # Parse directives and get flags/source
-        my ($flags, $src) = $self->_parse_directives($text);
-        $self->{flags} = $flags;
-        $self->{src} = $src;
-        $self->{pos} = 0;
-        $self->{extended_mode} = $flags->extended;
-        $self->{in_class} = 0;
-        
-        return $self;
+        # Extract directives first
+        my ($flags, $src) = $self->_parse_directives($self->_original_text);
+        $self->flags($flags);
+        $self->src($src);
+        $self->cur(STRling::Core::parser::Cursor->new(
+            text => $src,
+            i => 0,
+            extended_mode => $flags->extended,
+            in_class => 0,
+        ));
     }
     
     sub _raise_error {
         my ($self, $message, $pos) = @_;
-        $pos //= $self->{pos};
         
-        my $hint = $self->_get_hint($message, $self->{src}, $pos);
-        
+        # Raise a STRlingParseError with an instructional hint
+        my $hint = STRling::Core::HintEngine::get_hint($message, $self->src, $pos);
         die STRling::Core::Errors::STRlingParseError->new(
             message => $message,
-            pos => $pos,
-            text => $self->{src},
-            hint => $hint,
+            pos     => $pos,
+            text    => $self->src,
+            hint    => $hint,
         );
     }
     
-    sub _get_hint {
-        my ($self, $message, $text, $pos) = @_;
-        
-        # Simplified hint engine - returns context-aware hints
-        if ($message =~ /Unmatched '\)'/) {
-            return "Did you mean to escape it as '\\)'? Or is there a missing '(' earlier in the pattern?";
-        }
-        elsif ($message =~ /Unterminated group/) {
-            return "Every group opened with '(' must be closed with ')'. Add a matching ')' at the end of the group.";
-        }
-        elsif ($message =~ /Alternation lacks left-hand side/) {
-            return "The '|' operator requires an expression on the left side. Either add an expression before '|' or remove the leading '|'.";
-        }
-        elsif ($message =~ /Alternation lacks right-hand side/) {
-            return "The '|' operator requires an expression on the right side. Either add an expression after '|' or remove the trailing '|'.";
-        }
-        elsif ($message =~ /Unterminated character class/) {
-            return "Character classes opened with '[' must be closed with ']'. Add a matching ']' at the end of the character class.";
-        }
-        elsif ($message =~ /Cannot quantify anchor/) {
-            return "Anchors like ^, \$, \\b, and \\B match positions, not characters, and cannot be repeated with quantifiers like *, +, or ?.";
-        }
-        elsif ($message =~ /Invalid \\xHH escape/) {
-            return "Hexadecimal escapes must have exactly 2 hexadecimal digits (0-9, a-f, A-F). Example: \\x41 for 'A'.";
-        }
-        elsif ($message =~ /Backreference to undefined group/) {
-            return "Backreferences like \\1 or \\k<name> must refer to previously captured groups. STRling does not support forward references.";
-        }
-        elsif ($message =~ /Duplicate group name/) {
-            return "Each named capturing group must have a unique name. Choose a different name for this group.";
-        }
-        elsif ($message =~ /Inline modifiers/) {
-            return "STRling uses the %flags directive instead of inline modifiers like (?i). Add '%flags i' at the start of your pattern.";
-        }
-        elsif ($message =~ /Unterminated \\p\{/) {
-            return "Unicode property escapes use the syntax \\p{Property} and must be closed with '}'. Example: \\p{Letter}.";
-        }
-        elsif ($message =~ /Incomplete quantifier/) {
-            return "Brace quantifiers like {2,5} must be closed with '}'. Add the closing brace.";
-        }
-        
-        return undef;
-    }
+    # -- Directives --
     
     sub _parse_directives {
         my ($self, $text) = @_;
         
         my $flags = STRling::Core::Nodes::Flags->new();
-        my @lines = split /\n/, $text, -1;
+        my @lines = split /(\r?\n)/, $text, -1;
         my @pattern_lines;
         my $in_pattern = 0;
+        my $line_num = 0;
         
-        for my $line (@lines) {
+        for (my $i = 0; $i < @lines; $i += 2) {
+            my $line = $lines[$i];
+            my $eol = $lines[$i + 1] || '';
+            $line_num++;
+            
             my $stripped = $line;
             $stripped =~ s/^\s+|\s+$//g;
             
@@ -172,571 +212,867 @@ package STRling::Core::Parser::Internal {
                 next;
             }
             
-            # Process %flags directive
-            if (!$in_pattern && $line =~ /%flags/) {
+            # Process directives only before pattern content
+            if (!$in_pattern && $stripped =~ /^%flags/) {
                 my $idx = index($line, '%flags');
                 my $after = substr($line, $idx + length('%flags'));
                 
-                # Extract flag letters
-                $after =~ s/[,\[\]\s]+/ /g;
-                my $letters = lc($after);
-                $letters =~ s/^\s+|\s+$//g;
-                
-                # Validate flags
-                my %valid_flags = (i => 1, m => 1, s => 1, u => 1, x => 1);
-                for my $ch (split //, $letters) {
-                    next if $ch eq ' ';
-                    if (!$valid_flags{$ch}) {
-                        my $pos = 0;
-                        for (my $i = 0; $i < scalar(@lines); $i++) {
-                            $pos += length($lines[$i]) + 1 if $i < $#lines;
-                        }
-                        die STRling::Core::Errors::STRlingParseError->new(
-                            message => "Invalid flag '$ch'",
-                            pos => $pos + $idx,
-                            text => $text,
-                            hint => "Valid flags are: i (ignoreCase), m (multiline), s (dotAll), u (unicode), x (extended/free-spacing).",
-                        );
-                    }
+                # Scan the remainder to separate the flags token from any
+                # inline pattern content
+                my $j = 0;
+                while ($j < length($after) && $after =~ /^.{$j}[ ,\t\[\]imsuxIMSUX]/) {
+                    $j++;
                 }
                 
-                # Apply flags
-                $flags = STRling::Core::Nodes::Flags->from_letters($letters);
+                my $flags_token = substr($after, 0, $j);
+                my $remainder = substr($after, $j);
+                
+                # Normalize separators and whitespace to single spaces
+                my $letters = $flags_token;
+                $letters =~ s/[,\[\]\s]+/ /g;
+                $letters =~ s/^\s+|\s+$//g;
+                $letters = lc($letters);
+                
+                my %valid_flags = map { $_ => 1 } qw(i m s u x);
+                
+                # If no valid flag letters were found but something remains on
+                # the same line, treat the first non-space char as an
+                # invalid-flag error
+                $letters =~ s/ //g;
+                if ($letters eq '') {
+                    $remainder =~ s/^\s+//;
+                    if ($remainder ne '') {
+                        my $ch = substr($remainder, 0, 1);
+                        my $leading_ws = length($after) - length($after =~ s/^\s+//r) - length($remainder);
+                        my $pos_before = 0;
+                        for (my $k = 0; $k < $line_num - 1; $k++) {
+                            $pos_before += length($lines[$k * 2]) + length($lines[$k * 2 + 1] || '');
+                        }
+                        my $pos = $pos_before + $idx + $j + $leading_ws;
+                        my $hint = STRling::Core::HintEngine::get_hint("Invalid flag '$ch'", $text, $pos);
+                        die STRling::Core::Errors::STRlingParseError->new(
+                            message => "Invalid flag '$ch'",
+                            pos     => $pos,
+                            text    => $text,
+                            hint    => $hint,
+                        );
+                    }
+                } else {
+                    # Validate and accept the flags we found
+                    for my $ch (split //, $letters) {
+                        if ($ch && !$valid_flags{$ch}) {
+                            my $pos_before = 0;
+                            for (my $k = 0; $k < $line_num - 1; $k++) {
+                                $pos_before += length($lines[$k * 2]) + length($lines[$k * 2 + 1] || '');
+                            }
+                            my $pos = $pos_before + $idx;
+                            my $hint = STRling::Core::HintEngine::get_hint("Invalid flag '$ch'", $text, $pos);
+                            die STRling::Core::Errors::STRlingParseError->new(
+                                message => "Invalid flag '$ch'",
+                                pos     => $pos,
+                                text    => $text,
+                                hint    => $hint,
+                            );
+                        }
+                    }
+                    $flags = STRling::Core::Nodes::Flags->from_letters($letters);
+                    
+                    # If remainder contains pattern content on the same line,
+                    # treat it as the start of the pattern
+                    $remainder =~ s/^\s+//;
+                    if ($remainder ne '') {
+                        $in_pattern = 1;
+                        push @pattern_lines, $remainder . $eol;
+                    }
+                }
                 next;
             }
             
-            # Check for misplaced directive
-            if ($line =~ /%flags/ && $in_pattern) {
-                die STRling::Core::Errors::STRlingParseError->new(
-                    message => "Directive after pattern content",
-                    pos => length(join("\n", @pattern_lines)),
-                    text => $text,
-                    hint => "Directives like %flags must appear at the start of the pattern, before any regex content.",
-                );
+            if (!$in_pattern && $stripped =~ /^%/) {
+                next;
             }
             
             # This is pattern content
+            # Check if %flags appears anywhere in this line (would be misplaced)
+            if (index($line, '%flags') >= 0) {
+                my $pos_before = 0;
+                for (my $k = 0; $k < $line_num - 1; $k++) {
+                    $pos_before += length($lines[$k * 2]) + length($lines[$k * 2 + 1] || '');
+                }
+                my $pos = $pos_before + index($line, '%flags');
+                my $hint = STRling::Core::HintEngine::get_hint("Directive after pattern content", $text, $pos);
+                die STRling::Core::Errors::STRlingParseError->new(
+                    message => "Directive after pattern content",
+                    pos     => $pos,
+                    text    => $text,
+                    hint    => $hint,
+                );
+            }
+            
+            # All other lines are pattern content
             $in_pattern = 1;
-            push @pattern_lines, $line;
+            push @pattern_lines, $line . $eol;
         }
         
-        my $pattern = join("\n", @pattern_lines);
+        # Join all pattern lines
+        my $pattern = join('', @pattern_lines);
+        
         return ($flags, $pattern);
     }
     
-    sub _eof {
-        my ($self) = @_;
-        return $self->{pos} >= length($self->{src});
-    }
-    
-    sub _peek {
-        my ($self, $n) = @_;
-        $n //= 0;
-        my $j = $self->{pos} + $n;
-        return '' if $j >= length($self->{src});
-        return substr($self->{src}, $j, 1);
-    }
-    
-    sub _take {
-        my ($self) = @_;
-        return '' if $self->_eof();
-        my $ch = substr($self->{src}, $self->{pos}, 1);
-        $self->{pos}++;
-        return $ch;
-    }
-    
-    sub parse_pattern {
+    sub parse {
         my ($self) = @_;
         
-        $self->_skip_ws_and_comments();
+        # Parse the entire STRling pattern into an AST
+        my $node = $self->parse_alt();
+        $self->cur->skip_ws_and_comments();
         
-        if ($self->_eof()) {
-            return STRling::Core::Nodes::Lit->new(value => '');
-        }
-        
-        my $node = $self->_parse_alt();
-        
-        $self->_skip_ws_and_comments();
-        
-        if (!$self->_eof()) {
-            $self->_raise_error("Unexpected trailing input");
+        if (!$self->cur->eof()) {
+            # If there's an unmatched closing parenthesis at top-level
+            if ($self->cur->peek() eq ')') {
+                die STRling::Core::Errors::STRlingParseError->new(
+                    message => "Unmatched ')'",
+                    pos     => $self->cur->i,
+                    text    => $self->src,
+                    hint    => "This ')' character does not have a matching opening '('. Did you mean to escape it with '\\)'?",
+                );
+            }
+            if ($self->cur->peek() eq '|') {
+                # Alternation must have a right-hand side
+                $self->_raise_error("Alternation lacks right-hand side", $self->cur->i);
+            } else {
+                $self->_raise_error("Unexpected trailing input", $self->cur->i);
+            }
         }
         
         return $node;
     }
     
-    sub _skip_ws_and_comments {
-        my ($self) = @_;
-        return if !$self->{extended_mode} || $self->{in_class} > 0;
-        
-        while (!$self->_eof()) {
-            my $ch = $self->_peek();
-            if ($ch =~ /[ \t\r\n]/) {
-                $self->{pos}++;
-                next;
-            }
-            if ($ch eq '#') {
-                # Skip comment to end of line
-                while (!$self->_eof() && $self->_peek() !~ /[\r\n]/) {
-                    $self->{pos}++;
-                }
-                next;
-            }
-            last;
-        }
-    }
-    
-    sub _parse_alt {
+    # alt := seq ('|' seq)+ | seq
+    sub parse_alt {
         my ($self) = @_;
         
-        my @branches;
-        
-        # Check for leading |
-        if ($self->_peek() eq '|') {
-            $self->_raise_error("Alternation lacks left-hand side");
+        # Check if the pattern starts with a pipe (no left-hand side)
+        $self->cur->skip_ws_and_comments();
+        if ($self->cur->peek() eq '|') {
+            $self->_raise_error("Alternation lacks left-hand side", $self->cur->i);
         }
         
-        push @branches, $self->_parse_seq();
+        my @branches = ($self->parse_seq());
+        $self->cur->skip_ws_and_comments();
         
-        while ($self->_peek() eq '|') {
-            $self->{pos}++; # consume |
-            $self->_skip_ws_and_comments();
+        while ($self->cur->peek() eq '|') {
+            my $pipe_pos = $self->cur->i;
+            $self->cur->take();
+            $self->cur->skip_ws_and_comments();
             
-            # Check for trailing |
-            if ($self->_eof() || $self->_peek() eq ')') {
-                $self->_raise_error("Alternation lacks right-hand side");
+            # Check if the pipe is followed by end-of-input (no right-hand side)
+            if ($self->cur->peek() eq '') {
+                $self->_raise_error("Alternation lacks right-hand side", $pipe_pos);
             }
             
-            push @branches, $self->_parse_seq();
+            # Check if the pipe is followed by another pipe (empty branch)
+            if ($self->cur->peek() eq '|') {
+                $self->_raise_error("Empty alternation branch", $pipe_pos);
+            }
+            
+            push @branches, $self->parse_seq();
+            $self->cur->skip_ws_and_comments();
         }
         
-        return @branches == 1 ? $branches[0] : STRling::Core::Nodes::Alt->new(branches => \@branches);
+        if (@branches == 1) {
+            return $branches[0];
+        }
+        
+        return STRling::Core::Nodes::Alt->new(branches => \@branches);
     }
     
-    sub _parse_seq {
+    # seq := { term }
+    sub parse_seq {
         my ($self) = @_;
         
         my @parts;
+        my $prev_had_failed_quant = 0;
         
-        while (!$self->_eof()) {
-            $self->_skip_ws_and_comments();
-            my $ch = $self->_peek();
+        while (1) {
+            $self->cur->skip_ws_and_comments();
+            my $ch = $self->cur->peek();
             
-            last if $ch eq '|' || $ch eq ')' || $ch eq '';
+            # Invalid quantifier at start of sequence/group (no previous atom)
+            if ($ch ne '' && $ch =~ /[*+?{]/ && @parts == 0) {
+                $self->_raise_error("Invalid quantifier '$ch'", $self->cur->i);
+            }
             
-            my $atom = $self->_parse_atom();
-            my $quantified = $self->_parse_quant_if_any($atom);
-            push @parts, $quantified;
+            # Stop parsing sequence if we hit end, closing paren, or alternation pipe
+            last if $ch eq '' || $ch =~ /[)|]/;
+            
+            # Parse the fundamental unit (literal, class, group, escape, etc.)
+            my $atom = $self->parse_atom();
+            
+            # Parse any quantifier (*, +, ?, {m,n}) that might follow the atom
+            my ($quantified_atom, $had_failed_quant_parse) = $self->parse_quant_if_any($atom);
+            
+            # Coalesce adjacent Lit nodes
+            my $should_coalesce = (
+                ref($quantified_atom) eq 'STRling::Core::Nodes::Lit'
+                && @parts > 0
+                && ref($parts[-1]) eq 'STRling::Core::Nodes::Lit'
+                && !$self->cur->extended_mode
+                && !$prev_had_failed_quant
+            );
+            
+            if ($should_coalesce) {
+                $parts[-1] = STRling::Core::Nodes::Lit->new(
+                    value => $parts[-1]->value . $quantified_atom->value
+                );
+            } else {
+                push @parts, $quantified_atom;
+            }
+            
+            $prev_had_failed_quant = $had_failed_quant_parse;
         }
         
-        return STRling::Core::Nodes::Lit->new(value => '') if @parts == 0;
-        return $parts[0] if @parts == 1;
+        # If the sequence ended up being just one atom, return it directly
+        if (@parts == 1) {
+            return $parts[0];
+        }
+        
+        # Otherwise, return a Sequence node containing all parts
         return STRling::Core::Nodes::Seq->new(parts => \@parts);
     }
     
-    sub _parse_atom {
+    sub parse_quant_if_any {
+        my ($self, $child) = @_;
+        
+        my $cur = $self->cur;
+        my $ch = $cur->peek();
+        
+        my ($min_val, $max_val, $mode) = (undef, undef, 'Greedy');
+        my $had_failed_quant_parse = 0;
+        
+        if ($ch eq '*') {
+            ($min_val, $max_val) = (0, 'Inf');
+            $cur->take();
+        } elsif ($ch eq '+') {
+            ($min_val, $max_val) = (1, 'Inf');
+            $cur->take();
+        } elsif ($ch eq '?') {
+            ($min_val, $max_val) = (0, 1);
+            $cur->take();
+        } elsif ($ch eq '{') {
+            my $save = $cur->i;
+            my ($m, $n, $parsed_mode) = $self->parse_brace_quant();
+            if (defined $m) {
+                ($min_val, $max_val, $mode) = ($m, $n, $parsed_mode);
+            } else {
+                $had_failed_quant_parse = 1;
+                $cur->i($save);  # Backtrack
+            }
+        }
+        
+        # If we didn't parse a quantifier, we're done
+        if (!defined $min_val) {
+            return ($child, $had_failed_quant_parse);
+        }
+        
+        # Semantic validation: Cannot quantify anchors
+        if (ref($child) eq 'STRling::Core::Nodes::Anchor') {
+            $self->_raise_error("Cannot quantify anchor", $cur->i);
+        }
+        
+        # Now check for lazy/possessive modifiers
+        my $nxt = $cur->peek();
+        if ($nxt eq '?') {
+            $mode = 'Lazy';
+            $cur->take();
+        } elsif ($nxt eq '+') {
+            $mode = 'Possessive';
+            $cur->take();
+        }
+        
+        return (
+            STRling::Core::Nodes::Quant->new(
+                child => $child,
+                min   => $min_val,
+                max   => $max_val,
+                mode  => $mode,
+            ),
+            $had_failed_quant_parse
+        );
+    }
+    
+    sub parse_brace_quant {
         my ($self) = @_;
         
-        $self->_skip_ws_and_comments();
-        my $ch = $self->_peek();
+        my $cur = $self->cur;
+        return (undef, undef, 'Greedy') unless $cur->match('{');
         
-        if ($ch eq '^') {
-            $self->{pos}++;
-            return STRling::Core::Nodes::Anchor->new(at => 'Start');
+        my $quant_start = $cur->i - 1;
+        my $m = $self->_read_int_optional();
+        
+        if (!defined $m) {
+            # No leading digits - check if this looks like invalid content
+            my $j = 0;
+            my $content = '';
+            while (1) {
+                my $ch = $cur->peek($j);
+                last if $ch eq '' || $ch eq '}' || $ch =~ /[\r\n]/;
+                $content .= $ch;
+                $j++;
+            }
+            
+            if ($cur->peek($j) eq '}') {
+                # If content has chars other than digits or commas, reject
+                if ($content =~ /[^0-9,]/) {
+                    $self->_raise_error(
+                        "Brace quantifier: Invalid brace quantifier content",
+                        $quant_start
+                    );
+                }
+            }
+            
+            # Otherwise, it's not a quantifier - treat as literal and backtrack
+            return (undef, undef, 'Greedy');
         }
-        elsif ($ch eq '$') {
-            $self->{pos}++;
-            return STRling::Core::Nodes::Anchor->new(at => 'End');
-        }
-        elsif ($ch eq '.') {
-            $self->{pos}++;
-            return STRling::Core::Nodes::Dot->new();
-        }
-        elsif ($ch eq '\\') {
-            return $self->_parse_escape_atom();
-        }
-        elsif ($ch eq '(') {
-            return $self->_parse_group_or_look();
-        }
-        elsif ($ch eq '[') {
-            return $self->_parse_char_class();
-        }
-        elsif ($ch =~ /[)\]\|*+?{]/) {
-            $self->_raise_error("Unexpected token '$ch'");
-        }
-        else {
-            return $self->_take_literal_char();
+        
+        # We have at least one digit
+        if ($cur->peek() eq ',') {
+            $cur->take();
+            my $n = $self->_read_int_optional();
+            
+            if (!defined $n) {
+                # {m,} format
+                if ($cur->match('}')) {
+                    return ($m, 'Inf', 'Greedy');
+                } else {
+                    $self->_raise_error("Incomplete quantifier", $cur->i);
+                }
+            } else {
+                # {m,n} format
+                if ($cur->match('}')) {
+                    if ($m > $n) {
+                        $self->_raise_error("Invalid quantifier range", $quant_start);
+                    }
+                    return ($m, $n, 'Greedy');
+                } else {
+                    $self->_raise_error("Incomplete quantifier", $cur->i);
+                }
+            }
+        } else {
+            # {n} format
+            if ($cur->match('}')) {
+                return ($m, $m, 'Greedy');
+            } else {
+                $self->_raise_error("Incomplete quantifier", $cur->i);
+            }
         }
     }
     
-    sub _parse_escape_atom {
+    sub _read_int_optional {
         my ($self) = @_;
         
-        my $start_pos = $self->{pos};
-        $self->{pos}++; # consume \
+        my $cur = $self->cur;
+        my $num = '';
         
-        if ($self->_eof()) {
-            $self->_raise_error("Unexpected end of pattern after '\\'", $start_pos);
+        while ($cur->peek() =~ /[0-9]/) {
+            $num .= $cur->take();
         }
         
-        my $ch = $self->_take();
+        return undef if $num eq '';
+        return int($num);
+    }
+    
+    sub parse_atom {
+        my ($self) = @_;
+        
+        my $cur = $self->cur;
+        my $ch = $cur->peek();
+        
+        # Anchors
+        if ($ch eq '^') {
+            $cur->take();
+            return STRling::Core::Nodes::Anchor->new(at => 'Start');
+        }
+        if ($ch eq '$') {
+            $cur->take();
+            return STRling::Core::Nodes::Anchor->new(at => 'End');
+        }
+        
+        # Dot
+        if ($ch eq '.') {
+            $cur->take();
+            return STRling::Core::Nodes::Dot->new();
+        }
+        
+        # Character class
+        if ($ch eq '[') {
+            return $self->parse_char_class();
+        }
+        
+        # Group or lookaround
+        if ($ch eq '(') {
+            return $self->parse_group_or_look();
+        }
+        
+        # Escape sequence
+        if ($ch eq '\\') {
+            return $self->parse_escape_atom();
+        }
+        
+        # Regular literal
+        $cur->take();
+        return STRling::Core::Nodes::Lit->new(value => $ch);
+    }
+    
+    sub parse_escape_atom {
+        my ($self) = @_;
+        
+        my $cur = $self->cur;
+        $cur->take();  # consume backslash
+        
+        my $ch = $cur->peek();
+        if ($ch eq '') {
+            $self->_raise_error("Unexpected end of pattern after backslash", $cur->i);
+        }
         
         # Anchors
         if ($ch eq 'b') {
+            $cur->take();
             return STRling::Core::Nodes::Anchor->new(at => 'WordBoundary');
         }
-        elsif ($ch eq 'B') {
+        if ($ch eq 'B') {
+            $cur->take();
             return STRling::Core::Nodes::Anchor->new(at => 'NotWordBoundary');
         }
-        elsif ($ch eq 'A') {
+        if ($ch eq 'A') {
+            $cur->take();
             return STRling::Core::Nodes::Anchor->new(at => 'AbsoluteStart');
         }
-        elsif ($ch eq 'Z') {
+        if ($ch eq 'Z') {
+            $cur->take();
             return STRling::Core::Nodes::Anchor->new(at => 'EndBeforeFinalNewline');
         }
+        
         # Backreferences
-        elsif ($ch =~ /[1-9]/) {
-            my $num = $ch;
-            while ($self->_peek() =~ /[0-9]/) {
-                $num .= $self->_take();
+        if ($ch =~ /[1-9]/) {
+            my $num = '';
+            while ($cur->peek() =~ /[0-9]/) {
+                $num .= $cur->take();
             }
-            if ($num > $self->{cap_count}) {
-                $self->_raise_error("Backreference to undefined group", $start_pos);
+            my $n = int($num);
+            if ($n > $self->_cap_count) {
+                $self->_raise_error("Backreference to undefined group", $cur->i - length($num));
             }
-            return STRling::Core::Nodes::Backref->new(byIndex => int($num));
+            return STRling::Core::Nodes::Backref->new(index => $n);
         }
-        elsif ($ch eq 'k') {
-            if ($self->_peek() ne '<') {
-                $self->_raise_error("Expected '<' after \\k", $self->{pos});
+        
+        # Named backreference
+        if ($ch eq 'k') {
+            $cur->take();
+            if ($cur->peek() ne '<') {
+                $self->_raise_error("Expected '<' after \\k", $cur->i);
             }
-            $self->{pos}++; # consume <
+            $cur->take();
             my $name = '';
-            while (!$self->_eof() && $self->_peek() ne '>') {
-                $name .= $self->_take();
+            while ($cur->peek() ne '>' && !$cur->eof()) {
+                $name .= $cur->take();
             }
-            if ($self->_peek() ne '>') {
-                $self->_raise_error("Unterminated named backref", $start_pos);
+            if ($cur->peek() ne '>') {
+                $self->_raise_error("Unterminated named backref", $cur->i);
             }
-            $self->{pos}++; # consume >
-            if (!exists $self->{cap_names}{$name}) {
-                $self->_raise_error("Backreference to undefined group", $start_pos);
+            $cur->take();
+            
+            # Validate that the named group exists (no forward references)
+            if (!exists $self->_cap_names->{$name}) {
+                $self->_raise_error("Backreference to undefined group <$name>", $cur->i - length($name) - 3);
             }
-            return STRling::Core::Nodes::Backref->new(byName => $name);
+            
+            return STRling::Core::Nodes::Backref->new(name => $name);
         }
-        # Hex escapes
-        elsif ($ch eq 'x') {
-            if ($self->_peek() !~ /[0-9a-fA-F]/ || $self->_peek(1) !~ /[0-9a-fA-F]/) {
-                $self->_raise_error("Invalid \\xHH escape", $start_pos);
+        
+        # Character classes
+        if ($ch eq 'd') {
+            $cur->take();
+            return STRling::Core::Nodes::CharClass->new(
+                negated => 0,
+                items    => [STRling::Core::Nodes::ClassEscape->new(kind => 'digit')],
+            );
+        }
+        if ($ch eq 'D') {
+            $cur->take();
+            return STRling::Core::Nodes::CharClass->new(
+                negated => 1,
+                items    => [STRling::Core::Nodes::ClassEscape->new(kind => 'digit')],
+            );
+        }
+        if ($ch eq 'w') {
+            $cur->take();
+            return STRling::Core::Nodes::CharClass->new(
+                negated => 0,
+                items    => [STRling::Core::Nodes::ClassEscape->new(kind => 'word')],
+            );
+        }
+        if ($ch eq 'W') {
+            $cur->take();
+            return STRling::Core::Nodes::CharClass->new(
+                negated => 1,
+                items    => [STRling::Core::Nodes::ClassEscape->new(kind => 'word')],
+            );
+        }
+        if ($ch eq 's') {
+            $cur->take();
+            return STRling::Core::Nodes::CharClass->new(
+                negated => 0,
+                items    => [STRling::Core::Nodes::ClassEscape->new(kind => 'space')],
+            );
+        }
+        if ($ch eq 'S') {
+            $cur->take();
+            return STRling::Core::Nodes::CharClass->new(
+                negated => 1,
+                items    => [STRling::Core::Nodes::ClassEscape->new(kind => 'space')],
+            );
+        }
+        
+        # Control escapes
+        if (exists $self->CONTROL_ESCAPES->{$ch}) {
+            $cur->take();
+            return STRling::Core::Nodes::Lit->new(value => $self->CONTROL_ESCAPES->{$ch});
+        }
+        
+        # Hex escape
+        if ($ch eq 'x') {
+            $cur->take();
+            my $hex = '';
+            if ($cur->peek() eq '{') {
+                $cur->take();
+                while ($cur->peek() =~ /[0-9a-fA-F]/) {
+                    $hex .= $cur->take();
+                }
+                if ($cur->peek() ne '}') {
+                    $self->_raise_error("Unterminated \\x{...}", $cur->i);
+                }
+                $cur->take();
+            } else {
+                for (1..2) {
+                    if ($cur->peek() =~ /[0-9a-fA-F]/) {
+                        $hex .= $cur->take();
+                    } else {
+                        $self->_raise_error("Invalid \\xHH escape", $cur->i);
+                    }
+                }
             }
-            my $hex = $self->_take() . $self->_take();
             return STRling::Core::Nodes::Lit->new(value => chr(hex($hex)));
         }
-        # Unicode escapes
-        elsif ($ch eq 'u') {
-            # Simplified - just check format
-            if ($self->_peek() eq '{') {
-                $self->{pos}++;
-                while (!$self->_eof() && $self->_peek() ne '}') {
-                    $self->{pos}++;
+        
+        # Unicode escape
+        if ($ch eq 'u') {
+            $cur->take();
+            my $hex = '';
+            if ($cur->peek() eq '{') {
+                $cur->take();
+                while ($cur->peek() =~ /[0-9a-fA-F]/) {
+                    $hex .= $cur->take();
                 }
-                if ($self->_peek() ne '}') {
-                    $self->_raise_error("Unterminated \\u{...}", $start_pos);
+                if ($cur->peek() ne '}') {
+                    $self->_raise_error("Unterminated \\u{...}", $cur->i);
                 }
-                $self->{pos}++;
-                return STRling::Core::Nodes::Lit->new(value => 'U');
+                $cur->take();
+            } else {
+                for (1..4) {
+                    if ($cur->peek() =~ /[0-9a-fA-F]/) {
+                        $hex .= $cur->take();
+                    } else {
+                        $self->_raise_error("Invalid \\uHHHH", $cur->i);
+                    }
+                }
             }
-            return STRling::Core::Nodes::Lit->new(value => 'u');
+            return STRling::Core::Nodes::Lit->new(value => chr(hex($hex)));
         }
-        # Unicode properties
-        elsif ($ch eq 'p' || $ch eq 'P') {
-            if ($self->_peek() ne '{') {
-                $self->_raise_error("Expected '{' after \\p/\\P", $self->{pos});
+        
+        # Unicode property
+        if ($ch eq 'p' || $ch eq 'P') {
+            my $negative = ($ch eq 'P');
+            $cur->take();
+            if ($cur->peek() ne '{') {
+                $self->_raise_error("Expected { after \\p/\\P", $cur->i);
             }
-            $self->{pos}++;
-            while (!$self->_eof() && $self->_peek() ne '}') {
-                $self->{pos}++;
+            $cur->take();
+            my $prop = '';
+            while ($cur->peek() ne '}' && !$cur->eof()) {
+                $prop .= $cur->take();
             }
-            if ($self->_peek() ne '}') {
-                $self->_raise_error("Unterminated \\p{...}", $start_pos);
+            if ($cur->peek() ne '}') {
+                $self->_raise_error("Unterminated \\p{...}", $cur->i);
             }
-            $self->{pos}++;
+            $cur->take();
             return STRling::Core::Nodes::CharClass->new(
-                negated => 0,
-                items => [STRling::Core::Nodes::ClassEscape->new(type => $ch, property => 'Letter')]
+                negated => $negative,
+                items   => [STRling::Core::Nodes::ClassEscape->new(kind => "unicode_$prop")],
             );
         }
-        # Character class escapes
-        elsif ($ch =~ /[dDwWsS]/) {
-            return STRling::Core::Nodes::CharClass->new(
-                negated => 0,
-                items => [STRling::Core::Nodes::ClassEscape->new(type => $ch)]
-            );
+        
+        # Unknown escape - check if it's a known character
+        if ($ch =~ /[z]/) {
+            $self->_raise_error("Unknown escape sequence \\$ch", $cur->i - 1);
         }
-        # Control escapes
-        elsif ($ch eq 'n') {
-            return STRling::Core::Nodes::Lit->new(value => "\n");
-        }
-        elsif ($ch eq 'r') {
-            return STRling::Core::Nodes::Lit->new(value => "\r");
-        }
-        elsif ($ch eq 't') {
-            return STRling::Core::Nodes::Lit->new(value => "\t");
-        }
-        # Literal escape
-        elsif ($ch =~ /[\^\$\.\*\+\?\(\)\[\]\{\}\|\\]/) {
-            return STRling::Core::Nodes::Lit->new(value => $ch);
-        }
-        else {
-            $self->_raise_error("Unknown escape sequence \\$ch", $start_pos);
-        }
+        
+        # Identity escape - literal character
+        $cur->take();
+        return STRling::Core::Nodes::Lit->new(value => $ch);
     }
     
-    sub _parse_group_or_look {
+    sub parse_char_class {
         my ($self) = @_;
         
-        my $start_pos = $self->{pos};
-        $self->{pos}++; # consume (
-        $self->_skip_ws_and_comments();
+        my $cur = $self->cur;
+        $cur->take();  # consume '['
         
-        if ($self->_peek() eq '?') {
-            $self->{pos}++; # consume ?
-            my $next = $self->_peek();
+        my $negated = 0;
+        if ($cur->peek() eq '^') {
+            $negated = 1;
+            $cur->take();
+        }
+        
+        my @items;
+        $cur->in_class($cur->in_class + 1);
+        
+        while (!$cur->eof() && $cur->peek() ne ']') {
+            my $ch = $cur->peek();
             
-            # Check for inline modifiers (not supported)
-            if ($next =~ /[imsux]/) {
-                $self->_raise_error("Inline modifiers", $start_pos);
+            # Escape sequence in character class
+            if ($ch eq '\\') {
+                $cur->take();
+                my $esc_ch = $cur->peek();
+                
+                # Unicode property
+                if ($esc_ch eq 'p' || $esc_ch eq 'P') {
+                    my $negative = ($esc_ch eq 'P');
+                    $cur->take();
+                    if ($cur->peek() ne '{') {
+                        $self->_raise_error("Expected { after \\p/\\P", $cur->i);
+                    }
+                    $cur->take();
+                    my $prop = '';
+                    while ($cur->peek() ne '}' && !$cur->eof()) {
+                        $prop .= $cur->take();
+                    }
+                    if ($cur->peek() ne '}') {
+                        $self->_raise_error("Unterminated \\p{...}", $cur->i);
+                    }
+                    $cur->take();
+                    push @items, STRling::Core::Nodes::ClassEscape->new(kind => "unicode_$prop");
+                } else {
+                    $cur->take();
+                    push @items, STRling::Core::Nodes::ClassLiteral->new(ch => $esc_ch);
+                }
+            } else {
+                $cur->take();
+                push @items, STRling::Core::Nodes::ClassLiteral->new(ch => $ch);
             }
+        }
+        
+        if ($cur->peek() ne ']') {
+            $self->_raise_error("Unterminated character class", $cur->i);
+        }
+        $cur->take();
+        $cur->in_class($cur->in_class - 1);
+        
+        return STRling::Core::Nodes::CharClass->new(
+            negated => $negated,
+            items   => \@items,
+        );
+    }
+    
+    sub parse_group_or_look {
+        my ($self) = @_;
+        
+        my $cur = $self->cur;
+        $cur->take();  # consume '('
+        
+        # Check for special group types
+        if ($cur->peek() eq '?') {
+            $cur->take();
+            my $next = $cur->peek();
             
+            # Non-capturing group
             if ($next eq ':') {
-                # Non-capturing group
-                $self->{pos}++;
-                my $body = $self->_parse_alt();
-                if ($self->_peek() ne ')') {
-                    $self->_raise_error("Unterminated group", $start_pos);
+                $cur->take();
+                my $body = $self->parse_alt();
+                if (!$cur->match(')')) {
+                    $self->_raise_error("Unterminated group", $cur->i);
                 }
-                $self->{pos}++;
-                return STRling::Core::Nodes::Group->new(capturing => 0, body => $body);
+                return STRling::Core::Nodes::Group->new(
+                    capturing => 0,
+                    body      => $body,
+                );
             }
-            elsif ($next eq '<') {
-                # Named group or lookbehind
-                $self->{pos}++;
-                my $after_angle = $self->_peek();
-                if ($after_angle eq '=') {
+            
+            # Named group
+            if ($next eq '<') {
+                $cur->take();
+                # Check for lookbehind first
+                my $lookahead_ch = $cur->peek();
+                if ($lookahead_ch eq '=') {
                     # Positive lookbehind
-                    $self->{pos}++;
-                    my $body = $self->_parse_alt();
-                    if ($self->_peek() ne ')') {
-                        $self->_raise_error("Unterminated group", $start_pos);
+                    $cur->take();
+                    my $body = $self->parse_alt();
+                    if (!$cur->match(')')) {
+                        $self->_raise_error("Unterminated lookbehind", $cur->i);
                     }
-                    $self->{pos}++;
-                    return STRling::Core::Nodes::Look->new(dir => 'Behind', neg => 0, body => $body);
-                }
-                elsif ($after_angle eq '!') {
+                    return STRling::Core::Nodes::Look->new(
+                        dir => 'Behind',
+                        neg       => 0,
+                        body      => $body,
+                    );
+                } elsif ($lookahead_ch eq '!') {
                     # Negative lookbehind
-                    $self->{pos}++;
-                    my $body = $self->_parse_alt();
-                    if ($self->_peek() ne ')') {
-                        $self->_raise_error("Unterminated group", $start_pos);
+                    $cur->take();
+                    my $body = $self->parse_alt();
+                    if (!$cur->match(')')) {
+                        $self->_raise_error("Unterminated lookbehind", $cur->i);
                     }
-                    $self->{pos}++;
-                    return STRling::Core::Nodes::Look->new(dir => 'Behind', neg => 1, body => $body);
+                    return STRling::Core::Nodes::Look->new(
+                        dir => 'Behind',
+                        neg       => 1,
+                        body      => $body,
+                    );
                 }
-                else {
-                    # Named group
-                    my $name = '';
-                    while (!$self->_eof() && $self->_peek() ne '>') {
-                        $name .= $self->_take();
-                    }
-                    if ($self->_peek() ne '>') {
-                        $self->_raise_error("Unterminated group name", $start_pos);
-                    }
-                    $self->{pos}++;
-                    
-                    # Check for duplicate name
-                    if (exists $self->{cap_names}{$name}) {
-                        $self->_raise_error("Duplicate group name", $start_pos);
-                    }
-                    
-                    $self->{cap_count}++;
-                    $self->{cap_names}{$name} = 1;
-                    
-                    my $body = $self->_parse_alt();
-                    if ($self->_peek() ne ')') {
-                        $self->_raise_error("Unterminated group", $start_pos);
-                    }
-                    $self->{pos}++;
-                    return STRling::Core::Nodes::Group->new(capturing => 1, name => $name, body => $body);
+                
+                # Named capturing group
+                my $name = '';
+                while ($cur->peek() ne '>' && !$cur->eof()) {
+                    $name .= $cur->take();
                 }
+                if ($cur->peek() ne '>') {
+                    $self->_raise_error("Unterminated group name", $cur->i);
+                }
+                $cur->take();
+                
+                # Check for duplicate names
+                if (exists $self->_cap_names->{$name}) {
+                    $self->_raise_error("Duplicate group name", $cur->i);
+                }
+                $self->_cap_names->{$name} = 1;
+                $self->_cap_count($self->_cap_count + 1);
+                
+                my $body = $self->parse_alt();
+                if (!$cur->match(')')) {
+                    $self->_raise_error("Unterminated group", $cur->i);
+                }
+                return STRling::Core::Nodes::Group->new(
+                    capturing => 1,
+                    name      => $name,
+                    body      => $body,
+                );
             }
-            elsif ($next eq '=') {
-                # Positive lookahead
-                $self->{pos}++;
-                my $body = $self->_parse_alt();
-                if ($self->_peek() ne ')') {
-                    $self->_raise_error("Unterminated group", $start_pos);
+            
+            # Atomic group
+            if ($next eq '>') {
+                $cur->take();
+                my $body = $self->parse_alt();
+                if (!$cur->match(')')) {
+                    $self->_raise_error("Unterminated atomic group", $cur->i);
                 }
-                $self->{pos}++;
-                return STRling::Core::Nodes::Look->new(dir => 'Ahead', neg => 0, body => $body);
+                return STRling::Core::Nodes::Group->new(
+                    capturing => 0,
+                    atomic    => 1,
+                    body      => $body,
+                );
             }
-            elsif ($next eq '!') {
-                # Negative lookahead
-                $self->{pos}++;
-                my $body = $self->_parse_alt();
-                if ($self->_peek() ne ')') {
-                    $self->_raise_error("Unterminated group", $start_pos);
+            
+            # Positive lookahead
+            if ($next eq '=') {
+                $cur->take();
+                my $body = $self->parse_alt();
+                if (!$cur->match(')')) {
+                    $self->_raise_error("Unterminated lookahead", $cur->i);
                 }
-                $self->{pos}++;
-                return STRling::Core::Nodes::Look->new(dir => 'Ahead', neg => 1, body => $body);
+                return STRling::Core::Nodes::Look->new(
+                    dir => 'Ahead',
+                    neg       => 0,
+                    body      => $body,
+                );
             }
-            elsif ($next eq '>') {
-                # Atomic group
-                $self->{pos}++;
-                my $body = $self->_parse_alt();
-                if ($self->_peek() ne ')') {
-                    $self->_raise_error("Unterminated group", $start_pos);
+            
+            # Negative lookahead
+            if ($next eq '!') {
+                $cur->take();
+                my $body = $self->parse_alt();
+                if (!$cur->match(')')) {
+                    $self->_raise_error("Unterminated lookahead", $cur->i);
                 }
-                $self->{pos}++;
-                return STRling::Core::Nodes::Group->new(capturing => 0, atomic => 1, body => $body);
+                return STRling::Core::Nodes::Look->new(
+                    dir => 'Ahead',
+                    neg       => 1,
+                    body      => $body,
+                );
+            }
+            
+            # Inline modifiers (not supported)
+            if ($next =~ /[imsx]/) {
+                $self->_raise_error("Inline modifiers `(?imsx)` are not supported", $cur->i - 1);
             }
         }
         
         # Capturing group
-        $self->{cap_count}++;
-        my $body = $self->_parse_alt();
-        if ($self->_peek() ne ')') {
-            $self->_raise_error("Unterminated group", $start_pos);
+        $self->_cap_count($self->_cap_count + 1);
+        my $body = $self->parse_alt();
+        if (!$cur->match(')')) {
+            $self->_raise_error("Unterminated group", $cur->i);
         }
-        $self->{pos}++;
-        return STRling::Core::Nodes::Group->new(capturing => 1, body => $body);
-    }
-    
-    sub _parse_char_class {
-        my ($self) = @_;
-        
-        my $start_pos = $self->{pos};
-        $self->{pos}++; # consume [
-        $self->{in_class}++;
-        
-        my $negated = 0;
-        if ($self->_peek() eq '^') {
-            $negated = 1;
-            $self->{pos}++;
-        }
-        
-        my @items;
-        
-        while (!$self->_eof() && $self->_peek() ne ']') {
-            # Simplified - just consume until ]
-            $self->{pos}++;
-        }
-        
-        if ($self->_peek() ne ']') {
-            $self->_raise_error("Unterminated character class", $start_pos);
-        }
-        
-        $self->{in_class}--;
-        $self->{pos}++; # consume ]
-        
-        return STRling::Core::Nodes::CharClass->new(negated => $negated, items => \@items);
-    }
-    
-    sub _parse_quant_if_any {
-        my ($self, $child) = @_;
-        
-        $self->_skip_ws_and_comments();
-        my $ch = $self->_peek();
-        
-        if (ref($child) eq 'STRling::Core::Nodes::Anchor') {
-            if ($ch =~ /[*+?{]/) {
-                $self->_raise_error("Cannot quantify anchor");
-            }
-            return $child;
-        }
-        
-        my ($min, $max, $mode) = (0, 'Inf', 'Greedy');
-        
-        if ($ch eq '*') {
-            $self->{pos}++;
-            ($min, $max) = (0, 'Inf');
-        }
-        elsif ($ch eq '+') {
-            $self->{pos}++;
-            ($min, $max) = (1, 'Inf');
-        }
-        elsif ($ch eq '?') {
-            $self->{pos}++;
-            ($min, $max) = (0, 1);
-        }
-        elsif ($ch eq '{') {
-            my $start = $self->{pos};
-            $self->{pos}++;
-            $self->_skip_ws_and_comments();
-            
-            my $min_str = '';
-            while ($self->_peek() =~ /[0-9]/) {
-                $min_str .= $self->_take();
-            }
-            
-            if (!$min_str) {
-                $self->_raise_error("Invalid brace quantifier content", $start);
-            }
-            
-            $min = int($min_str);
-            $max = $min;
-            
-            $self->_skip_ws_and_comments();
-            if ($self->_peek() eq ',') {
-                $self->{pos}++;
-                $self->_skip_ws_and_comments();
-                
-                my $max_str = '';
-                while ($self->_peek() =~ /[0-9]/) {
-                    $max_str .= $self->_take();
-                }
-                
-                $max = $max_str ? int($max_str) : 'Inf';
-            }
-            
-            $self->_skip_ws_and_comments();
-            if ($self->_peek() ne '}') {
-                $self->_raise_error("Incomplete quantifier", $start);
-            }
-            $self->{pos}++;
-        }
-        else {
-            return $child;
-        }
-        
-        # Check for mode modifiers
-        if ($self->_peek() eq '?') {
-            $self->{pos}++;
-            $mode = 'Lazy';
-        }
-        elsif ($self->_peek() eq '+') {
-            $self->{pos}++;
-            $mode = 'Possessive';
-        }
-        
-        return STRling::Core::Nodes::Quant->new(child => $child, min => $min, max => $max, mode => $mode);
-    }
-    
-    sub _take_literal_char {
-        my ($self) = @_;
-        my $ch = $self->_take();
-        return STRling::Core::Nodes::Lit->new(value => $ch);
+        return STRling::Core::Nodes::Group->new(
+            capturing => 1,
+            body      => $body,
+        );
     }
 }
 
-1;
+# ---------------- Public API ----------------
+
+sub parse {
+    my ($src) = @_;
+    
+    my $p = STRling::Core::parser::Parser->new(_original_text => $src);
+    return ($p->flags, $p->parse());
+}
+
+sub parse_to_artifact {
+    my ($src) = @_;
+    
+    my ($flags, $root) = parse($src);
+    
+    return {
+        version  => '1.0.0',
+        flags    => $flags->to_dict(),
+        root     => $root->to_dict(),
+        warnings => [],
+        errors   => [],
+    };
+}
+
+=head1 FUNCTIONS
+
+=head2 parse
+
+Parse a STRling pattern string into an AST.
+
+    my ($flags, $ast) = parse($pattern);
+
+Returns a tuple of (Flags object, AST root node).
+
+=head2 parse_to_artifact
+
+Parse a STRling pattern and return a complete artifact hashref.
+
+    my $artifact = parse_to_artifact($pattern);
+
+Returns a hashref with version, flags, root, warnings, and errors.
 
 =head1 SEE ALSO
 
-=over 4
-
-=item * L<STRling::Core::Nodes> - AST node definitions
-
-=item * L<STRling::Core::Errors> - Error handling
-
-=back
+L<STRling::Core::Nodes>, L<STRling::Core::Errors>
 
 =cut
+
+1;

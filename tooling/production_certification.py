@@ -15,6 +15,8 @@ import sys
 from pathlib import Path
 from typing import Any, Mapping, Sequence
 
+from tooling.storage_capacity import CapacityProbeError, capacity_snapshot
+from tooling.certification_storage import write_retirement_record
 
 ROOT = Path(__file__).resolve().parent.parent
 PROFILE_ARTIFACT_NAME = "profile-release.json"
@@ -141,6 +143,28 @@ def require_runtime_capacity_reserve(
             f"requires {reserve / GIB:.0f} GiB at stage boundaries, "
             f"found {free_bytes / GIB:.2f} GiB"
         )
+    try:
+        capacity = capacity_snapshot(root)
+    except CapacityProbeError as error:
+        raise ProductionCertificationError(str(error)) from error
+    if capacity["effective_free_bytes"] < reserve:
+        raise ProductionCertificationError(
+            "physical backing capacity reserve exhausted"
+        )
+
+
+def available_capacity(root: Path, contract: Mapping[str, Any]) -> dict[str, Any]:
+    try:
+        snapshot = capacity_snapshot(root)
+    except CapacityProbeError as error:
+        raise ProductionCertificationError(str(error)) from error
+    return {
+        **storage_capacity_evidence(
+            free_bytes=snapshot["effective_free_bytes"],
+            contract=contract,
+        ),
+        "filesystems": snapshot,
+    }
 
 
 def run_capacity_checked(
@@ -359,6 +383,7 @@ def build_certification_environment() -> dict[str, str]:
             or "",
             "STRLING_PRODUCTION_CERTIFICATION": "1",
             "STRLING_CERTIFICATION_NO_REUSE": "1",
+            "CARGO_INCREMENTAL": "0",
         }
     )
     return environment
@@ -868,9 +893,11 @@ def main(argv: Sequence[str] | None = None) -> int:
     except ProductionCertificationError as error:
         print(f"Error: {error}", file=sys.stderr)
         return 2
-    capacity = storage_capacity_evidence(
-        free_bytes=environment["disk_free_bytes"], contract=capacity_contract
-    )
+    try:
+        capacity = available_capacity(ROOT, capacity_contract)
+    except ProductionCertificationError as error:
+        print(f"Error: {error}", file=sys.stderr)
+        return 2
     environment["storage_capacity"] = capacity
     if capacity["status"] != "passed":
         print(
@@ -902,9 +929,20 @@ def main(argv: Sequence[str] | None = None) -> int:
     generated_artifacts_recreated = False
     final_source_status: str | None = None
     final_root_status: str | None = None
+    controller_status = "failed"
     try:
         create_worktree(source_sha=source["sha"], path=worktree)
         worktree_created = True
+        write_retirement_record(
+            output_dir / "storage-retirement.json",
+            worktree=worktree,
+            output=output_dir,
+            source_sha=source["sha"],
+            purpose="production-certification",
+            status="running",
+            preserved=[],
+            source_clean=True,
+        )
         environment["materialized_governed_inputs"] = (
             materialize_governed_production_inputs(
                 authority_root=ROOT, worktree=worktree
@@ -1024,13 +1062,41 @@ def main(argv: Sequence[str] | None = None) -> int:
             generated_artifacts_recreated=generated_artifacts_recreated,
             failure=None,
         )
-        run_live(["git", "worktree", "remove", "--force", str(worktree)], cwd=ROOT)
+        # The supported no-force lifecycle refuses to erase retained ignored
+        # outputs or unique changes. Compiler leaves remain reviewable separately.
+        try:
+            write_retirement_record(
+                output_dir / "storage-retirement.json",
+                worktree=worktree,
+                output=output_dir,
+                source_sha=source["sha"],
+                purpose="production-certification",
+                status="passed",
+                preserved=environment.get("preserved_execution_evidence", []),
+                source_clean=True,
+            )
+        except (OSError, ValueError, KeyError) as error:
+            raise ProductionCertificationError(
+                f"retirement evidence check: {error}"
+            ) from error
+        ignored = capture(
+            ["git", "ls-files", "--others", "--ignored", "--exclude-standard", "-z"],
+            cwd=worktree,
+        )
+        if (
+            environment.get("preserved_execution_evidence")
+            and ignored.returncode == 0
+            and not ignored.stdout
+        ):
+            retirement = capture(["git", "worktree", "remove", str(worktree)], cwd=ROOT)
+            print(f"Non-forced worktree retirement exit: {retirement.returncode}")
         final_root_status = repository_identity(ROOT)["status_porcelain"]
         if final_root_status:
             raise ProductionCertificationError(
                 "production certification changed the canonical source tree"
             )
         print(f"Production candidate artifact: {output_dir / PRODUCTION_ARTIFACT_NAME}")
+        controller_status = "passed"
         return 0
     except ProductionCertificationError as error:
         failure = str(error)
@@ -1053,6 +1119,21 @@ def main(argv: Sequence[str] | None = None) -> int:
         print(f"Failure artifact: {artifact_path}", file=sys.stderr)
         print(f"Retained diagnostic worktree: {worktree}", file=sys.stderr)
         return 1
+    finally:
+        if worktree_created:
+            try:
+                write_retirement_record(
+                    output_dir / "storage-retirement.json",
+                    worktree=worktree,
+                    output=output_dir,
+                    source_sha=source["sha"],
+                    purpose="production-certification",
+                    status=controller_status,
+                    preserved=environment.get("preserved_execution_evidence", []),
+                    source_clean=final_source_status == "",
+                )
+            except (OSError, ValueError, KeyError) as error:
+                print(f"Storage retirement remains blocked: {error}", file=sys.stderr)
 
 
 if __name__ == "__main__":

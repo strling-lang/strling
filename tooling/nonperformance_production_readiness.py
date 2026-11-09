@@ -5,12 +5,12 @@ from __future__ import annotations
 
 import argparse
 import json
-import shutil
 import uuid
 from pathlib import Path
 from typing import Sequence
 
 from tooling import production_certification as production
+from tooling.certification_storage import write_retirement_record
 
 
 def main(argv: Sequence[str] | None = None) -> int:
@@ -28,9 +28,10 @@ def main(argv: Sequence[str] | None = None) -> int:
     environment = production.build_certification_environment()
     environment["PYTHONPATH"] = str(worktree)
     contract = production.load_capacity_contract()
-    capacity = production.storage_capacity_evidence(
-        free_bytes=shutil.disk_usage(root).free, contract=contract
-    )
+    try:
+        capacity = production.available_capacity(root, contract)
+    except production.ProductionCertificationError as error:
+        parser.error(str(error))
     if capacity["status"] != "passed":
         parser.error("governed production capacity requirement is not met")
     artifact = output / "nonperformance-readiness-release.json"
@@ -48,6 +49,16 @@ def main(argv: Sequence[str] | None = None) -> int:
     }
     try:
         production.create_worktree(source_sha=source["sha"], path=worktree)
+        write_retirement_record(
+            output / "storage-retirement.json",
+            worktree=worktree,
+            output=output,
+            source_sha=source["sha"],
+            purpose="nonperformance-readiness",
+            status="running",
+            preserved=[],
+            source_clean=True,
+        )
         receipt["materialized_governed_inputs"] = (
             production.materialize_governed_production_inputs(
                 authority_root=root, worktree=worktree
@@ -131,6 +142,19 @@ def main(argv: Sequence[str] | None = None) -> int:
                 )
             )
     finally:
+        try:
+            write_retirement_record(
+                output / "storage-retirement.json",
+                worktree=worktree,
+                output=output,
+                source_sha=source["sha"],
+                purpose="nonperformance-readiness",
+                status=receipt["status"],
+                preserved=receipt.get("preserved_execution_evidence", []),
+                source_clean=receipt["status"] == "passed",
+            )
+        except (OSError, ValueError, KeyError) as error:
+            receipt["storage_retirement_blocker"] = str(error)
         (output / "nonperformance-production-receipt.json").write_text(
             json.dumps(receipt, sort_keys=True, indent=2) + "\n", encoding="utf-8"
         )

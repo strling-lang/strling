@@ -105,8 +105,7 @@ change_classification:
         level: additive
         evidence:
             - Adds optional canonical pattern flags to EmittedPattern because ES2024 global case intent cannot be represented in pattern source or immutable profile options; existing PCRE2 artifacts remain byte-compatible by omitting empty flags.
-        affected_surfaces:
-            - target-artifact-contract
+        affected_surfaces: []
     diagnostic_change:
         level: additive
         evidence:
@@ -182,10 +181,10 @@ checkpoints:
       evidence:
           - check: Available platform-neutral hardgate evidence
             result: passed
-            details: Project-era Rust formatting, warning-denied Clippy, all 306 core tests, focused serializer/runtime and architecture suites, 11 contract mappings with 78 fixtures, 15 existing core-contract tests, seven documentation examples with 140-file link validation, scope/change declarations, and patch integrity pass. Windows cannot authoritatively run the Linux shell entrypoint, exact Linux Node executable, or complete profile matrix; those remain pending rather than waived or substituted.
+            details: Project-era Rust formatting, warning-denied Clippy, all 306 core tests, focused serializer/runtime and architecture suites, 11 contract mappings with 78 fixtures, 15 existing core-contract tests, all enforced public-contract surfaces, seven documentation examples with 140-file link validation, full governance and architecture evaluation, scope/change declarations, and patch integrity pass. The public-contract proof used verified official Go 1.22.12 plus the repository-managed TypeScript compiler in a disposable committed-SHA clone; every enforced surface is unchanged. Windows cannot authoritatively run the Linux shell entrypoint, exact Linux Node executable, or complete profile matrix; those remain pending rather than waived or substituted.
           - check: Canonical Linux hardgate evidence
             result: not_run
-            details: Awaiting recovery of the exhausted WSL service for exact Linux Node identity, canonical governance/architecture evaluation, migration differential, generated/public contract tooling unavailable on Windows, Local/Pull Request/Full profiles, final task record, and clean-tree verification.
+            details: Awaiting recovery of the exhausted WSL service for exact Linux Node identity, Linux-sensitive migration differential and boundary renewal, canonical generated-artifact check, Local/Pull Request/Full profiles, final task record, and clean-tree verification.
 commits:
     - sha: e1b27fcff4af5dd666ed88dabf229806381b7a58
       subject: "docs(core): define ECMAScript serialization certification"

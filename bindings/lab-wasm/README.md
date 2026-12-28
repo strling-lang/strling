@@ -73,7 +73,7 @@ SHA-256 of the candidate build. The command reads both artifacts from disk.
 ```powershell
 $artifact = 'target/lab-tools/target/wasm32-unknown-unknown/release/strling_lab_wasm.wasm'
 $digest = (Get-Content ./bindings/lab-wasm/qualification.json -Raw | ConvertFrom-Json).sha256
-node bindings/lab-wasm/verify-browser-artifact.mjs $artifact $digest ../website/node_modules/@strling-lang/strling
+node bindings/lab-wasm/verify-browser-artifact.mjs $artifact $digest ../strling-lang.github.io/node_modules/@strling-lang/strling
 ```
 
 The check runs the authored formatter and default-limit explanation fixtures

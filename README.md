@@ -163,7 +163,7 @@ unratified and makes no current implementation-conformance claim.
     owns controlled regex-system observations and conformance evidence.
 -   [`research-intelligence`](https://github.com/strling-lang/research-intelligence)
     owns research synthesis and non-normative recommendations.
--   [`website`](https://github.com/strling-lang/website) owns the public web
+-   [`strling-lang.github.io`](https://github.com/strling-lang/strling-lang.github.io) owns the public web
     product and user-facing documentation.
 
 STRling source and documentation are licensed under the

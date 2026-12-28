@@ -6,7 +6,7 @@ This repository owns STRling language contracts, the canonical compiler and
 reference kernel, host bindings, developer tooling, and associated engineering
 architecture. It does not own empirical regex-engine evidence
 (`regex-conformance`), research synthesis (`research-intelligence`), public web
-presentation (`website`), or organization defaults (`.github`).
+presentation (`strling-lang.github.io`), or organization defaults (`.github`).
 
 ## Authority and entrypoints
 

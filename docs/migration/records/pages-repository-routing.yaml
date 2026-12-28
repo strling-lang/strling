@@ -1,0 +1,75 @@
+record_version: 2.0.0
+title: Route public presentation work to the canonical STRling Pages repository
+status: complete
+objective: Identify the site owner and resolve the browser adapter verification path from sibling checkouts. Preserve the separate RC4 publication record and all certified bytes.
+scope:
+    diff:
+        base: 9f27e85983a2a5812e5d2a7c28440a845fbc04a9
+        head: working-tree
+    allowed_paths:
+        - AGENTS.md
+        - README.md
+        - bindings/lab-wasm/README.md
+        - docs/migration/records/pages-repository-routing.yaml
+        - governance/change-control.json
+    forbidden_paths:
+        - core/**
+        - spec/**
+        - tooling/**
+        - tests/**
+        - .github/**
+        - governance/release-policy.json
+        - governance/*trust.json
+    expected_files:
+        - AGENTS.md
+        - README.md
+        - bindings/lab-wasm/README.md
+        - docs/migration/records/pages-repository-routing.yaml
+        - governance/change-control.json
+    permitted_generated_changes: []
+    expected_generated_outputs: []
+    required_verification_levels:
+        - contract
+        - quality
+    bounded_exemptions: []
+change_classification:
+    semantic_change:
+        level: none
+        evidence: []
+    public_api_change:
+        level: none
+        evidence: []
+        affected_surfaces: []
+    schema_change:
+        level: none
+        evidence: []
+        affected_surfaces: []
+    diagnostic_change:
+        level: none
+        evidence: []
+    target_behavior_change:
+        level: none
+        evidence: []
+    architecture_change:
+        level: none
+        evidence: []
+    generated_output_change:
+        level: none
+        evidence: []
+    documentation_only: false
+    internal_implementation: false
+required_verification:
+    - name: Verify the documentation and change-control pointer
+      command: python tooling/governance.py
+      expected_result: Only the three guidance files, this record and its active pointer differ from the baseline.
+    - name: Check repository hygiene
+      command: python tooling/hygiene.py
+      expected_result: Repository hygiene checks pass.
+checkpoints:
+    - name: Scope and baseline
+      status: passed
+      evidence:
+          - check: Governance and hygiene
+            result: passed
+            details: The five-file diff passed scope, change declarations, release policy and architecture checks. Hygiene reported zero findings across 3368 tracked files.
+commits: []

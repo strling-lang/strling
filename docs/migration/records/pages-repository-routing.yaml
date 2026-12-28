@@ -73,3 +73,18 @@ checkpoints:
             result: passed
             details: The five-file diff passed scope, change declarations, release policy and architecture checks. Hygiene reported zero findings across 3368 tracked files.
 commits: []
+completion:
+    accomplished:
+        - Updated ownership guidance and the sibling checkout path used by the browser artifact example.
+    verified:
+        - Local governance and hygiene passed for the scoped files. Both deployed Labs returned the expected two matches in Chrome.
+    behavior_changed: Only contributor navigation and the example path changed.
+    intentional_behavior_changes: []
+    preserved_behavior:
+        - The compiler, adapter, published packages and release controls are unchanged.
+    transitional_architecture: []
+    deferred_work: []
+readiness:
+    status: READY
+    next_task: Continue independent compiler work under its own change record.
+    rationale: The Pages documentation requires no compiler release or change to the adapter.

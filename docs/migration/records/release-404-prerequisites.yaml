@@ -1,0 +1,103 @@
+record_version: 2.0.0
+title: Resolve package checks and retire the completed Preview publisher
+status: in_progress
+objective: Refresh locked dependencies, reproduce the private development adapter and preserve read-only verification of the published RC4 release.
+scope:
+    diff:
+        base: b778113954f669cddcfd73eac83dacad2ab4ceca
+        head: working-tree
+    allowed_paths:
+        - .github/workflows/rc4-preview-publication.yml
+        - Cargo.lock
+        - bindings/interop/Cargo.lock
+        - bindings/lab-wasm/Cargo.lock
+        - bindings/lab-wasm/README.md
+        - bindings/lab-wasm/qualification.json
+        - bindings/typescript/package-lock.json
+        - core/internal/Cargo.lock
+        - core/tools/language-relations/Cargo.lock
+        - docs/migration/lab-wasm-rc4-publication.md
+        - docs/migration/records/release-404-prerequisites.yaml
+        - governance/change-control.json
+        - tests/certification/performance-resource/1.0/runner/Cargo.lock
+        - tooling/lsp-server/package-lock.json
+    forbidden_paths:
+        - spec/**
+        - .github/workflows/cd.yml
+        - .github/workflows/certification-integrity.yml
+        - governance/*trust.json
+        - governance/waivers/**
+    expected_files:
+        - .github/workflows/rc4-preview-publication.yml
+        - Cargo.lock
+        - bindings/interop/Cargo.lock
+        - bindings/lab-wasm/Cargo.lock
+        - bindings/lab-wasm/README.md
+        - bindings/lab-wasm/qualification.json
+        - bindings/typescript/package-lock.json
+        - core/internal/Cargo.lock
+        - core/tools/language-relations/Cargo.lock
+        - docs/migration/lab-wasm-rc4-publication.md
+        - docs/migration/records/release-404-prerequisites.yaml
+        - governance/change-control.json
+        - tests/certification/performance-resource/1.0/runner/Cargo.lock
+        - tooling/lsp-server/package-lock.json
+    permitted_generated_changes:
+        - package-manager-lockfiles
+        - version-synchronized-metadata
+    expected_generated_outputs:
+        - package-manager-lockfiles
+        - version-synchronized-metadata
+    required_verification_levels:
+        - contract
+        - quality
+    bounded_exemptions: []
+change_classification:
+    semantic_change:
+        level: none
+        evidence: []
+    public_api_change:
+        level: intentional-correction
+        evidence:
+            - Only project URLs in the .NET manifests and documentation in the Go binding change within these public paths. API signatures are unchanged.
+        affected_surfaces:
+            - csharp-public-api
+            - fsharp-public-api
+            - go-public-api
+    schema_change:
+        level: none
+        evidence: []
+        affected_surfaces: []
+    diagnostic_change:
+        level: none
+        evidence: []
+    target_behavior_change:
+        level: none
+        evidence: []
+    architecture_change:
+        level: none
+        evidence: []
+    generated_output_change:
+        level: intentional-correction
+        evidence:
+            - Website fields change in version-synchronized manifests. All version projections remain unchanged.
+    documentation_only: false
+    internal_implementation: true
+required_verification:
+    - name: Verify the approved release checks
+      command: python3 -m tooling.release_supply_chain security --risk-evidence ../risk.json --json
+      expected_result: Integrity and content pass. Only the existing exact development license exception remains.
+    - name: Check RC4 invariants
+      command: python -m unittest tooling.tests.test_lab_wasm_rc4_publication
+      expected_result: Existing release invariants remain enforced.
+checkpoints:
+    - name: Dependency and Preview review
+      status: passed
+      evidence:
+          - check: Verified Cargo and npm updates
+            result: passed
+            details: All three security operations accepted the corrected inputs without new exceptions.
+          - check: Rebuild private development Wasm
+            result: passed
+            details: Two independent Windows Rust 1.97.1 builds matched. The adapter passed the browser artifact verifier against the sealed 4.0.3 package. The published Preview and all seven of its asset identities were preserved.
+commits: []

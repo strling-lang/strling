@@ -8,7 +8,7 @@ source = {
 description = {
    summary = "Thin Lua adapter for the canonical STRling compiler",
    detailed = [[ STRling projects canonical request and result data through a caller-selected strling.c-abi v1 library. ]],
-   homepage = "https://github.com/strling-lang/strling",
+   homepage = "https://strling-lang.github.io/",
    license = "Apache-2.0"
 }
 dependencies = {

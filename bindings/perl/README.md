@@ -1,9 +1,11 @@
 # STRling Perl adapter
 
+[Website](https://strling-lang.github.io/) · [Docs](https://strling-lang.github.io/docs/) · [Packages](https://strling-lang.github.io/packages/)
+
 STRling 4.0.3 public installation requires the separately authorized release.
 Check the release certificate for public availability and independent acceptance.
 Candidate tests use staged artifacts; certification alone does not prove publication.
-See the [support matrix](../../docs/support-matrix.md) for exact supported scopes.
+See the [support matrix](https://github.com/strling-lang/strling/blob/main/docs/support-matrix.md) for exact supported scopes.
 
 This distribution is a thin Perl projection of the canonical STRling compiler. `FFI::Platypus` carries strict JSON over a caller-selected `strling.c-abi` version 1 library. The distribution no longer owns parsing, semantics, validation, target selection, or regex emission.
 
@@ -38,7 +40,7 @@ $client->close();
 
 Generated helpers are lexical-shape recipes, not semantic validators. Native loading is absolute and explicit; ABI, symbol, encoding, JSON, duplicate-property, size, ownership, and closed-client failures stop execution. No ambient lookup or alternate compiler route exists.
 
-See the [canonical interop contract](../../spec/interop/1.0/README.md) and the [migration record](../../docs/migration/dynamic-language-adapter-migration.md).
+See the [canonical interop contract](https://github.com/strling-lang/strling/blob/main/spec/interop/1.0/README.md) and the [migration record](https://github.com/strling-lang/strling/blob/main/docs/migration/dynamic-language-adapter-migration.md).
 
 ## Proposed public installation
 

@@ -2,6 +2,7 @@
     "name": "strling/strling",
     "version": "4.0.3",
     "description": "Thin PHP FFI adapter for the canonical STRling compiler",
+    "homepage": "https://strling-lang.github.io/",
     "type": "library",
     "license": "Apache-2.0",
     "authors": [

@@ -11,7 +11,7 @@
 
     <name>STRling JVM bridge</name>
     <description>Semantic-free JVM bridge for the canonical STRling native ABI</description>
-    <url>https://github.com/strling-lang/strling</url>
+    <url>https://strling-lang.github.io/</url>
 
     <licenses>
         <license>

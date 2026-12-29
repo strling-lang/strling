@@ -6,7 +6,7 @@ Gem::Specification.new do |s|
   s.authors     = ["STRling Team"]
   s.email       = 'dev@strling.io'
   s.files       = Dir["lib/**/*.rb", "LICENSE", "README.md"]
-  s.homepage    = 'https://github.com/strling-lang/strling'
+  s.homepage    = 'https://strling-lang.github.io/'
   s.license     = 'Apache-2.0'
   s.metadata    = {
     "source_code_uri" => "https://github.com/strling-lang/strling",

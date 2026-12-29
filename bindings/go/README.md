@@ -1,9 +1,11 @@
 # STRling Go adapter
 
+[Website](https://strling-lang.github.io/) · [Docs](https://strling-lang.github.io/docs/) · [Packages](https://strling-lang.github.io/packages/)
+
 STRling 4.0.3 public installation requires the separately authorized release.
 Check the release certificate for public availability and independent acceptance.
 Candidate tests use staged artifacts; certification alone does not prove publication.
-See the [support matrix](../../docs/support-matrix.md) for exact supported scopes.
+See the [support matrix](https://github.com/strling-lang/strling/blob/main/docs/support-matrix.md) for exact supported scopes.
 
 The Go module is a semantic-free facade over the governed `strling.c-abi` v1.
 It requires a caller-supplied absolute path to the native library and cgo for

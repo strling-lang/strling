@@ -12,5 +12,5 @@ LazyData: true
 Depends: R (>= 4.3.0), R (< 5.0.0)
 Imports: jsonlite (>= 1.8.8)
 Suggests: testthat
-URL: https://github.com/strling-lang/strling
+URL: https://strling-lang.github.io/, https://github.com/strling-lang/strling
 BugReports: https://github.com/strling-lang/strling/issues

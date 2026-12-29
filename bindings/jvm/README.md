@@ -1,5 +1,7 @@
 # STRling shared JVM bridge
 
+[Website](https://strling-lang.github.io/) · [Docs](https://strling-lang.github.io/docs/) · [Packages](https://strling-lang.github.io/packages/)
+
 `io.github.strling-lang:strling-jvm:4.0.3` is the single semantic-free JVM bridge used by
 the Java and Kotlin adapters. It maps the governed `strling.c-abi` v1 through
 JNA and projects strict JSON values into immutable Java collections.
@@ -29,7 +31,7 @@ does not infer Linux, macOS, or alternate-architecture runtime support.
 ## Dependencies and release graph
 
 The exact runtime graph is checked in at
-[`tests/adapters/3.0/release-graph.json`](../../tests/adapters/3.0/release-graph.json).
+[`tests/adapters/3.0/release-graph.json`](https://github.com/strling-lang/strling/blob/main/tests/adapters/3.0/release-graph.json).
 JNA 5.19.1 uses its Apache-2.0 license branch. Jackson 2.18.11 is pinned after
 live advisory remediation. Java and Kotlin share this bridge and may not carry
 an alternate JNA/JNI/Panama or semantic route.

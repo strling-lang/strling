@@ -1,5 +1,7 @@
 # STRling
 
+[Website](https://strling-lang.github.io/) · [Docs](https://strling-lang.github.io/docs/) · [Packages](https://strling-lang.github.io/packages/) · [STRling Lab](https://strling-lang.github.io/lab/) · [RegEx Lab](https://strling-lang.github.io/regex/lab/)
+
 > **STRling is a portable regex-intent compiler: developers express what a
 > pattern means once, and STRling produces verified, explainable,
 > target-specific regular-expression artifacts while surfacing portability and

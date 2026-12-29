@@ -13,7 +13,7 @@
     <!-- Project Metadata -->
     <name>STRling</name>
     <description>Next-gen string pattern DSL &amp; compiler</description>
-    <url>https://github.com/strling-lang/strling</url>
+    <url>https://strling-lang.github.io/</url>
 
     <licenses>
         <license>

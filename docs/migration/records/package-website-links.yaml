@@ -1,0 +1,168 @@
+record_version: 2.0.0
+title: Link package metadata and documentation to the STRling website
+status: complete
+objective: Give package readers working links to the public site and source documents while preserving repository and issue links.
+scope:
+    diff:
+        base: bf65f0af4740253dd806d2de2f2cfd6048e3e334
+        head: working-tree
+    allowed_paths:
+        - Cargo.toml
+        - README.md
+        - bindings/c/README.md
+        - bindings/cpp/README.md
+        - bindings/cpp/conanfile.py
+        - bindings/csharp/README.md
+        - bindings/csharp/src/STRling/STRling.csproj
+        - bindings/dart/README.md
+        - bindings/dart/pubspec.yaml
+        - bindings/fsharp/README.md
+        - bindings/fsharp/src/STRling.FSharp/STRling.FSharp.fsproj
+        - bindings/go/README.md
+        - bindings/java/README.md
+        - bindings/java/pom.xml
+        - bindings/jvm/README.md
+        - bindings/jvm/pom.xml
+        - bindings/kotlin/README.md
+        - bindings/kotlin/build.gradle.kts
+        - bindings/lua/README.md
+        - bindings/lua/strling-template.rockspec
+        - bindings/perl/README.md
+        - bindings/perl/dist.ini
+        - bindings/php/README.md
+        - bindings/php/composer.json
+        - bindings/python/README.md
+        - bindings/python/pyproject.toml
+        - bindings/r/DESCRIPTION
+        - bindings/r/README.md
+        - bindings/ruby/README.md
+        - bindings/ruby/strling.gemspec
+        - bindings/ruby/strling.gemspec.template
+        - bindings/rust/README.md
+        - bindings/swift/README.md
+        - bindings/typescript/README.md
+        - bindings/typescript/package.json
+        - docs/getting-started.md
+        - docs/migration/records/package-website-links.yaml
+        - governance/change-control.json
+        - tooling/public_fixtures.py
+        - tooling/tests/test_launch_readiness.py
+        - tooling/tests/test_maven_release.py
+    forbidden_paths:
+        - core/**
+        - spec/**
+        - tests/**
+        - .github/**
+        - governance/release-policy.json
+        - governance/*trust.json
+    expected_files:
+        - Cargo.toml
+        - README.md
+        - bindings/c/README.md
+        - bindings/cpp/README.md
+        - bindings/cpp/conanfile.py
+        - bindings/csharp/README.md
+        - bindings/csharp/src/STRling/STRling.csproj
+        - bindings/dart/README.md
+        - bindings/dart/pubspec.yaml
+        - bindings/fsharp/README.md
+        - bindings/fsharp/src/STRling.FSharp/STRling.FSharp.fsproj
+        - bindings/go/README.md
+        - bindings/java/README.md
+        - bindings/java/pom.xml
+        - bindings/jvm/README.md
+        - bindings/jvm/pom.xml
+        - bindings/kotlin/README.md
+        - bindings/kotlin/build.gradle.kts
+        - bindings/lua/README.md
+        - bindings/lua/strling-template.rockspec
+        - bindings/perl/README.md
+        - bindings/perl/dist.ini
+        - bindings/php/README.md
+        - bindings/php/composer.json
+        - bindings/python/README.md
+        - bindings/python/pyproject.toml
+        - bindings/r/DESCRIPTION
+        - bindings/r/README.md
+        - bindings/ruby/README.md
+        - bindings/ruby/strling.gemspec
+        - bindings/ruby/strling.gemspec.template
+        - bindings/rust/README.md
+        - bindings/swift/README.md
+        - bindings/typescript/README.md
+        - bindings/typescript/package.json
+        - docs/getting-started.md
+        - docs/migration/records/package-website-links.yaml
+        - governance/change-control.json
+        - tooling/public_fixtures.py
+        - tooling/tests/test_launch_readiness.py
+        - tooling/tests/test_maven_release.py
+    permitted_generated_changes:
+        - version-synchronized-metadata
+    expected_generated_outputs:
+        - version-synchronized-metadata
+    required_verification_levels:
+        - contract
+        - quality
+    bounded_exemptions: []
+change_classification:
+    semantic_change:
+        level: none
+        evidence: []
+    public_api_change:
+        level: intentional-correction
+        evidence:
+            - Only project URLs in the .NET manifests and documentation in the Go binding change within these public paths. API signatures are unchanged.
+        affected_surfaces:
+            - csharp-public-api
+            - fsharp-public-api
+            - go-public-api
+    schema_change:
+        level: none
+        evidence: []
+        affected_surfaces: []
+    diagnostic_change:
+        level: none
+        evidence: []
+    target_behavior_change:
+        level: none
+        evidence: []
+    architecture_change:
+        level: none
+        evidence: []
+    generated_output_change:
+        level: intentional-correction
+        evidence:
+            - Website fields change in version-synchronized manifests. All version projections remain unchanged.
+    documentation_only: false
+    internal_implementation: true
+required_verification:
+    - name: Check public package links
+      command: python -m pytest -q tooling/tests/test_launch_readiness.py
+      expected_result: Homepages resolve to the Pages origin and source document targets exist.
+    - name: Check version projections
+      command: python tooling/sync_versions.py --check
+      expected_result: All package versions remain synchronized.
+checkpoints:
+    - name: Package metadata and documentation
+      status: passed
+      evidence:
+          - check: Focused tests and public route checks
+            result: passed
+            details: Verified the website, documentation, packages and both Lab pages. Focused tests passed with four platform-specific skips on Windows.
+commits: []
+completion:
+    accomplished:
+        - Linked package homepages and binding guides to the public site and made source links portable across package registries.
+    verified:
+        - Local link tests, version synchronization and release policy checks passed.
+    behavior_changed: Readers can navigate to public resources from package metadata and documentation.
+    intentional_behavior_changes: []
+    preserved_behavior:
+        - Compiler semantics, API signatures, release versions and publication controls remain unchanged.
+    transitional_architecture: []
+    deferred_work: []
+readiness:
+    status: READY
+    next_task: Review the hyperlink changes through the protected pull request workflow.
+    rationale: No package publication is required to review these edits.

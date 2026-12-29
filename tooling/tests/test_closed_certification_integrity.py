@@ -28,7 +28,8 @@ def packaging():
 
 
 @pytest.mark.parametrize(
-    "identity", ["compiler", "packaging", "public-verification", "final-candidate"]
+    "identity",
+    ["compiler", "packaging", "public-verification", "final-candidate", "lab-wasm-rc4"],
 )
 def test_exact_closed_certificates_have_no_current_authority(identity):
     result = closed.verify(closed.ROOT, identity)

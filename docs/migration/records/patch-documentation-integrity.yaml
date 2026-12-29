@@ -1,0 +1,73 @@
+record_version: 2.0.0
+title: Refresh reviewed installation examples and preserve the closed Preview
+status: in_progress
+objective: Bind examples to reviewed patch commands and preserve immutable RC4 evidence without current certification authority.
+scope:
+    diff:
+        base: 048ff7f708a71270b14b1c4692ee701027c6f3dc
+        head: working-tree
+    allowed_paths:
+        - docs/migration/records/patch-documentation-integrity.yaml
+        - governance/change-control.json
+        - governance/closed-certifications.json
+        - tests/documentation/1.0/manifest.json
+        - tooling/tests/test_closed_certification_integrity.py
+    forbidden_paths:
+        - spec/**
+        - .github/workflows/**
+        - governance/*trust.json
+        - governance/waivers/**
+        - tests/certification/**
+    expected_files:
+        - docs/migration/records/patch-documentation-integrity.yaml
+        - governance/change-control.json
+        - governance/closed-certifications.json
+        - tests/documentation/1.0/manifest.json
+        - tooling/tests/test_closed_certification_integrity.py
+    permitted_generated_changes: []
+    expected_generated_outputs: []
+    required_verification_levels:
+        - contract
+        - quality
+    bounded_exemptions: []
+change_classification:
+    semantic_change:
+        level: none
+        evidence: []
+    public_api_change:
+        level: none
+        evidence: []
+        affected_surfaces: []
+    schema_change:
+        level: none
+        evidence: []
+        affected_surfaces: []
+    diagnostic_change:
+        level: none
+        evidence: []
+    target_behavior_change:
+        level: none
+        evidence: []
+    architecture_change:
+        level: none
+        evidence: []
+    generated_output_change:
+        level: none
+        evidence: []
+    documentation_only: false
+    internal_implementation: true
+required_verification:
+    - name: Verify closed evidence and documentation
+      command: python -m pytest tooling/tests/test_closed_certification_integrity.py tooling/tests/test_documentation_programs.py
+      expected_result: Exact historical evidence verifies without publication authority and documentation inputs are current.
+checkpoints:
+    - name: Verify historical evidence
+      status: passed
+      evidence:
+          - check: Bind RC4 to hosted verification run 44983451950 job 137088788787
+            result: passed
+            details: All 225 evidence files and the original signature passed closed verification. No waiver was renewed by this operation.
+          - check: Compare example bytes
+            result: passed
+            details: Eighteen patch install commands and one canonical website checkout path account for all digest differences.
+commits: []

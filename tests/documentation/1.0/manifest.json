@@ -116,7 +116,7 @@
         {
             "id": "bindings/c/README.md#3",
             "language": "bash",
-            "sha256": "d7a5f9d53f5717245b14f5b466c7a4a9a8aaab25ecb263fbc6a7cb669f3ecd00",
+            "sha256": "6a6a9f806b4f72eb61f235bf2de3a70cc57ae854849a013d70aff933a78b6e19",
             "kind": "installation",
             "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
@@ -156,7 +156,7 @@
         {
             "id": "bindings/cpp/README.md#5",
             "language": "bash",
-            "sha256": "fade9480ead0fbc3f0d780b593454d63c6eea5409dbe7082424103481a9051ff",
+            "sha256": "80ddb0217588dab8f455317a0c428897e256cd363194a9cc87b6c1652554f31e",
             "kind": "installation",
             "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
@@ -180,7 +180,7 @@
         {
             "id": "bindings/csharp/README.md#3",
             "language": "bash",
-            "sha256": "e3315f08fb8e038fc39b4b86e4036f9dd37c2525ad90552676db697831a841de",
+            "sha256": "4e95c3584334ad04cf5e8080c3aa101c882028de1f5e38f088da67bd1e72b1d2",
             "kind": "installation",
             "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
@@ -196,7 +196,7 @@
         {
             "id": "bindings/dart/README.md#2",
             "language": "bash",
-            "sha256": "3d29c4e986dc2574fd111875f0b6088ddcb84280a34d1c1cdb8dbdca671907d7",
+            "sha256": "7ffc70aa020493bf7c8be9b5b1d2dd0de02dd0ae6dd2d43d9b05c7d816a6207f",
             "kind": "installation",
             "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
@@ -212,7 +212,7 @@
         {
             "id": "bindings/fsharp/README.md#2",
             "language": "bash",
-            "sha256": "6204c4c95346b34ae8664e906e792e4334b2a53063681de98987c8b18349a065",
+            "sha256": "352bc7d68b17604a96d36105d77eabf08f2fddc064f49c36150262e34aa38f7e",
             "kind": "installation",
             "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
@@ -228,7 +228,7 @@
         {
             "id": "bindings/go/README.md#2",
             "language": "sh",
-            "sha256": "fd9755e1d3541e78f5cd23a39687ea06f03aed021ab909ba6dde868ef71b6511",
+            "sha256": "4645c9d61b21aebcf860ad253609d68c9ebd5343fdaf3c9cf11f103253378cb1",
             "kind": "installation",
             "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
@@ -276,7 +276,7 @@
         {
             "id": "bindings/java/README.md#3",
             "language": "bash",
-            "sha256": "68bf7477ca27269bcd69f61760e29d46bcab3f0980e3a7e4c8384f9ac7227512",
+            "sha256": "a1a64d7c62387d0a5dbeb4877d8aa919221f17d92e8b377ae180583d01639168",
             "kind": "installation",
             "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
@@ -316,7 +316,7 @@
         {
             "id": "bindings/kotlin/README.md#3",
             "language": "bash",
-            "sha256": "4fb4752ba4bf53f4c7505a7b6d578bb318cc4a291bed41b71ed64e73f0f51985",
+            "sha256": "7c50e2861cfbbfacbdf98eb2f2f7a1db01568c5bbb2444b5a351374c546f7a97",
             "kind": "installation",
             "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
@@ -332,7 +332,7 @@
         {
             "id": "bindings/lab-wasm/README.md#2",
             "language": "powershell",
-            "sha256": "7af89403eb5e66fa291f410d9ba3fa6e5575994253deaad92d20844bafa5d4ae",
+            "sha256": "c861dbc272a3b823342e4df4fabc2cf04b25d962044e8806b4551df7e0d4b167",
             "kind": "procedure",
             "reason": "Runs the canonical browser-artifact comparison against the sealed compiler.",
             "evidence": "bindings/lab-wasm/verify-browser-artifact.mjs and bindings/lab-wasm/qualification.json"
@@ -356,7 +356,7 @@
         {
             "id": "bindings/lua/README.md#3",
             "language": "bash",
-            "sha256": "48d9f4ed2bbc5aa6cf9a0c70346c9853706ea8fd231de51bb150f397ef034814",
+            "sha256": "4855de26d908dd941b2342ac453570138defc0ee2ecd3bfb17bb1a9f56c87d6e",
             "kind": "installation",
             "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
@@ -372,7 +372,7 @@
         {
             "id": "bindings/perl/README.md#2",
             "language": "bash",
-            "sha256": "97ee3be20f7876a55a2c30597ae6de45802ac503e42ac8f3046756d8fc21a81c",
+            "sha256": "c26bc76aad2d39d31b9bf8d9ce420275dba8a62a064e6c4f7e969dc75edd1d85",
             "kind": "installation",
             "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
@@ -388,7 +388,7 @@
         {
             "id": "bindings/php/README.md#2",
             "language": "bash",
-            "sha256": "90a6b2401036488d28d579eeffe368636e3aa1b281cee9889136ebfd7425c97e",
+            "sha256": "6d15063a371f85f6ea3d01535662d80dedbe97a750dad4a7d2cb403f76e72bce",
             "kind": "installation",
             "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
@@ -420,7 +420,7 @@
         {
             "id": "bindings/python/README.md#4",
             "language": "bash",
-            "sha256": "a7ff76feefda68daddfca36ec2e48f701deb53c81662d5912fe3f34e6bc2c948",
+            "sha256": "b03ea838fa2870412e9d173715144836a61f496ef021ec4f58c3d1ec4b8f7096",
             "kind": "installation",
             "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
@@ -436,7 +436,7 @@
         {
             "id": "bindings/r/README.md#2",
             "language": "bash",
-            "sha256": "3d89167f96ca989ff0811e51843c58ee294af318664f2322a4cbd77da1f5ff79",
+            "sha256": "8a0e0b4f9b82d5b05301378be28d05aac8f864e40a8984d7aabefa1e2bf13ca8",
             "kind": "installation",
             "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
@@ -452,7 +452,7 @@
         {
             "id": "bindings/ruby/README.md#2",
             "language": "bash",
-            "sha256": "175b7a405dd5b76cc9d483ee3c61da56daea5c4e8496686e7c79fc918dfcb4e9",
+            "sha256": "96911fb7bdf55cd7cd120e1ec33bf3c3265b0da00fd1832335bcd5883b2ea16b",
             "kind": "installation",
             "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
@@ -476,7 +476,7 @@
         {
             "id": "bindings/rust/README.md#3",
             "language": "bash",
-            "sha256": "7abffacfb128b5a186f9a435de527ef9c16faa6953428d893cf163021a780b6d",
+            "sha256": "4da3c6ad8795edf86302acb62f2ea923f0acfb6a0b3985a1adbfa894c3df1e5a",
             "kind": "installation",
             "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
@@ -492,7 +492,7 @@
         {
             "id": "bindings/swift/README.md#2",
             "language": "bash",
-            "sha256": "79fa148fbe58d3ce70cfbd36df3c8b7338b80505c86110b6b07de1c9ce060929",
+            "sha256": "5b9ab1fb9424ea63322187dfcaaf6a794b54a830edff7f302dfda879a84db9ef",
             "kind": "installation",
             "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
@@ -500,7 +500,7 @@
         {
             "id": "bindings/typescript/README.md#1",
             "language": "bash",
-            "sha256": "49b93a0a38ee8b04d3e42c9ced5aa40c39df4da18486b13fe0e2bd3e2ab78303",
+            "sha256": "2f119b28de33e569ee6178c83a8ce951fecb738b3a2160b6b5e0fd00050d2416",
             "kind": "installation",
             "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
@@ -588,7 +588,7 @@
         {
             "id": "docs/getting-started.md#4",
             "language": "bash",
-            "sha256": "ebf6df7749e7438c35e59622787a3ba8647629f9f56d30f9eab01bbf62acf3a7",
+            "sha256": "a53b51844e6896dfb329623e3ac4e15f632c5092510a8c065b9fdf0c94d47d0c",
             "kind": "installation",
             "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"

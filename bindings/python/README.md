@@ -1,9 +1,11 @@
 # STRling Python adapter
 
+[Website](https://strling-lang.github.io/) · [Docs](https://strling-lang.github.io/docs/) · [Packages](https://strling-lang.github.io/packages/)
+
 STRling 4.0.3 public installation requires the separately authorized release.
 Check the release certificate for public availability and independent acceptance.
 Candidate tests use staged artifacts; certification alone does not prove publication.
-See the [support matrix](../../docs/support-matrix.md) for exact supported scopes.
+See the [support matrix](https://github.com/strling-lang/strling/blob/main/docs/support-matrix.md) for exact supported scopes.
 
 This package is the supported Python host adapter for the canonical STRling
 compiler. It sends versioned JSON requests through `strling.c-abi` v1 using

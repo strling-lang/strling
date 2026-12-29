@@ -1,9 +1,11 @@
 # STRling for Rust
 
+[Website](https://strling-lang.github.io/) · [Docs](https://strling-lang.github.io/docs/) · [Packages](https://strling-lang.github.io/packages/)
+
 STRling 4.0.3 public installation requires the separately authorized release.
 Check the release certificate for public availability and independent acceptance.
 Candidate tests use staged artifacts; certification alone does not prove publication.
-See the [support matrix](../../docs/support-matrix.md) for exact supported scopes.
+See the [support matrix](https://github.com/strling-lang/strling/blob/main/docs/support-matrix.md) for exact supported scopes.
 
 This package is the curated Rust facade over STRling's canonical compiler
 implementation. The publishable `strling` crate is rooted at the repository
@@ -45,7 +47,7 @@ is not a second distribution artifact. Public package versions are coordinated
 by the product release policy. Publication requires
 separate explicit owner authorization through the protected release workflow.
 
-See [`docs/api_reference.md`](docs/api_reference.md) for the facade layout.
+See [`docs/api_reference.md`](https://github.com/strling-lang/strling/blob/main/bindings/rust/docs/api_reference.md) for the facade layout.
 
 ## Proposed public installation
 

@@ -64,6 +64,52 @@ class TargetProfileCurrencyTests(unittest.TestCase):
 
 
 class PublicCredibilityTests(unittest.TestCase):
+    def test_package_homepages(self) -> None:
+        site = "https://strling-lang.github.io/"
+        for manifest in (
+            "Cargo.toml",
+            "bindings/cpp/conanfile.py",
+            "bindings/csharp/src/STRling/STRling.csproj",
+            "bindings/dart/pubspec.yaml",
+            "bindings/fsharp/src/STRling.FSharp/STRling.FSharp.fsproj",
+            "bindings/java/pom.xml",
+            "bindings/jvm/pom.xml",
+            "bindings/kotlin/build.gradle.kts",
+            "bindings/lua/strling-template.rockspec",
+            "bindings/perl/dist.ini",
+            "bindings/php/composer.json",
+            "bindings/python/pyproject.toml",
+            "bindings/r/DESCRIPTION",
+            "bindings/ruby/strling.gemspec",
+            "bindings/ruby/strling.gemspec.template",
+            "bindings/typescript/package.json",
+        ):
+            with self.subTest(manifest=manifest):
+                text = (ROOT / manifest).read_text(encoding="utf-8")
+                match = re.search(
+                    r'(?im)^\s*(?:s\.)?"?(?:homepage"?\s*[:=]|URL:|<url>|'
+                    r'<PackageProjectUrl>|url\.set\()\s*["\x27]?(https://[^\s"\x27<,]+)',
+                    text,
+                )
+                self.assertIsNotNone(match)
+                self.assertEqual(match[1], site)
+
+    def test_package_readme_links(self) -> None:
+        source = "https://github.com/strling-lang/strling/blob/main/"
+        for path in (ROOT / "bindings").glob("*/README.md"):
+            if path.parent.name in {"lab-wasm", "interop"}:
+                continue
+            with self.subTest(path=path):
+                text = path.read_text(encoding="utf-8")
+                links = re.findall(r"\]\(([^ )]+)\)", text)
+                self.assertIn("https://strling-lang.github.io/", links)
+                for link in links:
+                    self.assertFalse(link.startswith("../"), link)
+                    if link.startswith(source):
+                        target = link.removeprefix(source).split("#")[0]
+                        self.assertTrue((ROOT / target).is_file(), link)
+
+
     def test_binding_api_references_are_nonempty_and_reject_retired_guidance(
         self,
     ) -> None:

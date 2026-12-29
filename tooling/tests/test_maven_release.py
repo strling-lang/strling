@@ -105,7 +105,7 @@ def fixture_files(tmp_path):
         pom = tmp_path / name / "pom.xml"
         pom.parent.mkdir()
         pom.write_text(f"""<project><groupId>io.github.strling-lang</groupId><artifactId>{name}</artifactId><version>4.0.0</version>
-<name>STRling</name><description>Canonical adapter</description><url>https://github.com/strling-lang/strling</url>
+<name>STRling</name><description>Canonical adapter</description><url>https://strling-lang.github.io/</url>
 <licenses><license><name>Apache License 2.0</name><url>https://www.apache.org/licenses/LICENSE-2.0</url></license></licenses><developers><developer><name>STRling Team</name></developer></developers><scm><connection>scm:git:https://github.com/strling-lang/strling.git</connection><developerConnection>scm:git:ssh://git@github.com/strling-lang/strling.git</developerConnection><url>https://github.com/strling-lang/strling</url></scm></project>""")
         if name == "strling":
             pom.write_text(

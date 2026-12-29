@@ -34,7 +34,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/strling-lang/strling"
+Homepage = "https://strling-lang.github.io/"
 Documentation = "https://github.com/strling-lang/strling/tree/main/docs"
 Issues = "https://github.com/strling-lang/strling/issues"
 

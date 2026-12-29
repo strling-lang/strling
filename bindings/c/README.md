@@ -1,9 +1,11 @@
 # STRling for C
 
+[Website](https://strling-lang.github.io/) · [Docs](https://strling-lang.github.io/docs/) · [Packages](https://strling-lang.github.io/packages/)
+
 STRling 4.0.3 public installation requires the separately authorized release.
 Check the release certificate for public availability and independent acceptance.
 Candidate tests use staged artifacts; certification alone does not prove publication.
-See the [support matrix](../../docs/support-matrix.md) for exact supported scopes.
+See the [support matrix](https://github.com/strling-lang/strling/blob/main/docs/support-matrix.md) for exact supported scopes.
 
 This package is a thin C adapter over the generated `strling.c-abi` v1
 surface. It owns byte-envelope conveniences, C allocation handles, and Simply
@@ -55,7 +57,7 @@ they do not implement an AST or regex emitter.
 retain their registered lexical-shape guarantees and are not semantic
 validators.
 
-See [the API reference](docs/api_reference.md) for ownership and compatibility
+See [the API reference](https://github.com/strling-lang/strling/blob/main/bindings/c/docs/api_reference.md) for ownership and compatibility
 details.
 
 ## Product compatibility

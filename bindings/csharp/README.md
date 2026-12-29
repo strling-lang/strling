@@ -1,9 +1,11 @@
 # STRling — C# adapter
 
+[Website](https://strling-lang.github.io/) · [Docs](https://strling-lang.github.io/docs/) · [Packages](https://strling-lang.github.io/packages/)
+
 STRling 4.0.3 public installation requires the separately authorized release.
 Check the release certificate for public availability and independent acceptance.
 Candidate tests use staged artifacts; certification alone does not prove publication.
-See the [support matrix](../../docs/support-matrix.md) for exact supported scopes.
+See the [support matrix](https://github.com/strling-lang/strling/blob/main/docs/support-matrix.md) for exact supported scopes.
 
 The C# package is an idiomatic facade over the canonical STRling compiler. It
 constructs canonical requests, calls the governed `strling.c-abi` v1 native
@@ -81,8 +83,8 @@ Native load, ABI, transport, protocol, and closed-client failures use distinct
 stable exception identities. Canonical compiler failures remain canonical
 results and diagnostics rather than being rewritten as host semantics.
 
-See the repository [specification](../../spec/README.md) and
-[architecture](../../governance/architecture.md) for normative contracts.
+See the repository [specification](https://github.com/strling-lang/strling/blob/main/spec/README.md) and
+[architecture](https://github.com/strling-lang/strling/blob/main/governance/architecture.md) for normative contracts.
 
 ## Product compatibility
 

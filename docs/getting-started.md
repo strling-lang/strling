@@ -1,5 +1,8 @@
 # Getting started with STRling 4.0
 
+Try a pattern in [STRling Lab](https://strling-lang.github.io/lab/) or find your language in the
+[package directory](https://strling-lang.github.io/packages/).
+
 STRling compiles pattern intent into a target-specific artifact. It does not
 execute a regex engine for your application. Use Semantic STRling for textual
 authoring, Simply for programmatic construction, and the regex frontend for

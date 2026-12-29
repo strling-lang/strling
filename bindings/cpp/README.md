@@ -1,9 +1,11 @@
 # STRling C++ adapter
 
+[Website](https://strling-lang.github.io/) · [Docs](https://strling-lang.github.io/docs/) · [Packages](https://strling-lang.github.io/packages/)
+
 STRling 4.0.3 public installation requires the separately authorized release.
 Check the release certificate for public availability and independent acceptance.
 Candidate tests use staged artifacts; certification alone does not prove publication.
-See the [support matrix](../../docs/support-matrix.md) for exact supported scopes.
+See the [support matrix](https://github.com/strling-lang/strling/blob/main/docs/support-matrix.md) for exact supported scopes.
 
 The C++17 package is an idiomatic RAII facade over the governed STRling C/native
 boundary. It does not contain a parser, compiler, IR, emitter, target model, or
@@ -76,8 +78,8 @@ The printed response is the native protocol envelope: check
 Check both `result.status="success"` and
 `result.compile_result.outcome="succeeded"` before consuming semantic output.
 
-See [the API reference](docs/api_reference.md) and the
-[canonical specification](../../spec/README.md).
+See [the API reference](https://github.com/strling-lang/strling/blob/main/bindings/cpp/docs/api_reference.md) and the
+[canonical specification](https://github.com/strling-lang/strling/blob/main/spec/README.md).
 
 ## Product compatibility
 

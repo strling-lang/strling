@@ -77,7 +77,7 @@ publishing {
             pom {
                 name.set("STRling Kotlin adapter")
                 description.set("Thin Kotlin adapter for the canonical STRling compiler")
-                url.set("https://github.com/strling-lang/strling")
+                url.set("https://strling-lang.github.io/")
                 licenses { license { name.set("Apache License 2.0"); url.set("https://www.apache.org/licenses/LICENSE-2.0") } }
                 developers { developer { id.set("strling-lang"); name.set("STRling Team") } }
                 scm {

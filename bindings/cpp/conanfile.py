@@ -16,6 +16,7 @@ from conan.tools.env import Environment
 class StrlingConan(ConanFile):
     name = "strling"
     license = "Apache-2.0"
+    homepage = "https://strling-lang.github.io/"
     url = "https://github.com/strling-lang/strling"
     description = "Canonical STRling compiler with C++17 and C adapters"
     package_type = "static-library"

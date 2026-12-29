@@ -1,9 +1,11 @@
 # STRling — F# adapter
 
+[Website](https://strling-lang.github.io/) · [Docs](https://strling-lang.github.io/docs/) · [Packages](https://strling-lang.github.io/packages/)
+
 STRling 4.0.3 public installation requires the separately authorized release.
 Check the release certificate for public availability and independent acceptance.
 Candidate tests use staged artifacts; certification alone does not prove publication.
-See the [support matrix](../../docs/support-matrix.md) for exact supported scopes.
+See the [support matrix](https://github.com/strling-lang/strling/blob/main/docs/support-matrix.md) for exact supported scopes.
 
 The `STRling.FSharp` package is an idiomatic F# projection over the shared C#
 `STRling` adapter and the canonical native compiler. It does not own another
@@ -60,8 +62,8 @@ transport, protocol, and closed-client failures retain the stable C# adapter
 exception identities. The F# layer adds projections only and cannot create a
 second native route or host-owned compiler behavior.
 
-See the repository [specification](../../spec/README.md) and
-[architecture](../../governance/architecture.md) for normative contracts.
+See the repository [specification](https://github.com/strling-lang/strling/blob/main/spec/README.md) and
+[architecture](https://github.com/strling-lang/strling/blob/main/governance/architecture.md) for normative contracts.
 
 ## Proposed public installation
 

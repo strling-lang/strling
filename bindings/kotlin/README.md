@@ -1,9 +1,11 @@
 # STRling Kotlin adapter
 
+[Website](https://strling-lang.github.io/) · [Docs](https://strling-lang.github.io/docs/) · [Packages](https://strling-lang.github.io/packages/)
+
 STRling 4.0.3 public installation requires the separately authorized release.
 Check the release certificate for public availability and independent acceptance.
 Candidate tests use staged artifacts; certification alone does not prove publication.
-See the [support matrix](../../docs/support-matrix.md) for exact supported scopes.
+See the [support matrix](https://github.com/strling-lang/strling/blob/main/docs/support-matrix.md) for exact supported scopes.
 
 The Kotlin package is an idiomatic thin facade over the same
 `io.github.strling-lang:strling-jvm` bridge used by Java. It contains no independent
@@ -30,9 +32,9 @@ python tooling/jvm_adapter_package.py --install-product --skip-tests
 
 The adapter targets Java 11 bytecode. Release-package build certification uses
 the governed JDK 21 SDK on Windows x86_64; the current
-[release policy](../../docs/release-policy.md) defines the exact scope. Runtime
+[release policy](https://github.com/strling-lang/strling/blob/main/docs/release-policy.md) defines the exact scope. Runtime
 calls require an absolute path to the matching native product. Follow the
-[shared bridge instructions](../jvm/README.md) to build it from the authenticated
+[shared bridge instructions](https://github.com/strling-lang/strling/blob/main/bindings/jvm/README.md) to build it from the authenticated
 source revision. Canonical JAR installation preserves strict dependency
 verification; plain `mvn install` is not a replacement for that assembly step.
 These source-build commands do not publish packages.
@@ -73,9 +75,9 @@ and implicit rendering are rejected.
 semantic validity, so the host adapter deliberately does not strengthen these
 helpers with local validation.
 
-See the [Kotlin API reference](docs/api_reference.md), the
-[shared JVM bridge](../jvm/README.md), and the
-[migration certification](../../docs/migration/jvm-adapter-migration.md).
+See the [Kotlin API reference](https://github.com/strling-lang/strling/blob/main/bindings/kotlin/docs/api_reference.md), the
+[shared JVM bridge](https://github.com/strling-lang/strling/blob/main/bindings/jvm/README.md), and the
+[migration certification](https://github.com/strling-lang/strling/blob/main/docs/migration/jvm-adapter-migration.md).
 
 ## Proposed public installation
 

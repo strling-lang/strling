@@ -1,9 +1,11 @@
 # STRling PHP adapter
 
+[Website](https://strling-lang.github.io/) · [Docs](https://strling-lang.github.io/docs/) · [Packages](https://strling-lang.github.io/packages/)
+
 STRling 4.0.3 public installation requires the separately authorized release.
 Check the release certificate for public availability and independent acceptance.
 Candidate tests use staged artifacts; certification alone does not prove publication.
-See the [support matrix](../../docs/support-matrix.md) for exact supported scopes.
+See the [support matrix](https://github.com/strling-lang/strling/blob/main/docs/support-matrix.md) for exact supported scopes.
 
 This package is a thin PHP 8.2+ projection of the canonical STRling compiler. It uses the PHP FFI extension to call a caller-selected `strling.c-abi` version 1 library. It owns request construction, host data projection, and native lifecycle only; no PHP parser, semantic model, validator, target planner, or emitter remains.
 
@@ -45,7 +47,7 @@ $client->close();
 
 Generated helpers record lexical-shape recipes; they do not promise semantic validity. The adapter rejects relative or missing paths, disabled FFI, ABI mismatch, missing symbols, malformed or oversized transport, duplicate JSON properties, release failure, and use after close. There is no ambient loading or fallback compiler.
 
-See the [canonical interop contract](../../spec/interop/1.0/README.md) and the [migration record](../../docs/migration/dynamic-language-adapter-migration.md).
+See the [canonical interop contract](https://github.com/strling-lang/strling/blob/main/spec/interop/1.0/README.md) and the [migration record](https://github.com/strling-lang/strling/blob/main/docs/migration/dynamic-language-adapter-migration.md).
 
 ## Proposed public installation
 

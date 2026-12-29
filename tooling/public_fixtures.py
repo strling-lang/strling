@@ -272,7 +272,7 @@ def protocol_fixture(
                 "version": version,
                 "sha": next(iter(subjects.values())),
                 "info": description,
-                "homepage_uri": "https://github.com/strling-lang/strling",
+                "homepage_uri": "https://strling-lang.github.io/",
                 "licenses": ["Apache-2.0"],
                 "source_code_uri": "https://github.com/strling-lang/strling",
             },

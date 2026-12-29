@@ -77,6 +77,7 @@ class PublicCredibilityTests(unittest.TestCase):
             "bindings/kotlin/build.gradle.kts",
             "bindings/lua/strling-template.rockspec",
             "bindings/perl/dist.ini",
+            "bindings/perl/Makefile.PL",
             "bindings/php/composer.json",
             "bindings/python/pyproject.toml",
             "bindings/r/DESCRIPTION",
@@ -87,12 +88,16 @@ class PublicCredibilityTests(unittest.TestCase):
             with self.subTest(manifest=manifest):
                 text = (ROOT / manifest).read_text(encoding="utf-8")
                 match = re.search(
-                    r'(?im)^\s*(?:s\.)?"?(?:homepage"?\s*[:=]|URL:|<url>|'
+                    r'(?im)^\s*(?:s\.)?"?(?:homepage"?\s*(?:=>|[:=])|URL:|<url>|'
                     r'<PackageProjectUrl>|url\.set\()\s*["\x27]?(https://[^\s"\x27<,]+)',
                     text,
                 )
                 self.assertIsNotNone(match)
                 self.assertEqual(match[1], site)
+
+    def test_python_user_documentation(self) -> None:
+        project = (ROOT / "bindings/python/pyproject.toml").read_text(encoding="utf-8")
+        self.assertIn('Documentation = "https://strling-lang.github.io/docs/"', project)
 
     def test_package_readme_links(self) -> None:
         source = "https://github.com/strling-lang/strling/blob/main/"

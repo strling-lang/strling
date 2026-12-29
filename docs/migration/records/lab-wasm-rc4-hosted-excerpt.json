@@ -1,0 +1,60 @@
+{
+    "status": "passed",
+    "publication_authorized": false,
+    "operation_id": "certification.release-candidate-integrity",
+    "hosted_run": 44983451950,
+    "attempt": 1,
+    "receipt_sha256": "28cc3e590c8d8763c27c9b51774e619d53ac1bfe066157dc5c87624a2593d997",
+    "certification": {
+        "certification_state": "CLOUD_VERIFIED",
+        "verified_head_sha": "c67080f17b0755a32c0a18dbb784fb623b5611ad",
+        "certified_source_sha": "bab5a0aaf8d04a437d5c5f1aac3379a3c0511702",
+        "evidence_root_sha256": "95753563a98e1473fc065fa0256f058075ee702bf3706f661b154dccc9583a76",
+        "attestation_sha256": "9ed60971bc08247b2f207864b3a912ca0f490a0a644c5d75e1670368a89614fa",
+        "waiver_inventory": [
+            "WVR-SEC-VSCE-LICENSE-001"
+        ],
+        "profile_results": [
+            {
+                "counts": {
+                    "failed": 0,
+                    "incomplete": 0,
+                    "not_applicable": 0,
+                    "not_yet_configured": 0,
+                    "not_yet_enforceable": 0,
+                    "passed": 125,
+                    "unavailable": 0,
+                    "waived": 1
+                },
+                "definition_fingerprint": "7823fcc3511542bc1b39ce9928081ab7cc397fbe79baa3acecfb7f929bd63507",
+                "definition_version": "1.34.0",
+                "evidence_fingerprint": "11653140ae4605f9ff6a2e8368ba880630ebeae0fd82f02d4127224720926b55",
+                "evidence_path": "evidence/profile-full/profile-full.json",
+                "exit_code": 0,
+                "operation_count": 126,
+                "profile": "full",
+                "status": "waived"
+            },
+            {
+                "counts": {
+                    "failed": 0,
+                    "incomplete": 0,
+                    "not_applicable": 0,
+                    "not_yet_configured": 0,
+                    "not_yet_enforceable": 0,
+                    "passed": 125,
+                    "unavailable": 0,
+                    "waived": 1
+                },
+                "definition_fingerprint": "805797b84bfc68fad7153ca6ad2a34455212d92ab7cb423b306b6eb9fca6496b",
+                "definition_version": "1.34.0",
+                "evidence_fingerprint": "badb71001f5a0528147bba96019b75d767ed764a38953b2d61bdbda0d748d963",
+                "evidence_path": "evidence/profile-release/profile-release.json",
+                "exit_code": 0,
+                "operation_count": 126,
+                "profile": "release",
+                "status": "waived"
+            }
+        ]
+    }
+}

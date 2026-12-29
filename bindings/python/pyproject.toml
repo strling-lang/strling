@@ -35,7 +35,8 @@ classifiers = [
 
 [project.urls]
 Homepage = "https://strling-lang.github.io/"
-Documentation = "https://github.com/strling-lang/strling/tree/main/docs"
+Documentation = "https://strling-lang.github.io/docs/"
+Repository = "https://github.com/strling-lang/strling"
 Issues = "https://github.com/strling-lang/strling/issues"
 
 [tool.pytest.ini_options]

@@ -24,7 +24,7 @@ jobs:
                   persist-credentials: false
             - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
               with:
-                  ref: 59f62e68ed72475b5cceb8ee5c8e80844ee3e2b0
+                  ref: 38a5157f81055d630eb085b1111ea5f5d5bb9172
                   path: trusted
                   persist-credentials: false
             - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
@@ -43,10 +43,8 @@ jobs:
                   set -euo pipefail
                   python -m pip install jsonschema==4.10.3 PyYAML==6.0.1
                   (cd workflow && python -m unittest tooling.tests.test_lab_wasm_rc4_publication)
-                  python -I trusted/tooling/candidate_integrity.py \
-                    --repository-root evidence --trust-root trusted \
-                    --bundle evidence/tests/certification/release-candidate/1.0/current \
-                    --json > certification.json
+                  python -I trusted/tooling/closed_certification_integrity.py \
+                    --repository-root evidence --subject lab-wasm-rc4 --json > certification.json
                   cd workflow
                   python - <<'PY'
                   from pathlib import Path
@@ -55,7 +53,25 @@ jobs:
                   spec = rc4.load(rc4.POLICY)
                   root = Path("../evidence").resolve()
                   bundle = root / "tests/certification/release-candidate/1.0/current"
-                  rc4.verify_certification(root, bundle, rc4.load(Path("../certification.json")), spec)
+                  closed = rc4.load(Path("../certification.json"))
+                  rc4.require(closed["status"] == "preserved-historical-certification"
+                              and closed["closure_sha"] == spec["closure_commit"]
+                              and closed["original_verifier_sha"] == spec["trusted_verifier"]
+                              and closed["certified_source_sha"] == spec["certified_source"]
+                              and closed["evidence_root_sha256"] == spec["certified_root"]
+                              and closed["current_release_certification"] is False
+                              and closed["publication_authorized"] is False
+                              and closed["waiver_renewed"] is False,
+                              "Historical certification identity differs")
+                  excerpt = Path("docs/migration/records/lab-wasm-rc4-hosted-excerpt.json")
+                  rc4.require(rc4.sha(excerpt.read_bytes()) == "1747c4fa7ab57f0cd52c5354ca796fe8f58be262a5998be307dc189fb91cf86b",
+                              "Hosted receipt excerpt changed")
+                  receipt = rc4.load(excerpt)
+                  rc4.require(receipt["hosted_run"] == closed["accepted_hosted_run"]["id"]
+                              and str(receipt["hosted_run"]) == spec["hosted_certification_run"]
+                              and str(receipt["attempt"]) == spec["hosted_certification_attempt"],
+                              "Wrong historical run or attempt")
+                  rc4.verify_certification(root, bundle, receipt, spec)
                   tag = spec["tag"]
                   target = rc4.api(spec, f"commits/{tag}")
                   rc4.require(target["sha"] == spec["adapter_source"]

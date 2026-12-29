@@ -1,0 +1,270 @@
+record_version: 2.0.0
+title: Prepare the STRling 4.0.4 package hyperlink correction
+status: in_progress
+objective: Project the next patch without changing semantic behavior or granting publication authority.
+scope:
+    diff:
+        base: 0bb9cf4c3e4917853ffaed3b2b5fdb7008bc4457
+        head: working-tree
+    allowed_paths:
+        - Cargo.lock
+        - Cargo.toml
+        - README.md
+        - bindings/c/CMakeLists.txt
+        - bindings/c/README.md
+        - bindings/c/include/strling.h
+        - bindings/cpp/CMakeLists.txt
+        - bindings/cpp/README.md
+        - bindings/cpp/include/strling/native.hpp
+        - bindings/csharp/README.md
+        - bindings/csharp/src/STRling.Cli/STRling.Cli.csproj
+        - bindings/csharp/src/STRling/STRling.csproj
+        - bindings/dart/CHANGELOG.md
+        - bindings/dart/README.md
+        - bindings/dart/lib/src/native_client.dart
+        - bindings/dart/pubspec.yaml
+        - bindings/fsharp/README.md
+        - bindings/fsharp/src/STRling.FSharp/STRling.FSharp.fsproj
+        - bindings/go/README.md
+        - bindings/go/native_cgo.go
+        - bindings/interop/src/product_version.rs
+        - bindings/java/README.md
+        - bindings/java/pom.xml
+        - bindings/java/src/main/java/com/strling/Strling.java
+        - bindings/jvm/README.md
+        - bindings/jvm/pom.xml
+        - bindings/jvm/src/main/java/com/strling/jvm/NativeClient.java
+        - bindings/kotlin/README.md
+        - bindings/kotlin/build.gradle.kts
+        - bindings/kotlin/gradle.lockfile
+        - bindings/kotlin/gradle/verification-metadata.xml
+        - bindings/kotlin/src/main/kotlin/strling/STRling.kt
+        - bindings/lua/README.md
+        - bindings/lua/src/adapter.lua
+        - bindings/perl/README.md
+        - bindings/perl/dist.ini
+        - bindings/perl/lib/STRling.pm
+        - bindings/php/README.md
+        - bindings/php/composer.json
+        - bindings/php/composer.lock
+        - bindings/php/src/STRling.php
+        - bindings/python/README.md
+        - bindings/python/pyproject.toml
+        - bindings/python/src/STRling/_product_version.py
+        - bindings/r/DESCRIPTION
+        - bindings/r/README.md
+        - bindings/ruby/README.md
+        - bindings/ruby/lib/strling.rb
+        - bindings/rust/README.md
+        - bindings/swift/README.md
+        - bindings/swift/Sources/STRling/Version.swift
+        - bindings/typescript/README.md
+        - bindings/typescript/package-lock.json
+        - bindings/typescript/package.json
+        - bindings/typescript/src/STRling/product_version.ts
+        - docs/ci_cd_setup.md
+        - docs/getting-started.md
+        - docs/migration-guide.md
+        - docs/migration/records/package-links-404.yaml
+        - docs/project_architecture_strategy.md
+        - docs/release-policy.md
+        - docs/releasing.md
+        - docs/support-matrix.md
+        - governance/change-control.json
+        - governance/contracts/snapshots/c-public-api.json
+        - governance/contracts/snapshots/cpp-public-api.json
+        - governance/contracts/snapshots/csharp-public-api.json
+        - governance/contracts/snapshots/fsharp-public-api.json
+        - governance/contracts/snapshots/php-public-api.json
+        - governance/public-distribution.json
+        - governance/release-policy.json
+        - governance/schemas/public-distribution.schema.json
+        - governance/security-policy.json
+        - governance/waivers/WVR-SEC-VSCE-LICENSE-001.yaml
+        - tests/adapters/3.0/release-graph.json
+        - tests/adapters/dotnet-3.0/release-graph.json
+        - tests/certification/performance-resource/1.0/runner/Cargo.lock
+        - tests/certification/release-supply-chain/1.0/jvm-product-builds.json
+        - tests/documentation/1.0/manifest.json
+        - tooling/release_supply_chain.py
+        - tooling/tests/test_public_distribution.py
+        - tooling/tests/test_public_verification_boundaries.py
+        - tooling/tests/test_publication_protocol_regressions.py
+        - tooling/tests/test_release_policy.py
+    forbidden_paths:
+        - core/**
+        - spec/**
+        - .github/**
+        - governance/*trust.json
+        - tests/certification/release-candidate/1.0/current/**
+    expected_files:
+        - Cargo.lock
+        - Cargo.toml
+        - README.md
+        - bindings/c/CMakeLists.txt
+        - bindings/c/README.md
+        - bindings/c/include/strling.h
+        - bindings/cpp/CMakeLists.txt
+        - bindings/cpp/README.md
+        - bindings/cpp/include/strling/native.hpp
+        - bindings/csharp/README.md
+        - bindings/csharp/src/STRling.Cli/STRling.Cli.csproj
+        - bindings/csharp/src/STRling/STRling.csproj
+        - bindings/dart/CHANGELOG.md
+        - bindings/dart/README.md
+        - bindings/dart/lib/src/native_client.dart
+        - bindings/dart/pubspec.yaml
+        - bindings/fsharp/README.md
+        - bindings/fsharp/src/STRling.FSharp/STRling.FSharp.fsproj
+        - bindings/go/README.md
+        - bindings/go/native_cgo.go
+        - bindings/interop/src/product_version.rs
+        - bindings/java/README.md
+        - bindings/java/pom.xml
+        - bindings/java/src/main/java/com/strling/Strling.java
+        - bindings/jvm/README.md
+        - bindings/jvm/pom.xml
+        - bindings/jvm/src/main/java/com/strling/jvm/NativeClient.java
+        - bindings/kotlin/README.md
+        - bindings/kotlin/build.gradle.kts
+        - bindings/kotlin/gradle.lockfile
+        - bindings/kotlin/gradle/verification-metadata.xml
+        - bindings/kotlin/src/main/kotlin/strling/STRling.kt
+        - bindings/lua/README.md
+        - bindings/lua/src/adapter.lua
+        - bindings/perl/README.md
+        - bindings/perl/dist.ini
+        - bindings/perl/lib/STRling.pm
+        - bindings/php/README.md
+        - bindings/php/composer.json
+        - bindings/php/composer.lock
+        - bindings/php/src/STRling.php
+        - bindings/python/README.md
+        - bindings/python/pyproject.toml
+        - bindings/python/src/STRling/_product_version.py
+        - bindings/r/DESCRIPTION
+        - bindings/r/README.md
+        - bindings/ruby/README.md
+        - bindings/ruby/lib/strling.rb
+        - bindings/rust/README.md
+        - bindings/swift/README.md
+        - bindings/swift/Sources/STRling/Version.swift
+        - bindings/typescript/README.md
+        - bindings/typescript/package-lock.json
+        - bindings/typescript/package.json
+        - bindings/typescript/src/STRling/product_version.ts
+        - docs/ci_cd_setup.md
+        - docs/getting-started.md
+        - docs/migration-guide.md
+        - docs/migration/records/package-links-404.yaml
+        - docs/project_architecture_strategy.md
+        - docs/release-policy.md
+        - docs/releasing.md
+        - docs/support-matrix.md
+        - governance/change-control.json
+        - governance/contracts/snapshots/c-public-api.json
+        - governance/contracts/snapshots/cpp-public-api.json
+        - governance/contracts/snapshots/csharp-public-api.json
+        - governance/contracts/snapshots/fsharp-public-api.json
+        - governance/contracts/snapshots/php-public-api.json
+        - governance/public-distribution.json
+        - governance/release-policy.json
+        - governance/schemas/public-distribution.schema.json
+        - governance/security-policy.json
+        - governance/waivers/WVR-SEC-VSCE-LICENSE-001.yaml
+        - tests/adapters/3.0/release-graph.json
+        - tests/adapters/dotnet-3.0/release-graph.json
+        - tests/certification/performance-resource/1.0/runner/Cargo.lock
+        - tests/certification/release-supply-chain/1.0/jvm-product-builds.json
+        - tests/documentation/1.0/manifest.json
+        - tooling/release_supply_chain.py
+        - tooling/tests/test_public_distribution.py
+        - tooling/tests/test_public_verification_boundaries.py
+        - tooling/tests/test_publication_protocol_regressions.py
+        - tooling/tests/test_release_policy.py
+    permitted_generated_changes:
+        - dotnet-adapter-release-graph
+        - jvm-adapter-release-graph
+        - kotlin-product-verification
+        - package-manager-lockfiles
+        - product-support-matrix
+        - public-contract-snapshots
+        - release-policy-documentation
+        - version-synchronized-metadata
+    expected_generated_outputs:
+        - dotnet-adapter-release-graph
+        - jvm-adapter-release-graph
+        - kotlin-product-verification
+        - package-manager-lockfiles
+        - product-support-matrix
+        - public-contract-snapshots
+        - release-policy-documentation
+        - version-synchronized-metadata
+    required_verification_levels:
+        - contract
+        - unit
+        - integration
+        - quality
+    bounded_exemptions: []
+change_classification:
+    semantic_change:
+        level: none
+        evidence:
+            - Canonical compiler semantics, diagnostics and supported target behavior remain in force.
+    public_api_change:
+        level: intentional-correction
+        affected_surfaces:
+            - c-public-api
+            - cpp-public-api
+            - csharp-public-api
+            - fsharp-public-api
+            - php-public-api
+        evidence:
+            - Existing binding version identities advance to 4.0.4. Public API shapes and canonical semantics are preserved.
+    diagnostic_change:
+        level: none
+        evidence:
+            - Canonical compiler semantics, diagnostics and supported target behavior remain in force.
+    target_behavior_change:
+        level: none
+        evidence:
+            - Canonical compiler semantics, diagnostics and supported target behavior remain in force.
+    generated_output_change:
+        level: intentional-correction
+        evidence:
+            - Regenerate registered version, package, and documentation projections for the authorized coordinate and exact
+              active waiver inventory.
+    schema_change:
+        level: intentional-correction
+        evidence:
+            - Register the exact 4.0.4 coordinate with the existing ConanCenter deferral. Preserve prior candidate coordinates
+              and mandatory checks.
+    architecture_change:
+        level: none
+        evidence: []
+    documentation_only: false
+    internal_implementation: true
+required_verification:
+    - name: Project product metadata
+      command: python tooling/sync_versions.py --check
+      expected_result: All coordinated package versions match 4.0.4.
+    - name: Verify release policy
+      command: python tooling/release_policy.py --check
+      expected_result: Registry destinations, independent versions and release controls remain governed.
+    - name: Verify release scope
+      command: python tooling/governance.py
+      expected_result: Exact change scope, classification and architecture checks pass.
+checkpoints:
+    - name: Confirm package identities and bounded license waiver
+      status: passed
+      evidence:
+          - check: Registry availability and dependency integrity
+            result: passed
+            details: No 4.0.4 coordinates were found on the governed channels. The owner approved renewal through 2027-01-28 UTC after all ten pinned VSCE package and license file hashes matched. No scope expansion.
+          - check: JVM reproducibility and contract generation
+            result: passed
+            details: Two clean builds per JDK produced identical canonical JARs within each JDK. The five affected API snapshots changed only in product version values.
+    - name: Fresh certification and protected publication
+      status: in_progress
+      evidence: []
+commits: []

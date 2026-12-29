@@ -9,7 +9,7 @@
 
 namespace strling {
 
-inline constexpr std::string_view package_version = "4.0.3";
+inline constexpr std::string_view package_version = "4.0.4";
 
 class response final {
 public:

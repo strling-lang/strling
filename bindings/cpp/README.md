@@ -2,7 +2,7 @@
 
 [Website](https://strling-lang.github.io/) · [Docs](https://strling-lang.github.io/docs/) · [Packages](https://strling-lang.github.io/packages/)
 
-STRling 4.0.3 public installation requires the separately authorized release.
+STRling 4.0.4 public installation requires the separately authorized release.
 Check the release certificate for public availability and independent acceptance.
 Candidate tests use staged artifacts; certification alone does not prove publication.
 See the [support matrix](https://github.com/strling-lang/strling/blob/main/docs/support-matrix.md) for exact supported scopes.
@@ -83,7 +83,7 @@ See [the API reference](https://github.com/strling-lang/strling/blob/main/bindin
 
 ## Product compatibility
 
-Fourth Edition packages require the exact 4.0.3 native product identity in
+Fourth Edition packages require the exact 4.0.4 native product identity in
 addition to ABI 1 and protocol 1.0.0. Dynamic loaders check the bounded binary
 product marker before loading; installed CMake packages check their static
 archive during configuration. Unmarked older kernels and mismatched product
@@ -98,7 +98,7 @@ installation above. The following coordinate is reserved in the STRling
 verification contract for a possible future ConanCenter deployment:
 
 ```bash
-conan install --requires=strling/4.0.3 --build=never
+conan install --requires=strling/4.0.4 --build=never
 ```
 
 Configure only the exact approved public Conan remote and registered host/build profile from the release handoff before this command. No Conan Center availability or alternate ABI/platform is implied. The binary consumer uses `--build=never`.

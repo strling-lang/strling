@@ -1,6 +1,6 @@
 {
     "name": "strling/strling",
-    "version": "4.0.3",
+    "version": "4.0.4",
     "description": "Thin PHP FFI adapter for the canonical STRling compiler",
     "homepage": "https://strling-lang.github.io/",
     "type": "library",

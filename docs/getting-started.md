@@ -8,9 +8,10 @@ execute a regex engine for your application. Use Semantic STRling for textual
 authoring, Simply for programmatic construction, and the regex frontend for
 explicit compatibility imports.
 
-STRling 4.0.3 is not yet publicly published. Public installation commands in
-this guide and the binding guides are proposed release commands. Candidate
-validation uses independently built staged packages, not public 4.0.3 downloads.
+[STRling 4.0.3](https://github.com/strling-lang/strling/releases/tag/v4.0.3)
+was published on November 19, 2026. Use the [package directory](https://strling-lang.github.io/packages/)
+to check availability for your language. The commands below target 4.0.4 and
+require publication of that version before public installation.
 The [4.0.0 partial-publication record](migration/publication-400-partial.md)
 preserves the earlier release's actual outcomes.
 Check the [support matrix](support-matrix.md) before selecting an operating
@@ -64,7 +65,7 @@ frontend. Neither command infers a target from the filename or host runtime.
 After a separately authorized public release, the proposed command is:
 
 ```bash
-python -m pip install "STRling==4.0.3"
+python -m pip install "STRling==4.0.4"
 ```
 
 The Supported package scope is CPython 3.12 on the exact registered Windows and

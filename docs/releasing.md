@@ -10,7 +10,7 @@ package metadata or release automation.
 
 ## Current preparation boundary
 
-STRling `4.0.3` is the owner-authorized fix-forward identity and active coordinated
+STRling `4.0.4` is the website metadata patch candidate and active coordinated
 package projection. The version generator reads `product/version` in the release
 policy and validates the complete inventory before updating any file. Independent
 specification, protocol, ABI, transport-crate, and editor versions are preserved.

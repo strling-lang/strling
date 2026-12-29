@@ -2,7 +2,7 @@
 
 [Website](https://strling-lang.github.io/) · [Docs](https://strling-lang.github.io/docs/) · [Packages](https://strling-lang.github.io/packages/)
 
-STRling 4.0.3 public installation requires the separately authorized release.
+STRling 4.0.4 public installation requires the separately authorized release.
 Check the release certificate for public availability and independent acceptance.
 Candidate tests use staged artifacts; certification alone does not prove publication.
 See the [support matrix](https://github.com/strling-lang/strling/blob/main/docs/support-matrix.md) for exact supported scopes.
@@ -54,7 +54,7 @@ See the [canonical interop contract](https://github.com/strling-lang/strling/blo
 After separately authorized publication, the exact proposed coordinate is:
 
 ```bash
-git clone --branch php-v4.0.3 --single-branch https://github.com/strling-lang/strling.git
+git clone --branch php-v4.0.4 --single-branch https://github.com/strling-lang/strling.git
 ```
 
 Install from the authenticated `strling/bindings/php` subtree with Composer, then run the program from its consumer project root. PHP FFI must permit native calls; the bounded example runner uses `php -d ffi.enable=1 example.php <absolute-native-path>`. Do not infer a Packagist upload from this governed Git route.

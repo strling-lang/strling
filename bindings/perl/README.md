@@ -2,7 +2,7 @@
 
 [Website](https://strling-lang.github.io/) · [Docs](https://strling-lang.github.io/docs/) · [Packages](https://strling-lang.github.io/packages/)
 
-STRling 4.0.3 public installation requires the separately authorized release.
+STRling 4.0.4 public installation requires the separately authorized release.
 Check the release certificate for public availability and independent acceptance.
 Candidate tests use staged artifacts; certification alone does not prove publication.
 See the [support matrix](https://github.com/strling-lang/strling/blob/main/docs/support-matrix.md) for exact supported scopes.
@@ -47,7 +47,7 @@ See the [canonical interop contract](https://github.com/strling-lang/strling/blo
 After separately authorized publication, the exact proposed coordinate is:
 
 ```bash
-cpanm STRling@4.0.3
+cpanm STRling@4.0.4
 ```
 
 The exact approved PAUSE owner and release archive must be reconciled in the protected publication handoff. Dependency-locking limits remain Preview.

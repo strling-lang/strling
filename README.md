@@ -16,7 +16,8 @@ specifications, canonical compiler, host integrations, and developer tooling.
 Versioned contracts,
 the broader draft specification, implemented capability, and source-bound
 certification are identified separately in the linked authority documents.
-STRling 4.0.3 installation commands require the separately authorized release.
+For published packages, see the [4.0.3 release](https://github.com/strling-lang/strling/releases/tag/v4.0.3).
+STRling 4.0.4 installation commands require the separately authorized release.
 Check its release certificate for public availability and independent acceptance;
 source-bound certification alone does not prove publication. The 4.0.0 and 4.0.1 publications
 were partial and have not achieved complete public verification. Their immutable

@@ -10,14 +10,14 @@ package com.strling;
  *
  * <p>Main public entry point for the STRling library.</p>
  *
- * @version 4.0.3
+ * @version 4.0.4
  * @author STRling Team
  */
 public class Strling {
     /**
      * Library version.
      */
-    public static final String VERSION = "4.0.3";
+    public static final String VERSION = "4.0.4";
 
     /**
      * Private constructor to prevent instantiation.

@@ -110,7 +110,7 @@
             "language": "text",
             "sha256": "2b0a368b03ff280224d878617354e08d04a7efd4ffcc26799f6304d2f95483b0",
             "kind": "installation",
-            "reason": "Proposed public install or explicit local-prefix install; public 4.0.3 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
+            "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
         },
         {
@@ -118,7 +118,7 @@
             "language": "bash",
             "sha256": "d7a5f9d53f5717245b14f5b466c7a4a9a8aaab25ecb263fbc6a7cb669f3ecd00",
             "kind": "installation",
-            "reason": "Proposed public install or explicit local-prefix install; public 4.0.3 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
+            "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
         },
         {
@@ -134,7 +134,7 @@
             "language": "bash",
             "sha256": "2f291b455704e56f0c555d9b2d3a8367fe2190efe70dadf6f32eafb2bb167bbb",
             "kind": "installation",
-            "reason": "Proposed public install or explicit local-prefix install; public 4.0.3 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
+            "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
         },
         {
@@ -158,7 +158,7 @@
             "language": "bash",
             "sha256": "fade9480ead0fbc3f0d780b593454d63c6eea5409dbe7082424103481a9051ff",
             "kind": "installation",
-            "reason": "Proposed public install or explicit local-prefix install; public 4.0.3 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
+            "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
         },
         {
@@ -182,7 +182,7 @@
             "language": "bash",
             "sha256": "e3315f08fb8e038fc39b4b86e4036f9dd37c2525ad90552676db697831a841de",
             "kind": "installation",
-            "reason": "Proposed public install or explicit local-prefix install; public 4.0.3 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
+            "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
         },
         {
@@ -198,7 +198,7 @@
             "language": "bash",
             "sha256": "3d29c4e986dc2574fd111875f0b6088ddcb84280a34d1c1cdb8dbdca671907d7",
             "kind": "installation",
-            "reason": "Proposed public install or explicit local-prefix install; public 4.0.3 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
+            "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
         },
         {
@@ -214,7 +214,7 @@
             "language": "bash",
             "sha256": "6204c4c95346b34ae8664e906e792e4334b2a53063681de98987c8b18349a065",
             "kind": "installation",
-            "reason": "Proposed public install or explicit local-prefix install; public 4.0.3 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
+            "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
         },
         {
@@ -230,7 +230,7 @@
             "language": "sh",
             "sha256": "fd9755e1d3541e78f5cd23a39687ea06f03aed021ab909ba6dde868ef71b6511",
             "kind": "installation",
-            "reason": "Proposed public install or explicit local-prefix install; public 4.0.3 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
+            "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
         },
         {
@@ -278,7 +278,7 @@
             "language": "bash",
             "sha256": "68bf7477ca27269bcd69f61760e29d46bcab3f0980e3a7e4c8384f9ac7227512",
             "kind": "installation",
-            "reason": "Proposed public install or explicit local-prefix install; public 4.0.3 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
+            "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
         },
         {
@@ -318,7 +318,7 @@
             "language": "bash",
             "sha256": "4fb4752ba4bf53f4c7505a7b6d578bb318cc4a291bed41b71ed64e73f0f51985",
             "kind": "installation",
-            "reason": "Proposed public install or explicit local-prefix install; public 4.0.3 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
+            "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
         },
         {
@@ -358,7 +358,7 @@
             "language": "bash",
             "sha256": "48d9f4ed2bbc5aa6cf9a0c70346c9853706ea8fd231de51bb150f397ef034814",
             "kind": "installation",
-            "reason": "Proposed public install or explicit local-prefix install; public 4.0.3 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
+            "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
         },
         {
@@ -374,7 +374,7 @@
             "language": "bash",
             "sha256": "97ee3be20f7876a55a2c30597ae6de45802ac503e42ac8f3046756d8fc21a81c",
             "kind": "installation",
-            "reason": "Proposed public install or explicit local-prefix install; public 4.0.3 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
+            "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
         },
         {
@@ -390,7 +390,7 @@
             "language": "bash",
             "sha256": "90a6b2401036488d28d579eeffe368636e3aa1b281cee9889136ebfd7425c97e",
             "kind": "installation",
-            "reason": "Proposed public install or explicit local-prefix install; public 4.0.3 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
+            "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
         },
         {
@@ -422,7 +422,7 @@
             "language": "bash",
             "sha256": "a7ff76feefda68daddfca36ec2e48f701deb53c81662d5912fe3f34e6bc2c948",
             "kind": "installation",
-            "reason": "Proposed public install or explicit local-prefix install; public 4.0.3 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
+            "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
         },
         {
@@ -438,7 +438,7 @@
             "language": "bash",
             "sha256": "3d89167f96ca989ff0811e51843c58ee294af318664f2322a4cbd77da1f5ff79",
             "kind": "installation",
-            "reason": "Proposed public install or explicit local-prefix install; public 4.0.3 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
+            "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
         },
         {
@@ -454,7 +454,7 @@
             "language": "bash",
             "sha256": "175b7a405dd5b76cc9d483ee3c61da56daea5c4e8496686e7c79fc918dfcb4e9",
             "kind": "installation",
-            "reason": "Proposed public install or explicit local-prefix install; public 4.0.3 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
+            "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
         },
         {
@@ -478,7 +478,7 @@
             "language": "bash",
             "sha256": "7abffacfb128b5a186f9a435de527ef9c16faa6953428d893cf163021a780b6d",
             "kind": "installation",
-            "reason": "Proposed public install or explicit local-prefix install; public 4.0.3 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
+            "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
         },
         {
@@ -494,7 +494,7 @@
             "language": "bash",
             "sha256": "79fa148fbe58d3ce70cfbd36df3c8b7338b80505c86110b6b07de1c9ce060929",
             "kind": "installation",
-            "reason": "Proposed public install or explicit local-prefix install; public 4.0.3 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
+            "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
         },
         {
@@ -502,7 +502,7 @@
             "language": "bash",
             "sha256": "49b93a0a38ee8b04d3e42c9ced5aa40c39df4da18486b13fe0e2bd3e2ab78303",
             "kind": "installation",
-            "reason": "Proposed public install or explicit local-prefix install; public 4.0.3 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
+            "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
         },
         {
@@ -590,7 +590,7 @@
             "language": "bash",
             "sha256": "ebf6df7749e7438c35e59622787a3ba8647629f9f56d30f9eab01bbf62acf3a7",
             "kind": "installation",
-            "reason": "Proposed public install or explicit local-prefix install; public 4.0.3 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
+            "reason": "Proposed public install or explicit local-prefix install; public 4.0.4 commands remain unexecuted pending publication, equivalent staged installation is mandatory.",
             "evidence": "release_supply_chain_full_certification and publication handoff"
         },
         {

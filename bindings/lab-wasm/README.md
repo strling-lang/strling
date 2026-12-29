@@ -50,6 +50,9 @@ $revision = git rev-parse HEAD
 Get-FileHash target/lab-tools/target/wasm32-unknown-unknown/release/strling_lab_wasm.wasm
 ```
 
+The development replay includes updated dependencies. Its digest is separate
+from the immutable [published RC4 assets](https://github.com/strling-lang/strling/releases/tag/lab-wasm-v0.1.0-rc.4).
+
 Pin and independently verify the expected bytes declared in
 [`qualification.json`](qualification.json). The GitHub qualification run
 records the exact source revision used for its rebuild. The descriptor's

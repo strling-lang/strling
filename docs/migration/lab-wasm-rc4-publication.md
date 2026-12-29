@@ -5,9 +5,18 @@ closure, source policies and asset inventory are pinned in
 [the RC4 publication specification](../../governance/lab-wasm-rc4-publication.json).
 The historical STRling 4.0.3 release remains under its existing policy.
 
+## Completed publication
+
+[Run 45199010559](https://github.com/strling-lang/strling/actions/runs/45199010559)
+published the [immutable RC4 Preview](https://github.com/strling-lang/strling/releases/tag/lab-wasm-v0.1.0-rc.4).
+The [current workflow](../../.github/workflows/rc4-preview-publication.yml)
+has read-only access. It verifies the signed closure, tag, tree and asset inventory.
+The one-time publication job and its expired administration reader are retired.
+The following steps describe the historical publication only.
+
 ## Prepublication
 
-Dispatch [the RC4 workflow](../../.github/workflows/rc4-preview-publication.yml)
+Dispatch [the original RC4 workflow](https://github.com/strling-lang/strling/blob/b778113954f669cddcfd73eac83dacad2ab4ceca/.github/workflows/rc4-preview-publication.yml)
 from reviewed compiler main with its default input. The read-only job
 authenticates the complete signed closure and verifies the GitHub coordinate
 and immutable Git source. The hosted artifact is the decision proposal and

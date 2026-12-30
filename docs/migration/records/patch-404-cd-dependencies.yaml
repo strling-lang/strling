@@ -1,0 +1,68 @@
+record_version: 2.0.0
+title: Prepare locked dependencies for publication-disabled builds
+status: in_progress
+objective: Exercise the tagged source with the required SDKs and offline dependencies. Preserve all signed artifacts and publisher gates.
+scope:
+    diff:
+        base: 2a8e699cbd3528b61093363e28b18dcfc868b2ef
+        head: working-tree
+    allowed_paths:
+        - docs/migration/records/patch-404-cd-dependencies.yaml
+        - governance/change-control.json
+        - .github/workflows/cd.yml
+    forbidden_paths:
+        - spec/**
+        - bindings/**
+        - .github/workflows/certification-integrity.yml
+        - governance/*trust.json
+        - governance/waivers/**
+        - tests/certification/**
+        - tooling/**
+    expected_files:
+        - docs/migration/records/patch-404-cd-dependencies.yaml
+        - governance/change-control.json
+        - .github/workflows/cd.yml
+    permitted_generated_changes: []
+    expected_generated_outputs: []
+    required_verification_levels:
+        - contract
+        - quality
+    bounded_exemptions: []
+change_classification:
+    semantic_change:
+        level: none
+        evidence: []
+    public_api_change:
+        level: none
+        evidence: []
+        affected_surfaces: []
+    schema_change:
+        level: none
+        evidence: []
+        affected_surfaces: []
+    diagnostic_change:
+        level: none
+        evidence: []
+    target_behavior_change:
+        level: none
+        evidence: []
+    architecture_change:
+        level: none
+        evidence: []
+    generated_output_change:
+        level: none
+        evidence: []
+    documentation_only: false
+    internal_implementation: true
+required_verification:
+    - name: Verify release workflow contract
+      command: python3 -m pytest -q tooling/tests/test_release_supply_chain.py
+      expected_result: Release requirements and guarded publication remain intact.
+checkpoints:
+    - name: Limit changes to uncredentialed dependency preparation
+      status: passed
+      evidence:
+          - check: Compare jobs with the signed source
+            result: passed
+            details: Only compile jobs differ. The first and second build commands, capture, consumer checks, certification and publication jobs are unchanged.
+commits: []

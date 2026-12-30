@@ -47,6 +47,7 @@ jobs:
                     --repository-root evidence --subject lab-wasm-rc4 --json > certification.json
                   cd workflow
                   python - <<'PY'
+                  import json
                   from pathlib import Path
                   from tooling import lab_wasm_rc4_publication as rc4
 
@@ -64,9 +65,12 @@ jobs:
                               and closed["waiver_renewed"] is False,
                               "Historical certification identity differs")
                   excerpt = Path("docs/migration/records/lab-wasm-rc4-hosted-excerpt.json")
-                  rc4.require(rc4.sha(excerpt.read_bytes()) == "1747c4fa7ab57f0cd52c5354ca796fe8f58be262a5998be307dc189fb91cf86b",
-                              "Hosted receipt excerpt changed")
+                  rc4.require(rc4.sha(excerpt.read_bytes()) == "0f705351f2593ecc5440d52190491aa58a4394fbea6ab4ffdd62b4acf880c3ff",
+                              "Formatted hosted receipt excerpt changed")
                   receipt = rc4.load(excerpt)
+                  original = (json.dumps(receipt, indent=4) + "\n").encode("utf-8")
+                  rc4.require(rc4.sha(original) == "1747c4fa7ab57f0cd52c5354ca796fe8f58be262a5998be307dc189fb91cf86b",
+                              "Original hosted receipt excerpt changed")
                   rc4.require(receipt["hosted_run"] == closed["accepted_hosted_run"]["id"]
                               and str(receipt["hosted_run"]) == spec["hosted_certification_run"]
                               and str(receipt["attempt"]) == spec["hosted_certification_attempt"],

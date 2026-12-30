@@ -1,0 +1,78 @@
+record_version: 2.0.0
+title: Canonical formatting for patch certification
+status: in_progress
+objective: Apply repository formatting without changing graph semantics or the original RC4 receipt identity.
+scope:
+    diff:
+        base: c3c601ce94dfa0d82a7c341df4ad19b49f2d98d6
+        head: working-tree
+    allowed_paths:
+        - .github/workflows/rc4-preview-publication.yml
+        - docs/migration/records/lab-wasm-rc4-hosted-excerpt.json
+        - docs/migration/records/patch-404-format.yaml
+        - governance/change-control.json
+        - tests/adapters/dotnet-3.0/release-graph.json
+        - tooling/tests/test_launch_readiness.py
+    forbidden_paths:
+        - spec/**
+        - bindings/**
+        - governance/*trust.json
+        - governance/waivers/**
+        - tests/certification/**
+    expected_files:
+        - .github/workflows/rc4-preview-publication.yml
+        - docs/migration/records/lab-wasm-rc4-hosted-excerpt.json
+        - docs/migration/records/patch-404-format.yaml
+        - governance/change-control.json
+        - tests/adapters/dotnet-3.0/release-graph.json
+        - tooling/tests/test_launch_readiness.py
+    permitted_generated_changes:
+        - dotnet-adapter-release-graph
+    expected_generated_outputs:
+        - dotnet-adapter-release-graph
+    required_verification_levels:
+        - contract
+        - quality
+    bounded_exemptions: []
+change_classification:
+    semantic_change:
+        level: none
+        evidence: []
+    public_api_change:
+        level: none
+        evidence: []
+        affected_surfaces: []
+    schema_change:
+        level: none
+        evidence: []
+        affected_surfaces: []
+    diagnostic_change:
+        level: none
+        evidence: []
+    target_behavior_change:
+        level: none
+        evidence: []
+    architecture_change:
+        level: none
+        evidence: []
+    generated_output_change:
+        level: intentional-correction
+        evidence:
+            - Only JSON array whitespace changes in the .NET graph. The graph fingerprint and every package identity remain unchanged.
+    documentation_only: false
+    internal_implementation: true
+required_verification:
+    - name: Verify canonical formatting
+      command: python3 tooling/formatting.py repository --check
+      expected_result: Both Prettier and Ruff accept all registered files.
+    - name: Validate the NuGet graph
+      command: python3 tooling/dotnet_adapter_package.py --check
+      expected_result: The graph matches the managed packages and project files.
+checkpoints:
+    - name: Compare the original and canonical JSON
+      status: passed
+      evidence:
+          - check: Parse both pairs and reproduce the original excerpt
+            result: passed
+            details: Both documents are equal to their inputs. The read-only workflow checks both byte digests.
+commits: []

@@ -30,8 +30,12 @@ scope:
         - governance/public-verification-certification-trust.json
         - governance/release-candidate-certification-trust.json
         - governance/release-certification-trust.json
-    permitted_generated_changes: []
-    expected_generated_outputs: []
+    permitted_generated_changes:
+        - release-certification-trust
+        - release-candidate-certification-trust
+    expected_generated_outputs:
+        - release-certification-trust
+        - release-candidate-certification-trust
     required_verification_levels:
         - contract
         - quality
@@ -58,8 +62,9 @@ change_classification:
         level: none
         evidence: []
     generated_output_change:
-        level: none
-        evidence: []
+        level: intentional-correction
+        evidence:
+            - Both packaging and candidate trust projections follow the replacement signer in local certification trust. Profiles and waiver authority are unchanged.
     documentation_only: false
     internal_implementation: true
 required_verification:

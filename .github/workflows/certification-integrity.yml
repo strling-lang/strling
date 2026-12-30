@@ -62,7 +62,7 @@ jobs:
             - name: Checkout qualified transport verifier
               uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
               with:
-                  ref: 38a5157f81055d630eb085b1111ea5f5d5bb9172
+                  ref: 1e0a1471cb56c4409b2ea26d4050cc712a9250ac
                   path: export-trusted
                   persist-credentials: false
                   fetch-depth: 0
@@ -271,7 +271,7 @@ jobs:
               with:
                   persist-credentials: false
                   fetch-depth: 0
-                  ref: 38a5157f81055d630eb085b1111ea5f5d5bb9172
+                  ref: 1e0a1471cb56c4409b2ea26d4050cc712a9250ac
                   path: candidate-trusted
             - name: Checkout candidate evidence as data
               id: checkout_candidate
@@ -315,7 +315,7 @@ jobs:
               with:
                   persist-credentials: false
                   fetch-depth: 0
-                  ref: 38a5157f81055d630eb085b1111ea5f5d5bb9172
+                  ref: 1e0a1471cb56c4409b2ea26d4050cc712a9250ac
                   path: public-trusted
             - name: Checkout public evidence as data
               uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
@@ -357,7 +357,7 @@ jobs:
               with:
                   persist-credentials: false
                   fetch-depth: 0
-                  ref: 38a5157f81055d630eb085b1111ea5f5d5bb9172
+                  ref: 1e0a1471cb56c4409b2ea26d4050cc712a9250ac
                   path: packaging-trusted
             - name: Checkout packaging evidence as data
               uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
@@ -399,7 +399,7 @@ jobs:
               with:
                   persist-credentials: false
                   fetch-depth: 0
-                  ref: 38a5157f81055d630eb085b1111ea5f5d5bb9172
+                  ref: 1e0a1471cb56c4409b2ea26d4050cc712a9250ac
                   path: trusted
 
             - name: Require original authority in preservation history

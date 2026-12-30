@@ -1,0 +1,84 @@
+record_version: 2.0.0
+title: Pin the verified replacement signing authority for current certification
+status: in_progress
+objective: Use the separately qualified immutable reader for new evidence. Preserve historical certification records and all deployment controls.
+scope:
+    diff:
+        base: 1e0a1471cb56c4409b2ea26d4050cc712a9250ac
+        head: working-tree
+    allowed_paths:
+        - .github/workflows/cd.yml
+        - .github/workflows/certification-integrity.yml
+        - .github/workflows/ci.yml
+        - .github/workflows/public-verification.yml
+        - docs/migration/records/patch-404-rotation-reader.yaml
+        - docs/releasing.md
+        - governance/architecture-rules.json
+        - governance/change-control.json
+        - governance/public-distribution.json
+    forbidden_paths:
+        - spec/**
+        - bindings/**
+        - governance/*trust.json
+        - governance/waivers/**
+        - governance/closed-certifications.json
+        - tests/certification/**
+        - tooling/**
+    expected_files:
+        - .github/workflows/cd.yml
+        - .github/workflows/certification-integrity.yml
+        - .github/workflows/ci.yml
+        - .github/workflows/public-verification.yml
+        - docs/migration/records/patch-404-rotation-reader.yaml
+        - docs/releasing.md
+        - governance/architecture-rules.json
+        - governance/change-control.json
+        - governance/public-distribution.json
+    permitted_generated_changes: []
+    expected_generated_outputs: []
+    required_verification_levels:
+        - contract
+        - quality
+    bounded_exemptions: []
+change_classification:
+    semantic_change:
+        level: none
+        evidence: []
+    public_api_change:
+        level: none
+        evidence: []
+        affected_surfaces: []
+    schema_change:
+        level: none
+        evidence: []
+        affected_surfaces: []
+    diagnostic_change:
+        level: none
+        evidence: []
+    target_behavior_change:
+        level: none
+        evidence: []
+    architecture_change:
+        level: intentional-correction
+        evidence:
+            - Synchronize the three registered verifier pins with immutable workflow refs. No permissions or required checks change.
+    generated_output_change:
+        level: none
+        evidence: []
+    documentation_only: false
+    internal_implementation: true
+required_verification:
+    - name: Verify the trust boundary
+      command: python3 tooling/governance.py
+      expected_result: All reader pins match the governed architecture.
+    - name: Verify protected delivery
+      command: python3 -m pytest -q tooling/tests/test_public_workflow_contexts.py tooling/tests/test_release_supply_chain_architecture.py
+      expected_result: Reject untrusted contexts and enforce protected evidence handoff.
+checkpoints:
+    - name: Review authority and scope
+      status: passed
+      evidence:
+          - check: Compare exact identities
+            result: passed
+            details: Verified all five historical subjects with their original public keys. All four active policies reject the retired signer. Reader 1e0a1471cb56c4409b2ea26d4050cc712a9250ac uses replacement strling-local-release-certifier-2026-02 with fingerprint SHA256:F55/9FdAadMAcACdjNzQIxfIQGcosBIxO3x8svuZPmw. The historical RC4 workflow remains pinned to its original reader.
+commits: []

@@ -7,13 +7,13 @@ scope:
         base: 800e7b4c03d045a75c486efd51db7ed0a6aed769
         head: working-tree
     allowed_paths:
-        - docs\migration\records\patch-404-signer.yaml
-        - docs\releasing.md
-        - governance\change-control.json
-        - governance\local-certification-trust.json
-        - governance\public-verification-certification-trust.json
-        - governance\release-candidate-certification-trust.json
-        - governance\release-certification-trust.json
+        - docs/migration/records/patch-404-signer.yaml
+        - docs/releasing.md
+        - governance/change-control.json
+        - governance/local-certification-trust.json
+        - governance/public-verification-certification-trust.json
+        - governance/release-candidate-certification-trust.json
+        - governance/release-certification-trust.json
     forbidden_paths:
         - spec/**
         - bindings/**
@@ -23,13 +23,13 @@ scope:
         - tests/certification/**
         - tooling/**
     expected_files:
-        - docs\migration\records\patch-404-signer.yaml
-        - docs\releasing.md
-        - governance\change-control.json
-        - governance\local-certification-trust.json
-        - governance\public-verification-certification-trust.json
-        - governance\release-candidate-certification-trust.json
-        - governance\release-certification-trust.json
+        - docs/migration/records/patch-404-signer.yaml
+        - docs/releasing.md
+        - governance/change-control.json
+        - governance/local-certification-trust.json
+        - governance/public-verification-certification-trust.json
+        - governance/release-candidate-certification-trust.json
+        - governance/release-certification-trust.json
     permitted_generated_changes: []
     expected_generated_outputs: []
     required_verification_levels:

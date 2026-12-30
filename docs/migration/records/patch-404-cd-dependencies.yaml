@@ -4,7 +4,7 @@ status: in_progress
 objective: Exercise the tagged source with the required SDKs and offline dependencies. Preserve all signed artifacts and publisher gates.
 scope:
     diff:
-        base: 2a8e699cbd3528b61093363e28b18dcfc868b2ef
+        base: f3f99c2a9042f6200d1589f8b2635fc639d33f3f
         head: working-tree
     allowed_paths:
         - docs/migration/records/patch-404-cd-dependencies.yaml

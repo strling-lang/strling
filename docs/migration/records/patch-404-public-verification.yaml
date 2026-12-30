@@ -1,0 +1,70 @@
+record_version: 2.0.0
+title: Verify the published STRling 4.0.4 distributions
+status: in_progress
+objective: Bind the 16 published destinations to their receipts, signed evidence and 232 independent public checks. Preserve the verification code and historical release data.
+scope:
+    diff:
+        base: 2a8e699cbd3528b61093363e28b18dcfc868b2ef
+        head: working-tree
+    allowed_paths:
+        - docs/migration/records/patch-404-public-verification.yaml
+        - governance/change-control.json
+        - .github/public-verification/request.json
+        - governance/formatting.json
+    forbidden_paths:
+        - spec/**
+        - bindings/**
+        - .github/workflows/**
+        - governance/*trust.json
+        - governance/waivers/**
+        - tests/certification/**
+        - tooling/local_certification_attestation.py
+    expected_files:
+        - docs/migration/records/patch-404-public-verification.yaml
+        - governance/change-control.json
+        - .github/public-verification/request.json
+        - governance/formatting.json
+    permitted_generated_changes: []
+    expected_generated_outputs: []
+    required_verification_levels:
+        - contract
+        - quality
+    bounded_exemptions: []
+change_classification:
+    semantic_change:
+        level: none
+        evidence: []
+    public_api_change:
+        level: none
+        evidence: []
+        affected_surfaces: []
+    schema_change:
+        level: none
+        evidence: []
+        affected_surfaces: []
+    diagnostic_change:
+        level: none
+        evidence: []
+    target_behavior_change:
+        level: none
+        evidence: []
+    architecture_change:
+        level: none
+        evidence: []
+    generated_output_change:
+        level: none
+        evidence: []
+    documentation_only: false
+    internal_implementation: true
+required_verification:
+    - name: Validate the verification contract and exact request bytes
+      command: python -m pytest -q tooling/tests/test_public_contracts.py tooling/tests/test_public_workflow_contexts.py tooling/tests/test_public_verification_boundaries.py tooling/tests/test_formatting.py
+      expected_result: The protected workflow and formatting checks pass.
+checkpoints:
+    - name: Match the authorized publication receipts to signed subjects
+      status: passed
+      evidence:
+          - check: Compare the 16 receipts and the 48 public documents with the authorized 4.0.4 inputs
+            result: passed
+            details: Run 52781036263 attempt 2 produced all 16 upload receipts. The request binds each receipt hash to the approved version. The existing scope derives 232 public obligations and retains 24 deferred ConanCenter obligations. The request SHA-256 is fdfe825644bf2c01b7eabf2a2c1ef716680071ff6b42bafa3329f033578d5248.
+commits: []

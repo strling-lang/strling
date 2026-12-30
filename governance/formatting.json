@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "byte_preserved_inputs": {
-        ".github/public-verification/request.json": "e5c67f70f2d9ba49c059bfa9a1db67b63c620daee3cd53bd02ee1c55b3d63619"
+        ".github/public-verification/request.json": "fdfe825644bf2c01b7eabf2a2c1ef716680071ff6b42bafa3329f033578d5248"
     },
     "authority": "This file assigns exactly one canonical formatting strategy to every active source class. toolchain.json remains authoritative for executable versions and quality commands.",
     "dispositions": [

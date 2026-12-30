@@ -2,10 +2,9 @@
 
 [Website](https://strling-lang.github.io/) · [Docs](https://strling-lang.github.io/docs/) · [Packages](https://strling-lang.github.io/packages/)
 
-STRling 4.0.4 public installation requires the separately authorized release.
-Check the release certificate for public availability and independent acceptance.
-Candidate tests use staged artifacts; certification alone does not prove publication.
-See the [support matrix](https://github.com/strling-lang/strling/blob/main/docs/support-matrix.md) for exact supported scopes.
+Use the [4.0.4 direct build guide](https://strling-lang.github.io/packages/cpp/) and the
+[tagged source](https://github.com/strling-lang/strling/tree/v4.0.4).
+ConanCenter distribution remains deferred.
 
 The C++17 package is an idiomatic RAII facade over the governed STRling C/native
 boundary. It does not contain a parser, compiler, IR, emitter, target model, or

@@ -2,14 +2,11 @@
 
 [Website](https://strling-lang.github.io/) · [Docs](https://strling-lang.github.io/docs/) · [Packages](https://strling-lang.github.io/packages/)
 
-STRling 4.0.4 public installation requires the separately authorized release.
-Check the release certificate for public availability and independent acceptance.
-Candidate tests use staged artifacts; certification alone does not prove publication.
-See the [support matrix](https://github.com/strling-lang/strling/blob/main/docs/support-matrix.md) for exact supported scopes.
+The [4.0.4 package guide](https://strling-lang.github.io/packages/ruby/) lists installation steps and prerequisites.
+This Preview distribution passed [artifact and documentation verification](https://github.com/strling-lang/strling/actions/runs/52798312094/attempts/1).
+Preview verification excludes consumer installation tests.
 
 This package is a thin Ruby projection of the canonical STRling compiler. It does not contain a parser, semantic model, validator, target planner, or regex emitter. The caller supplies an absolute path to a `strling.c-abi` version 1 library; Ruby's standard `Fiddle` interface carries strict JSON requests and canonical results across that boundary.
-
-The adapter is a provisional Preview candidate during the Fourth Edition migration. This is not a publication or permanent support-tier promise.
 
 ## Requirements
 
@@ -44,9 +41,7 @@ Loading is explicit and fails closed: relative or missing paths, ABI mismatch, m
 
 See the [canonical interop contract](https://github.com/strling-lang/strling/blob/main/spec/interop/1.0/README.md) and the [migration record](https://github.com/strling-lang/strling/blob/main/docs/migration/dynamic-language-adapter-migration.md).
 
-## Proposed public installation
-
-After separately authorized publication, the exact proposed coordinate is:
+## Product release installation
 
 ```bash
 gem install strling --version 4.0.4

@@ -2,10 +2,9 @@
 
 [Website](https://strling-lang.github.io/) · [Docs](https://strling-lang.github.io/docs/) · [Packages](https://strling-lang.github.io/packages/)
 
-STRling 4.0.4 public installation requires the separately authorized release.
-Check the release certificate for public availability and independent acceptance.
-Candidate tests use staged artifacts; certification alone does not prove publication.
-See the [support matrix](https://github.com/strling-lang/strling/blob/main/docs/support-matrix.md) for exact supported scopes.
+See the [4.0.4 package guide](https://strling-lang.github.io/packages/dart/) for installation steps and prerequisites.
+[Independent verification](https://github.com/strling-lang/strling/actions/runs/52798312094/attempts/1)
+covered installation and runtime behavior on the supported platforms.
 
 The Dart package is a semantic-free `dart:ffi` facade for Dart VM/native
 runtimes. Web runtimes are not supported. A caller must supply an absolute path
@@ -52,9 +51,7 @@ versions fail closed. This package check does not authenticate arbitrary local
 files; release checksums and signed evidence authenticate distribution bytes.
 The compiler semantics and versioned ABI/protocol are unchanged.
 
-## Proposed public installation
-
-After separately authorized publication, the exact proposed coordinate is:
+## Product release installation
 
 ```bash
 dart pub add strling:4.0.4

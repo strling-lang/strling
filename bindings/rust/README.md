@@ -2,10 +2,9 @@
 
 [Website](https://strling-lang.github.io/) · [Docs](https://strling-lang.github.io/docs/) · [Packages](https://strling-lang.github.io/packages/)
 
-STRling 4.0.4 public installation requires the separately authorized release.
-Check the release certificate for public availability and independent acceptance.
-Candidate tests use staged artifacts; certification alone does not prove publication.
-See the [support matrix](https://github.com/strling-lang/strling/blob/main/docs/support-matrix.md) for exact supported scopes.
+See the [4.0.4 package guide](https://strling-lang.github.io/packages/rust/) for installation steps and prerequisites.
+[Independent verification](https://github.com/strling-lang/strling/actions/runs/52798312094/attempts/1)
+covered installation and runtime behavior on the supported platforms.
 
 This package is the curated Rust facade over STRling's canonical compiler
 implementation. The publishable `strling` crate is rooted at the repository
@@ -49,9 +48,7 @@ separate explicit owner authorization through the protected release workflow.
 
 See [`docs/api_reference.md`](https://github.com/strling-lang/strling/blob/main/bindings/rust/docs/api_reference.md) for the facade layout.
 
-## Proposed public installation
-
-After separately authorized publication, the exact proposed coordinate is:
+## Product release installation
 
 ```bash
 cargo add strling@=4.0.4

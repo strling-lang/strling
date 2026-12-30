@@ -2,14 +2,11 @@
 
 [Website](https://strling-lang.github.io/) · [Docs](https://strling-lang.github.io/docs/) · [Packages](https://strling-lang.github.io/packages/)
 
-STRling 4.0.4 public installation requires the separately authorized release.
-Check the release certificate for public availability and independent acceptance.
-Candidate tests use staged artifacts; certification alone does not prove publication.
-See the [support matrix](https://github.com/strling-lang/strling/blob/main/docs/support-matrix.md) for exact supported scopes.
+The [4.0.4 package guide](https://strling-lang.github.io/packages/perl/) lists installation steps and prerequisites.
+This Preview distribution passed [artifact and documentation verification](https://github.com/strling-lang/strling/actions/runs/52798312094/attempts/1).
+Preview verification excludes consumer installation tests.
 
 This distribution is a thin Perl projection of the canonical STRling compiler. `FFI::Platypus` carries strict JSON over a caller-selected `strling.c-abi` version 1 library. The distribution no longer owns parsing, semantics, validation, target selection, or regex emission.
-
-The adapter is a provisional Preview candidate during the Fourth Edition migration. This is not a publication or permanent support-tier promise.
 
 ## Requirements
 
@@ -42,9 +39,7 @@ Generated helpers are lexical-shape recipes, not semantic validators. Native loa
 
 See the [canonical interop contract](https://github.com/strling-lang/strling/blob/main/spec/interop/1.0/README.md) and the [migration record](https://github.com/strling-lang/strling/blob/main/docs/migration/dynamic-language-adapter-migration.md).
 
-## Proposed public installation
-
-After separately authorized publication, the exact proposed coordinate is:
+## Product release installation
 
 ```bash
 cpanm STRling@4.0.4

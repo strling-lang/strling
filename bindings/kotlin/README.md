@@ -2,10 +2,9 @@
 
 [Website](https://strling-lang.github.io/) · [Docs](https://strling-lang.github.io/docs/) · [Packages](https://strling-lang.github.io/packages/)
 
-STRling 4.0.4 public installation requires the separately authorized release.
-Check the release certificate for public availability and independent acceptance.
-Candidate tests use staged artifacts; certification alone does not prove publication.
-See the [support matrix](https://github.com/strling-lang/strling/blob/main/docs/support-matrix.md) for exact supported scopes.
+See the [4.0.4 package guide](https://strling-lang.github.io/packages/kotlin/) for installation steps and prerequisites.
+[Independent verification](https://github.com/strling-lang/strling/actions/runs/52798312094/attempts/1)
+covered installation and runtime behavior on the supported platforms.
 
 The Kotlin package is an idiomatic thin facade over the same
 `io.github.strling-lang:strling-jvm` bridge used by Java. It contains no independent
@@ -79,12 +78,10 @@ See the [Kotlin API reference](https://github.com/strling-lang/strling/blob/main
 [shared JVM bridge](https://github.com/strling-lang/strling/blob/main/bindings/jvm/README.md), and the
 [migration certification](https://github.com/strling-lang/strling/blob/main/docs/migration/jvm-adapter-migration.md).
 
-## Proposed public installation
-
-After separately authorized publication, the exact proposed coordinate is:
+## Product release installation
 
 ```bash
 mvn dependency:get -Dartifact=io.github.strling-lang:strling-kotlin:4.0.4 -DremoteRepositories=https://repo1.maven.org/maven2
 ```
 
-This proposed command resolves the exact Maven coordinate. Add `implementation("io.github.strling-lang:strling-kotlin:4.0.4")` to the application dependency block. The application supplies the authenticated native library.
+This command resolves the exact Maven coordinate. Add `implementation("io.github.strling-lang:strling-kotlin:4.0.4")` to the application dependency block. The application supplies the authenticated native library.

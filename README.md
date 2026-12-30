@@ -16,10 +16,13 @@ specifications, canonical compiler, host integrations, and developer tooling.
 Versioned contracts,
 the broader draft specification, implemented capability, and source-bound
 certification are identified separately in the linked authority documents.
-For published packages, see the [4.0.3 release](https://github.com/strling-lang/strling/releases/tag/v4.0.3).
-STRling 4.0.4 installation commands require the separately authorized release.
-Check its release certificate for public availability and independent acceptance;
-source-bound certification alone does not prove publication. The 4.0.0 and 4.0.1 publications
+
+[STRling 4.0.4](https://github.com/strling-lang/strling/releases/tag/v4.0.4) was published on December 30, 2026.
+All 16 published distributions passed [independent verification](https://github.com/strling-lang/strling/actions/runs/52798312094/attempts/1).
+Find installation commands and platform requirements in the [package directory](https://strling-lang.github.io/packages/).
+C++ remains available through the [direct CMake build](bindings/cpp/README.md).
+
+The 4.0.0 and 4.0.1 publications
 were partial and have not achieved complete public verification. Their immutable
 packages, tags and certification evidence are preserved. The original
 [4.0.0 incident record](docs/migration/publication-400-partial.md) and

@@ -2,10 +2,9 @@
 
 [Website](https://strling-lang.github.io/) · [Docs](https://strling-lang.github.io/docs/) · [Packages](https://strling-lang.github.io/packages/)
 
-STRling 4.0.4 public installation requires the separately authorized release.
-Check the release certificate for public availability and independent acceptance.
-Candidate tests use staged artifacts; certification alone does not prove publication.
-See the [support matrix](https://github.com/strling-lang/strling/blob/main/docs/support-matrix.md) for exact supported scopes.
+See the [4.0.4 package guide](https://strling-lang.github.io/packages/swift/) for installation steps and prerequisites.
+[Independent verification](https://github.com/strling-lang/strling/actions/runs/52798312094/attempts/1)
+covered installation and runtime behavior on the supported platforms.
 
 The Swift package is a semantic-free facade over a small C loader target and
 the governed `strling.c-abi` v1. A caller supplies an absolute native library
@@ -54,9 +53,7 @@ package path. A consuming project can reference that checked-out package with
 scope is Linux x86_64; the native library is supplied through its explicit
 absolute path.
 
-## Proposed public installation
-
-After separately authorized publication, the exact proposed coordinate is:
+## Product release installation
 
 ```bash
 git clone --branch swift-v4.0.4 --single-branch https://github.com/strling-lang/strling.git

@@ -2,10 +2,9 @@
 
 [Website](https://strling-lang.github.io/) · [Docs](https://strling-lang.github.io/docs/) · [Packages](https://strling-lang.github.io/packages/)
 
-STRling 4.0.4 public installation requires the separately authorized release.
-Check the release certificate for public availability and independent acceptance.
-Candidate tests use staged artifacts; certification alone does not prove publication.
-See the [support matrix](https://github.com/strling-lang/strling/blob/main/docs/support-matrix.md) for exact supported scopes.
+See the [4.0.4 package guide](https://strling-lang.github.io/packages/fsharp/) for installation steps and prerequisites.
+[Independent verification](https://github.com/strling-lang/strling/actions/runs/52798312094/attempts/1)
+covered installation and runtime behavior on the supported platforms.
 
 The `STRling.FSharp` package is an idiomatic F# projection over the shared C#
 `STRling` adapter and the canonical native compiler. It does not own another
@@ -65,9 +64,7 @@ second native route or host-owned compiler behavior.
 See the repository [specification](https://github.com/strling-lang/strling/blob/main/spec/README.md) and
 [architecture](https://github.com/strling-lang/strling/blob/main/governance/architecture.md) for normative contracts.
 
-## Proposed public installation
-
-After separately authorized publication, the exact proposed coordinate is:
+## Product release installation
 
 ```bash
 dotnet add package STRling.FSharp --version 4.0.4

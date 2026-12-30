@@ -700,7 +700,7 @@
         {
             "id": "docs/releasing.md#4",
             "language": "bash",
-            "sha256": "ea55a168dcdaca5daf6fd5ebbd4491c50e37cca25a3f0b7e37406cc5437ddb9b",
+            "sha256": "140c8f47e5bbb165db5287f4f036e09534dc4a4f84ad04cfb7ad158c7a100d9e",
             "kind": "procedure",
             "reason": "Explicit repository engineering command syntax, setup or certification procedure; execute only dependency-ready authorized operations, never blindly evaluate Markdown.",
             "evidence": "root CLI public contracts and registered certification commands"

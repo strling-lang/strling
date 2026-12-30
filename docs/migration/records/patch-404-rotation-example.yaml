@@ -1,0 +1,68 @@
+record_version: 2.0.0
+title: Bind the approved signing example to the replacement certifier
+status: in_progress
+objective: Record the reviewed signing example digest while preserving the full documentation and consumer checks.
+scope:
+    diff:
+        base: af92d7b7fb3b2cfbc2c0e7bda7259e8cbb05a8af
+        head: working-tree
+    allowed_paths:
+        - docs/migration/records/patch-404-rotation-example.yaml
+        - governance/change-control.json
+        - tests/documentation/1.0/manifest.json
+    forbidden_paths:
+        - spec/**
+        - bindings/**
+        - .github/workflows/**
+        - governance/*trust.json
+        - governance/waivers/**
+        - tests/certification/**
+        - tooling/**
+    expected_files:
+        - docs/migration/records/patch-404-rotation-example.yaml
+        - governance/change-control.json
+        - tests/documentation/1.0/manifest.json
+    permitted_generated_changes: []
+    expected_generated_outputs: []
+    required_verification_levels:
+        - contract
+        - quality
+    bounded_exemptions: []
+change_classification:
+    semantic_change:
+        level: none
+        evidence: []
+    public_api_change:
+        level: none
+        evidence: []
+        affected_surfaces: []
+    schema_change:
+        level: none
+        evidence: []
+        affected_surfaces: []
+    diagnostic_change:
+        level: none
+        evidence: []
+    target_behavior_change:
+        level: none
+        evidence: []
+    architecture_change:
+        level: none
+        evidence: []
+    generated_output_change:
+        level: none
+        evidence: []
+    documentation_only: false
+    internal_implementation: true
+required_verification:
+    - name: Verify consumer documentation
+      command: python3 -m pytest -q tooling/tests/test_documentation_programs.py tooling/tests/test_documentation_integrity.py
+      expected_result: All examples and their evidence remain in scope.
+checkpoints:
+    - name: Review authority and scope
+      status: passed
+      evidence:
+          - check: Compare exact identities
+            result: passed
+            details: The fourth release example differs from its original bytes only in the approved certifier ID. All remaining documentation example identities are unchanged.
+commits: []

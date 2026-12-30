@@ -1,1 +1,1 @@
-{"command": ["npm", "install", "--offline", "--ignore-scripts", "--no-audit", "--no-fund", "--save-exact", "/var/tmp/strling-pub-d01ac378-aggregate-first/bindings/typescript/strling-lang-strling-4.0.3.tgz"], "exit_code": 0, "elapsed_seconds": 2.0654766500229016}
+{"command": ["npm", "install", "--offline", "--ignore-scripts", "--no-audit", "--no-fund", "--save-exact", "/var/tmp/strling-release-404-b7781139/qualification175/certified/bindings/typescript/strling-lang-strling-4.0.4.tgz"], "exit_code": 0, "elapsed_seconds": 1.5540406469999652}

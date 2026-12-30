@@ -12,7 +12,7 @@
                     "--artifact-id",
                     "release:dart"
                 ],
-                "productVersion": "4.0.3",
+                "productVersion": "4.0.4",
                 "registry": "pub.dev",
                 "support": {
                     "external_prerequisites": [
@@ -43,9 +43,9 @@
                         "version": "cargo 1.75.0 (1d8b05cdd 2023-11-20)"
                     },
                     {
-                        "executable_sha256": "1b99826121ae6682a634e5efe09bd3e3df58ce58e0b28f849114ab5b89139c26",
+                        "executable_sha256": "d32b775cee11c3940d0ae8ca0cac87a0ff7d0506792b036100172134e8c0337c",
                         "id": "release:dart:linux-x86_64:cc",
-                        "version": "gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0 Copyright (C) 2023 Free Software Foundation, Inc. This is free software; see the source for copying conditions. There is NO warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE."
+                        "version": "gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0 Copyright (C) 2023 Free Software Foundation, Inc. This is free software; see the source for copying conditions. There is NO warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE."
                     },
                     {
                         "executable_sha256": "c03ad868b5c53e31461b0fef22dc6eb6aeb56b7567efff6ca488ce9c4a6f8a6a",
@@ -53,7 +53,7 @@
                         "version": "Dart SDK version: 3.12.2 (stable) (Tue Jun 9 01:11:39 2026 -0700) on \"linux_x64\""
                     },
                     {
-                        "executable_sha256": "e50d468e8b0adfb05733f5b87b3cff34829c4a8c1aea50c865aa8bdfe4bb150f",
+                        "executable_sha256": "665275d9e92ca17f6d04903b20c235ff1071d121c0a920ce1e08b6f234c7091a",
                         "id": "release:dart:linux-x86_64:python",
                         "version": "Python 3.12.3"
                     },
@@ -67,13 +67,13 @@
             "resolvedDependencies": [
                 {
                     "digest": {
-                        "gitCommit": "d01ac3785736ad552c90f00b4ca13c0e2e5c9c62"
+                        "gitCommit": "67d5f6ad079ce58dabd39ded07097365b1fbcdc5"
                     },
-                    "uri": "git+https://github.com/strling-lang/strling@d01ac3785736ad552c90f00b4ca13c0e2e5c9c62"
+                    "uri": "git+https://github.com/strling-lang/strling@67d5f6ad079ce58dabd39ded07097365b1fbcdc5"
                 },
                 {
                     "digest": {
-                        "sha256": "2256f3d8c4918cbfcede04809f27d0914aeddf1a01a2c829a7339e533191765c"
+                        "sha256": "d80d7e46f5c9f158217f678fd70483554a55e39f5d1e90440407a7dad4b18bf9"
                     },
                     "uri": "strling:dependency-root:dart-pub"
                 }
@@ -85,7 +85,7 @@
             },
             "metadata": {
                 "finishedOn": "1970-01-01T00:00:00Z",
-                "invocationId": "d01ac3785736ad552c90f00b4ca13c0e2e5c9c62:release:dart",
+                "invocationId": "67d5f6ad079ce58dabd39ded07097365b1fbcdc5:release:dart",
                 "startedOn": "1970-01-01T00:00:00Z"
             }
         }
@@ -94,7 +94,7 @@
     "subject": [
         {
             "digest": {
-                "sha256": "35da85d55c83d21f75b404e8c66fd2659e047188d32ef5466a04cbb0c7ec788d"
+                "sha256": "c9a3ff76b9e38deb1b83b776122493fa777eb220f1be596b06bd59ef99fbebae"
             },
             "name": "target/release-packaging/dart"
         }

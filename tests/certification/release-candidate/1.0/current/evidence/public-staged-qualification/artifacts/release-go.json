@@ -5,7 +5,7 @@
       "installation_commands": {
         "commands": [
           {
-            "command": "go get github.com/strling-lang/strling/bindings/go@go-v4.0.3",
+            "command": "go get github.com/strling-lang/strling/bindings/go@go-v4.0.4",
             "executed": false,
             "status": "passed"
           }
@@ -14,21 +14,21 @@
         "execution_authority": "trusted-clean-consumer-contract",
         "status": "passed"
       },
-      "sha256": "5682192a689c117073fa06ef970961d3f029bf973574a25a3631d2d929d5ed44",
+      "sha256": "fb2421797747073ab38a5f059eb4a04678ad42d15258d8622b6fa58bc796f9fc",
       "source_path": "bindings/go/README.md",
       "url": "https://evidence.example.test/bindings/go/README.md"
     },
     "provenance": {
-      "sha256": "beb87a424243ad6cc38c0b73a67a3b2a894b9bb54dca301a192bca29c5deb85b",
+      "sha256": "263c12e8eacdba1b16aa52b130e062936662240f41d1b56bd2b577e736049607",
       "url": "https://evidence.example.test/release-go.intoto.json"
     },
     "sbom": {
-      "sha256": "40d2b7f9ff3002f6d0fd236e17fab0ef2b8943193fc5b5e6a17bd701f5eff190",
+      "sha256": "f7e17975d306b8b23d74d83963c5204daa4017401fc50685b11180d44ff1138c",
       "url": "https://evidence.example.test/release-go.spdx.json"
     }
   },
   "authority": "synthetic",
-  "elapsed_seconds": 39.478462093975395,
+  "elapsed_seconds": 0.8137864300000217,
   "metadata": {
     "fields": [],
     "status": "requires-authenticated-payload-metadata"
@@ -40,7 +40,7 @@
       "check": "coordinate",
       "id": "release:go:coordinate",
       "platform": null,
-      "retrieval_sha256": "eab4366e9d52aaa8bc767a022e2ae4ac171b26122efc3df415b020b74d48f91c",
+      "retrieval_sha256": "4528c800e0e3e834f1277298972e8e4cb4804c76f00a9dc120a83cdf4493fa50",
       "status": "READY",
       "tier": "Supported"
     },
@@ -50,7 +50,7 @@
       "check": "metadata",
       "id": "release:go:metadata",
       "platform": null,
-      "retrieval_sha256": "eab4366e9d52aaa8bc767a022e2ae4ac171b26122efc3df415b020b74d48f91c",
+      "retrieval_sha256": "4528c800e0e3e834f1277298972e8e4cb4804c76f00a9dc120a83cdf4493fa50",
       "status": "READY",
       "tier": "Supported"
     },
@@ -60,7 +60,7 @@
       "check": "artifact",
       "id": "release:go:artifact",
       "platform": null,
-      "retrieval_sha256": "eab4366e9d52aaa8bc767a022e2ae4ac171b26122efc3df415b020b74d48f91c",
+      "retrieval_sha256": "4528c800e0e3e834f1277298972e8e4cb4804c76f00a9dc120a83cdf4493fa50",
       "status": "READY",
       "tier": "Supported"
     },
@@ -70,7 +70,7 @@
       "check": "source",
       "id": "release:go:source",
       "platform": null,
-      "retrieval_sha256": "eab4366e9d52aaa8bc767a022e2ae4ac171b26122efc3df415b020b74d48f91c",
+      "retrieval_sha256": "4528c800e0e3e834f1277298972e8e4cb4804c76f00a9dc120a83cdf4493fa50",
       "status": "READY",
       "tier": "Supported"
     },
@@ -80,7 +80,7 @@
       "check": "sbom",
       "id": "release:go:sbom",
       "platform": null,
-      "retrieval_sha256": "eab4366e9d52aaa8bc767a022e2ae4ac171b26122efc3df415b020b74d48f91c",
+      "retrieval_sha256": "4528c800e0e3e834f1277298972e8e4cb4804c76f00a9dc120a83cdf4493fa50",
       "status": "READY",
       "tier": "Supported"
     },
@@ -90,7 +90,7 @@
       "check": "provenance",
       "id": "release:go:provenance",
       "platform": null,
-      "retrieval_sha256": "eab4366e9d52aaa8bc767a022e2ae4ac171b26122efc3df415b020b74d48f91c",
+      "retrieval_sha256": "4528c800e0e3e834f1277298972e8e4cb4804c76f00a9dc120a83cdf4493fa50",
       "status": "READY",
       "tier": "Supported"
     },
@@ -100,7 +100,7 @@
       "check": "documentation",
       "id": "release:go:documentation",
       "platform": null,
-      "retrieval_sha256": "eab4366e9d52aaa8bc767a022e2ae4ac171b26122efc3df415b020b74d48f91c",
+      "retrieval_sha256": "4528c800e0e3e834f1277298972e8e4cb4804c76f00a9dc120a83cdf4493fa50",
       "status": "READY",
       "tier": "Supported"
     },
@@ -110,7 +110,7 @@
       "check": "scope",
       "id": "release:go:scope",
       "platform": null,
-      "retrieval_sha256": "eab4366e9d52aaa8bc767a022e2ae4ac171b26122efc3df415b020b74d48f91c",
+      "retrieval_sha256": "4528c800e0e3e834f1277298972e8e4cb4804c76f00a9dc120a83cdf4493fa50",
       "status": "READY",
       "tier": "Supported"
     },
@@ -120,7 +120,7 @@
       "check": "installation",
       "id": "release:go:linux-x86_64:installation",
       "platform": "linux-x86_64",
-      "retrieval_sha256": "eab4366e9d52aaa8bc767a022e2ae4ac171b26122efc3df415b020b74d48f91c",
+      "retrieval_sha256": "4528c800e0e3e834f1277298972e8e4cb4804c76f00a9dc120a83cdf4493fa50",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -130,7 +130,7 @@
       "check": "public-api",
       "id": "release:go:linux-x86_64:public-api",
       "platform": "linux-x86_64",
-      "retrieval_sha256": "eab4366e9d52aaa8bc767a022e2ae4ac171b26122efc3df415b020b74d48f91c",
+      "retrieval_sha256": "4528c800e0e3e834f1277298972e8e4cb4804c76f00a9dc120a83cdf4493fa50",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -140,7 +140,7 @@
       "check": "product-version",
       "id": "release:go:linux-x86_64:product-version",
       "platform": "linux-x86_64",
-      "retrieval_sha256": "eab4366e9d52aaa8bc767a022e2ae4ac171b26122efc3df415b020b74d48f91c",
+      "retrieval_sha256": "4528c800e0e3e834f1277298972e8e4cb4804c76f00a9dc120a83cdf4493fa50",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -150,7 +150,7 @@
       "check": "canonical-compiler",
       "id": "release:go:linux-x86_64:canonical-compiler",
       "platform": "linux-x86_64",
-      "retrieval_sha256": "eab4366e9d52aaa8bc767a022e2ae4ac171b26122efc3df415b020b74d48f91c",
+      "retrieval_sha256": "4528c800e0e3e834f1277298972e8e4cb4804c76f00a9dc120a83cdf4493fa50",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -160,7 +160,7 @@
       "check": "native-wasm",
       "id": "release:go:linux-x86_64:native-wasm",
       "platform": "linux-x86_64",
-      "retrieval_sha256": "eab4366e9d52aaa8bc767a022e2ae4ac171b26122efc3df415b020b74d48f91c",
+      "retrieval_sha256": "4528c800e0e3e834f1277298972e8e4cb4804c76f00a9dc120a83cdf4493fa50",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -170,7 +170,7 @@
       "check": "target-compatibility",
       "id": "release:go:linux-x86_64:target-compatibility",
       "platform": "linux-x86_64",
-      "retrieval_sha256": "eab4366e9d52aaa8bc767a022e2ae4ac171b26122efc3df415b020b74d48f91c",
+      "retrieval_sha256": "4528c800e0e3e834f1277298972e8e4cb4804c76f00a9dc120a83cdf4493fa50",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -180,7 +180,7 @@
       "check": "kernel-rejection",
       "id": "release:go:linux-x86_64:kernel-rejection",
       "platform": "linux-x86_64",
-      "retrieval_sha256": "eab4366e9d52aaa8bc767a022e2ae4ac171b26122efc3df415b020b74d48f91c",
+      "retrieval_sha256": "4528c800e0e3e834f1277298972e8e4cb4804c76f00a9dc120a83cdf4493fa50",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -190,7 +190,7 @@
       "check": "isolation",
       "id": "release:go:linux-x86_64:isolation",
       "platform": "linux-x86_64",
-      "retrieval_sha256": "eab4366e9d52aaa8bc767a022e2ae4ac171b26122efc3df415b020b74d48f91c",
+      "retrieval_sha256": "4528c800e0e3e834f1277298972e8e4cb4804c76f00a9dc120a83cdf4493fa50",
       "status": "VERIFYING",
       "tier": "Supported"
     }
@@ -199,20 +199,20 @@
   "retrieval_files": {
     "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
     "bindings/go/.gitignore": "a3d1d8ad5bbd58e9ecdf34c50aa76c3a90e71d50d7c8391d143a5ac4d5382c00",
-    "bindings/go/README.md": "5682192a689c117073fa06ef970961d3f029bf973574a25a3631d2d929d5ed44",
+    "bindings/go/README.md": "fb2421797747073ab38a5f059eb4a04678ad42d15258d8622b6fa58bc796f9fc",
     "bindings/go/client.go": "2a31e62a3fb2c803199f05f7e37e0a98a63adedddcdd54a1b18859a1b6b12c1a",
     "bindings/go/client_test.go": "04599148018342cb61aef5ddb026cd8c697282afa728dd76715c9051eb5423bb",
     "bindings/go/docs/api_reference.md": "e361c20472fb1ae04022579468b008b1856556a8b73bd4173ae9afc0b2bc56df",
     "bindings/go/go.mod": "bf83ab13f597311f0c2d86402c0220226424a684aa8f2c1617b5594a2cad3ceb",
-    "bindings/go/native_cgo.go": "9bd89be93c78c8bb5a22b1b3b305518542bfa43c59bdfaa7f4ca4de5834e02dd",
+    "bindings/go/native_cgo.go": "57e468425b06c623aeb185b01f2027789745acf94e7d3f8c0ede1d4687179b84",
     "bindings/go/native_nocgo.go": "b3a9ecd59d6e6279a7897516257aa1201b13dd61c61f83be3962b0734fa7c69f",
     "bindings/go/requests.go": "eddd63c7ae3143617e8e22f7d698a21f4381a0d86f728fc0fc5213db7954637b",
     "bindings/go/stdlib_generated.go": "6523bead5714702b26b15ac5bc2a3f7c0914c836e15d50cd1e940073a7b7a2e1",
     "bindings/go/strling.go": "9fdd8405b84d178852b7d0f54abe5ccc8b67abf20817b548cd386b1a4421fc92",
-    "bindings/interop/Cargo.lock": "dbeaba68feacab6f025dbafbf6d47798441f9b9adb0c111bda46c9af05cf5d9f",
+    "bindings/interop/Cargo.lock": "cd12e6ea1443a6ef8d67573c82caf0531f49d1a480395731fa576499fd9d0213",
     "bindings/interop/Cargo.toml": "5bcb3272f8ef96432fe1fe1b4da4180f59fba4c57815c005c0844f895f976e66",
     "bindings/interop/README.md": "b459c38d6becbd7eca5e99403698e2b0488e18b3e4a03fb50b907dccf44b28c2",
-    "bindings/interop/THIRD_PARTY_NOTICES.txt": "f2d1c861c81244b967209683242c7c7db7b30d7c6e3fb549ecc17c358fb12d05",
+    "bindings/interop/THIRD_PARTY_NOTICES.txt": "73a37175b6514903e38fe459f7399b1eb88865ebbf75b854e4ddcf2bfa0c799d",
     "bindings/interop/fuzz/.gitignore": "98d82ee4130b95c404bd9aa51fd5b75af36694f5a20fbc0d7694c8a19705f5b8",
     "bindings/interop/fuzz/Cargo.toml": "8d3bc5439c8c2372bd6aa10081f9308987acc36d40145c3dc9d73a2d5611328b",
     "bindings/interop/fuzz/corpus/deep-compiler-protocol/canonical.json": "191f8bf96947506f5b3efc21ff2ab2a5128fefc8cd7680911b680c279616cf33",
@@ -235,7 +235,7 @@
     "bindings/interop/include/strling_interop.h": "935456d92b7ab9aed8c46768d9d7ad4912b3e584b2c959d717de89c30fb27b37",
     "bindings/interop/src/lib.rs": "24c8bee85c36a3d80702bbfbe66c46044408667c55ab1ffc1e099da7c0892149",
     "bindings/interop/src/native.rs": "6af89e881c2a01509ad534632ffca0ff33a9659d528d3725d9e606a297a0b443",
-    "bindings/interop/src/product_version.rs": "b468f21de1bb4cba005dde5e58e5e0e728fdf629481993bbfaf8d140bbd8cdab",
+    "bindings/interop/src/product_version.rs": "e7eb0e06950949a9c1476b617814132d4478b23d8dd26a8da3cca847bf1571da",
     "bindings/interop/src/protocol.rs": "9931aba62810fccec0ad464e03916caeb51375e7a8a95721741cb40a05b4921c",
     "bindings/interop/src/wasm.rs": "8f9840c8c73a823e2dc2836972955cfd37ccb6126b64522b39c6921070aef2e0",
     "bindings/interop/tests/native.rs": "aec9e54d905a0bcc6be5f9e60cf264f56444b35f285512db2fdcc2c7abda16cd",
@@ -249,7 +249,7 @@
     "core/examples/adversarial_emission_probe.rs": "10821d29c955c8a4eee36990798a69e25fcb1048a5ebc770b0a69419a84bb267",
     "core/examples/shared_conformance_projection.rs": "4d60e4596a160ca7d4a49b90d845937548ac5bc3da35652ae90a863e3847acba",
     "core/examples/stdlib_runtime_projection.rs": "839ddc01bfcfa075e55dc6034aeb93e46048f803f448d40697f9acfe6a7c18b7",
-    "core/internal/Cargo.lock": "c2165bb39e6660cdb2f4c56e7fb13f51d459dd05b0910036a8c061b083738d00",
+    "core/internal/Cargo.lock": "896a5d585d51fd326f1326a403615da0f3502e15974852a507fda7fc52c0d768",
     "core/internal/Cargo.toml": "1cadcdc48d0edf00ca0c9bc7824ef7934376d92f240769f641e6aee7855662d9",
     "core/src/capability_evaluation.rs": "9887d74f271ee7b5b2cab5f322a0c86fdad7c0026f51b9344e77d0b953bad509",
     "core/src/capability_pipeline.rs": "bbc365161a8e0a6b46266245119eed6417e2b238b3105e78a884df68b7673a24",
@@ -265,7 +265,7 @@
     "core/src/kernel.rs": "181d14c475bc8757021812ea323c994e067b0e7546483172fe4ed887b2395ed4",
     "core/src/lib.rs": "a875a07b9a3ff266d4e7285282ba37530418c81dad290d151963f59d33e05d5b",
     "core/src/lib_public.rs": "a3da3dea66f6d4e09bc6e44008b7ba132f4791dd923b71ab7c0559a4a8e16949",
-    "core/src/no_match_explanation.rs": "65ec99fc9f71058add6604ec8887afc1a21695110a72d8b3d9072f321f4482c7",
+    "core/src/no_match_explanation.rs": "91a4ca8ed1e3b3502f9ecd3b49622c536e49017ee91a90522e518c08428910be",
     "core/src/normalization.rs": "3d87a151d21ed5b9d43ebc11fbebfaaca0f5e7fec066c7cec23ea1bdcb886f13",
     "core/src/portability_diagnostics.rs": "4ef85127c799df29d5b81c17b06fc3638faa31a95d2e44513f87905db33d583e",
     "core/src/portability_planning.rs": "7b61ee0c8518d3a21e5550431dface31eeeed975e50f6000e459e0ba46d54dc8",
@@ -384,6 +384,14 @@
     "core/tests/target_artifact_orchestration.rs": "369a3e3fff0686ac21b20abf6da6e95c8c3996bda98412e99ab0ae4369880552",
     "core/tests/target_contracts.rs": "1272a0789d8830231f3eda14789987568c04a3f7ca4c22f37a9c917d8d0d30a6",
     "core/tests/target_semantic_profiles.rs": "bcace3a0dd4385b4b89025e0eb38183032b71c5b93142bdf98386235b1e64c39",
+    "core/tools/language-relations/Cargo.lock": "f28b75cb240d05834ec8b6c35767221937238d5500cf931395377d93ab7d9144",
+    "core/tools/language-relations/Cargo.toml": "6650b6b5a51f19a9f5553f2aaa8f530e0a16f56a5c82919979ad7998b141cfb2",
+    "core/tools/language-relations/README.md": "9af0eac72865f4f94a86ab57b089024ee8c18f089ca61344c03235d8aa3d0060",
+    "core/tools/language-relations/fixtures.json": "1fedc4475a8dd630da6d449ecd16d09785f9c56f504e373ef3cfc81721bd710a",
+    "core/tools/language-relations/src/engine.rs": "a7533da504f13a3574eabb6d5a91674e2b78f42b7095faf95e2c9d2583c8d433",
+    "core/tools/language-relations/src/main.rs": "49241b89934f198fa69229b1018f53a2accb4dfd58650a58bc1ade82b150a9c3",
+    "core/tools/language-relations/src/oracle.rs": "803a918599077246d1321841e9442dc135d26f01aad0e0ca1b52a16817cd4532",
+    "core/tools/language-relations/src/tests.rs": "06139be4d658a9dd0692162fa524b0fbb0674bde1f12102490637a90b57ab621",
     "spec/AGENTS.md": "57215cf00e60eab12293a92814ca5ee8b18f5e7f64d910cc418d3c53de67c450",
     "spec/README.md": "16516382ce97088258f88f55d672e226e37b108aa33df39b575de47b98a449e0",
     "spec/VERSIONING.md": "d7bf39071c9fb9155706778b5bbd4efec7331f6a8b2c7a8dfb123ab71ab55d3d",
@@ -651,39 +659,39 @@
   "retrieval_observations": [
     {
       "authority": "synthetic",
-      "request_url": "https://api.github.com/repos/strling-lang/strling/git/ref/tags/go-v4.0.3",
-      "sha256": "ca635876860fd79f5b9f1700464b4fbc048229c2755a2c6927a390940aca70ec",
+      "request_url": "https://api.github.com/repos/strling-lang/strling/git/ref/tags/go-v4.0.4",
+      "sha256": "4fb5512472cce56773e0a645a1abe66afdb646ed39191f4f9bfe80e54826e22d",
       "size": 105
     },
     {
       "authority": "synthetic",
-      "request_url": "https://api.github.com/repos/strling-lang/strling/git/commits/d01ac3785736ad552c90f00b4ca13c0e2e5c9c62",
-      "sha256": "ba5b51bc6bec4e27e420830c0a3dce217a4585b65a075804ac98c788a30b2395",
+      "request_url": "https://api.github.com/repos/strling-lang/strling/git/commits/67d5f6ad079ce58dabd39ded07097365b1fbcdc5",
+      "sha256": "aa25b27f97e75fa7eec48cf7dc805c3e00a6b6e6680b58254e3246fa09e4de6a",
       "size": 108
     },
     {
       "authority": "synthetic",
-      "request_url": "https://codeload.github.com/strling-lang/strling/tar.gz/d01ac3785736ad552c90f00b4ca13c0e2e5c9c62",
-      "sha256": "f9c848ecd0fc79f3748e4a0fad3fe2558b46b7f109fffec018cdd043624fe88a",
-      "size": 723344
+      "request_url": "https://codeload.github.com/strling-lang/strling/tar.gz/67d5f6ad079ce58dabd39ded07097365b1fbcdc5",
+      "sha256": "18e07e41c2e0db1d687952e7a533647d1309d55dd8d878a5dfe6d8cab18b928c",
+      "size": 742204
     },
     {
       "authority": "synthetic",
       "request_url": "https://evidence.example.test/release-go.spdx.json",
-      "sha256": "40d2b7f9ff3002f6d0fd236e17fab0ef2b8943193fc5b5e6a17bd701f5eff190",
-      "size": 387862
+      "sha256": "f7e17975d306b8b23d74d83963c5204daa4017401fc50685b11180d44ff1138c",
+      "size": 394681
     },
     {
       "authority": "synthetic",
       "request_url": "https://evidence.example.test/release-go.intoto.json",
-      "sha256": "beb87a424243ad6cc38c0b73a67a3b2a894b9bb54dca301a192bca29c5deb85b",
+      "sha256": "263c12e8eacdba1b16aa52b130e062936662240f41d1b56bd2b577e736049607",
       "size": 6720
     },
     {
       "authority": "synthetic",
       "request_url": "https://evidence.example.test/bindings/go/README.md",
-      "sha256": "5682192a689c117073fa06ef970961d3f029bf973574a25a3631d2d929d5ed44",
-      "size": 3003
+      "sha256": "fb2421797747073ab38a5f059eb4a04678ad42d15258d8622b6fa58bc796f9fc",
+      "size": 3195
     }
   ]
 }

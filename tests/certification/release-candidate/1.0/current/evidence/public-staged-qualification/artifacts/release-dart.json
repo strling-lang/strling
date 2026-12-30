@@ -5,7 +5,7 @@
       "installation_commands": {
         "commands": [
           {
-            "command": "dart pub add strling:4.0.3",
+            "command": "dart pub add strling:4.0.4",
             "executed": false,
             "status": "passed"
           }
@@ -14,21 +14,21 @@
         "execution_authority": "trusted-clean-consumer-contract",
         "status": "passed"
       },
-      "sha256": "5390f3c9892ffd90728f2dedcd842dd11435959cc777a9613e08037f21ea3b69",
+      "sha256": "f235d58472267a0697f495dc17f7c03a18bd2fb331006cd684ebe230dc7bcfad",
       "source_path": "bindings/dart/README.md",
       "url": "https://evidence.example.test/bindings/dart/README.md"
     },
     "provenance": {
-      "sha256": "db74e5d214f90053f64e71289ccd61590b6657107bdd7eda95365144901ebbcf",
+      "sha256": "1ee634c5d46944cc060a230545e1dbbd7b3741b2d8973b6b42ceb86b29cf4065",
       "url": "https://evidence.example.test/release-dart.intoto.json"
     },
     "sbom": {
-      "sha256": "90610e6a4eafa7b5908e2ef3afeb005b539240dfc5314865aa277cd789a89f38",
+      "sha256": "9fdd7bed589e4496121fa357a35bea234899ed58b378924986b685f8131e2115",
       "url": "https://evidence.example.test/release-dart.spdx.json"
     }
   },
   "authority": "synthetic",
-  "elapsed_seconds": 1.2067049969919026,
+  "elapsed_seconds": 0.018464258000022937,
   "metadata": {
     "fields": [
       "dependencies",
@@ -47,7 +47,7 @@
       "check": "coordinate",
       "id": "release:dart:coordinate",
       "platform": null,
-      "retrieval_sha256": "6f3245ce2f90ccc64ab36b79b0f71074294d2fe1d04bb0a1968df940ef3362f1",
+      "retrieval_sha256": "e18651cb9c566f735ea61b87abe58282863b9ca76dd9e9b4e0f28fce8bad166d",
       "status": "READY",
       "tier": "Supported"
     },
@@ -57,7 +57,7 @@
       "check": "metadata",
       "id": "release:dart:metadata",
       "platform": null,
-      "retrieval_sha256": "6f3245ce2f90ccc64ab36b79b0f71074294d2fe1d04bb0a1968df940ef3362f1",
+      "retrieval_sha256": "e18651cb9c566f735ea61b87abe58282863b9ca76dd9e9b4e0f28fce8bad166d",
       "status": "READY",
       "tier": "Supported"
     },
@@ -67,7 +67,7 @@
       "check": "artifact",
       "id": "release:dart:artifact",
       "platform": null,
-      "retrieval_sha256": "6f3245ce2f90ccc64ab36b79b0f71074294d2fe1d04bb0a1968df940ef3362f1",
+      "retrieval_sha256": "e18651cb9c566f735ea61b87abe58282863b9ca76dd9e9b4e0f28fce8bad166d",
       "status": "READY",
       "tier": "Supported"
     },
@@ -77,7 +77,7 @@
       "check": "source",
       "id": "release:dart:source",
       "platform": null,
-      "retrieval_sha256": "6f3245ce2f90ccc64ab36b79b0f71074294d2fe1d04bb0a1968df940ef3362f1",
+      "retrieval_sha256": "e18651cb9c566f735ea61b87abe58282863b9ca76dd9e9b4e0f28fce8bad166d",
       "status": "READY",
       "tier": "Supported"
     },
@@ -87,7 +87,7 @@
       "check": "sbom",
       "id": "release:dart:sbom",
       "platform": null,
-      "retrieval_sha256": "6f3245ce2f90ccc64ab36b79b0f71074294d2fe1d04bb0a1968df940ef3362f1",
+      "retrieval_sha256": "e18651cb9c566f735ea61b87abe58282863b9ca76dd9e9b4e0f28fce8bad166d",
       "status": "READY",
       "tier": "Supported"
     },
@@ -97,7 +97,7 @@
       "check": "provenance",
       "id": "release:dart:provenance",
       "platform": null,
-      "retrieval_sha256": "6f3245ce2f90ccc64ab36b79b0f71074294d2fe1d04bb0a1968df940ef3362f1",
+      "retrieval_sha256": "e18651cb9c566f735ea61b87abe58282863b9ca76dd9e9b4e0f28fce8bad166d",
       "status": "READY",
       "tier": "Supported"
     },
@@ -107,7 +107,7 @@
       "check": "documentation",
       "id": "release:dart:documentation",
       "platform": null,
-      "retrieval_sha256": "6f3245ce2f90ccc64ab36b79b0f71074294d2fe1d04bb0a1968df940ef3362f1",
+      "retrieval_sha256": "e18651cb9c566f735ea61b87abe58282863b9ca76dd9e9b4e0f28fce8bad166d",
       "status": "READY",
       "tier": "Supported"
     },
@@ -117,7 +117,7 @@
       "check": "scope",
       "id": "release:dart:scope",
       "platform": null,
-      "retrieval_sha256": "6f3245ce2f90ccc64ab36b79b0f71074294d2fe1d04bb0a1968df940ef3362f1",
+      "retrieval_sha256": "e18651cb9c566f735ea61b87abe58282863b9ca76dd9e9b4e0f28fce8bad166d",
       "status": "READY",
       "tier": "Supported"
     },
@@ -127,7 +127,7 @@
       "check": "installation",
       "id": "release:dart:linux-x86_64:installation",
       "platform": "linux-x86_64",
-      "retrieval_sha256": "6f3245ce2f90ccc64ab36b79b0f71074294d2fe1d04bb0a1968df940ef3362f1",
+      "retrieval_sha256": "e18651cb9c566f735ea61b87abe58282863b9ca76dd9e9b4e0f28fce8bad166d",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -137,7 +137,7 @@
       "check": "public-api",
       "id": "release:dart:linux-x86_64:public-api",
       "platform": "linux-x86_64",
-      "retrieval_sha256": "6f3245ce2f90ccc64ab36b79b0f71074294d2fe1d04bb0a1968df940ef3362f1",
+      "retrieval_sha256": "e18651cb9c566f735ea61b87abe58282863b9ca76dd9e9b4e0f28fce8bad166d",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -147,7 +147,7 @@
       "check": "product-version",
       "id": "release:dart:linux-x86_64:product-version",
       "platform": "linux-x86_64",
-      "retrieval_sha256": "6f3245ce2f90ccc64ab36b79b0f71074294d2fe1d04bb0a1968df940ef3362f1",
+      "retrieval_sha256": "e18651cb9c566f735ea61b87abe58282863b9ca76dd9e9b4e0f28fce8bad166d",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -157,7 +157,7 @@
       "check": "canonical-compiler",
       "id": "release:dart:linux-x86_64:canonical-compiler",
       "platform": "linux-x86_64",
-      "retrieval_sha256": "6f3245ce2f90ccc64ab36b79b0f71074294d2fe1d04bb0a1968df940ef3362f1",
+      "retrieval_sha256": "e18651cb9c566f735ea61b87abe58282863b9ca76dd9e9b4e0f28fce8bad166d",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -167,7 +167,7 @@
       "check": "native-wasm",
       "id": "release:dart:linux-x86_64:native-wasm",
       "platform": "linux-x86_64",
-      "retrieval_sha256": "6f3245ce2f90ccc64ab36b79b0f71074294d2fe1d04bb0a1968df940ef3362f1",
+      "retrieval_sha256": "e18651cb9c566f735ea61b87abe58282863b9ca76dd9e9b4e0f28fce8bad166d",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -177,7 +177,7 @@
       "check": "target-compatibility",
       "id": "release:dart:linux-x86_64:target-compatibility",
       "platform": "linux-x86_64",
-      "retrieval_sha256": "6f3245ce2f90ccc64ab36b79b0f71074294d2fe1d04bb0a1968df940ef3362f1",
+      "retrieval_sha256": "e18651cb9c566f735ea61b87abe58282863b9ca76dd9e9b4e0f28fce8bad166d",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -187,7 +187,7 @@
       "check": "kernel-rejection",
       "id": "release:dart:linux-x86_64:kernel-rejection",
       "platform": "linux-x86_64",
-      "retrieval_sha256": "6f3245ce2f90ccc64ab36b79b0f71074294d2fe1d04bb0a1968df940ef3362f1",
+      "retrieval_sha256": "e18651cb9c566f735ea61b87abe58282863b9ca76dd9e9b4e0f28fce8bad166d",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -197,52 +197,52 @@
       "check": "isolation",
       "id": "release:dart:linux-x86_64:isolation",
       "platform": "linux-x86_64",
-      "retrieval_sha256": "6f3245ce2f90ccc64ab36b79b0f71074294d2fe1d04bb0a1968df940ef3362f1",
+      "retrieval_sha256": "e18651cb9c566f735ea61b87abe58282863b9ca76dd9e9b4e0f28fce8bad166d",
       "status": "VERIFYING",
       "tier": "Supported"
     }
   ],
   "publication_authorized": false,
   "retrieval_files": {
-    "target/release-packaging/dart/CHANGELOG.md": "f51353e132a2210605704dd809d5c612597e89d29a1b81915885da2586327b77",
+    "target/release-packaging/dart/CHANGELOG.md": "cc8ae6c251d3dcb9f7e1ccb1e9f15a9f420865aefd69f8ef601cef6be81298fe",
     "target/release-packaging/dart/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
-    "target/release-packaging/dart/README.md": "5390f3c9892ffd90728f2dedcd842dd11435959cc777a9613e08037f21ea3b69",
-    "target/release-packaging/dart/lib/src/native_client.dart": "fd4f2d5331743d0a94d326a9f3308178b47a440aa1e9ecbcc706b716bedbccaa",
+    "target/release-packaging/dart/README.md": "f235d58472267a0697f495dc17f7c03a18bd2fb331006cd684ebe230dc7bcfad",
+    "target/release-packaging/dart/lib/src/native_client.dart": "9e73726f6605c42225faceed8bc453a50e3924cf2f89c1418d9d93a603e48116",
     "target/release-packaging/dart/lib/src/requests.dart": "3aa99fb17a4e43034d8ca9105007b54e6559d1b93d5a1d5e8b0b46ecfd61bbab",
     "target/release-packaging/dart/lib/src/stdlib_generated.dart": "a6f4c643c8f9c90e55c50b46c0627acebc103ab898782e729f044d1677992f91",
     "target/release-packaging/dart/lib/strling.dart": "d8db189ca74c915555ce44955a18f3353b06db88c3aa6a4097071ec28c51d0e4",
-    "target/release-packaging/dart/pubspec.yaml": "f1414902fd19721ff46dbc0060e1096ee7600b5a9d7938fd1fa17257ae7776e4"
+    "target/release-packaging/dart/pubspec.yaml": "eee21d5e607472b0882cdde12ec124e9cc3bac89849bf31ecca9e53ef3237a89"
   },
   "retrieval_observations": [
     {
       "authority": "synthetic",
-      "request_url": "https://pub.dev/api/packages/strling/versions/4.0.3",
-      "sha256": "50d98fd72ee0d514c2f3edae302fd1d9e17e272dcc20a053d5c46e9cff9ab300",
-      "size": 476
+      "request_url": "https://pub.dev/api/packages/strling/versions/4.0.4",
+      "sha256": "8044c466230689d7f378aedb38eba21fc2e15301af1c01e4e6b555da2fa64b9e",
+      "size": 521
     },
     {
       "authority": "synthetic",
-      "request_url": "https://pub.dev/api/archives/strling-4.0.3.tar.gz",
-      "sha256": "ba542bae5a64ffbe6bfc9740f6be08bc67770a58457c63c246ff071fe7caa881",
-      "size": 9842
+      "request_url": "https://pub.dev/api/archives/strling-4.0.4.tar.gz",
+      "sha256": "aff0657d66ef63b2102b9f33d0460639c0d47e17c4a1e976139757acafaaa7a0",
+      "size": 9942
     },
     {
       "authority": "synthetic",
       "request_url": "https://evidence.example.test/release-dart.spdx.json",
-      "sha256": "90610e6a4eafa7b5908e2ef3afeb005b539240dfc5314865aa277cd789a89f38",
+      "sha256": "9fdd7bed589e4496121fa357a35bea234899ed58b378924986b685f8131e2115",
       "size": 84021
     },
     {
       "authority": "synthetic",
       "request_url": "https://evidence.example.test/release-dart.intoto.json",
-      "sha256": "db74e5d214f90053f64e71289ccd61590b6657107bdd7eda95365144901ebbcf",
+      "sha256": "1ee634c5d46944cc060a230545e1dbbd7b3741b2d8973b6b42ceb86b29cf4065",
       "size": 5084
     },
     {
       "authority": "synthetic",
       "request_url": "https://evidence.example.test/bindings/dart/README.md",
-      "sha256": "5390f3c9892ffd90728f2dedcd842dd11435959cc777a9613e08037f21ea3b69",
-      "size": 2512
+      "sha256": "f235d58472267a0697f495dc17f7c03a18bd2fb331006cd684ebe230dc7bcfad",
+      "size": 2704
     }
   ]
 }

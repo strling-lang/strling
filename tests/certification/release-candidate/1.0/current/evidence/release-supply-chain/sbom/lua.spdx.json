@@ -5,7 +5,7 @@
             "annotationDate": "1970-01-01T00:00:00Z",
             "annotationType": "OTHER",
             "annotator": "Tool: strling-release-supply-chain",
-            "comment": "{\"id\":\"lua-luarocks\",\"inputs\":[{\"path\":\"bindings/lua/strling-template.rockspec\",\"sha256\":\"00c54623999e760c2dc45eb0c818c8c52ca2aa0de85155f3f2478ad8795591e9\"},{\"path\":\"bindings/lua/luarocks.lock\",\"sha256\":\"f2fb2e3ca14e5ff386d032589b23ab545c30a84ade477a6ab7191a5c9a22439a\"}],\"policy\":{\"ecosystem\":\"luarocks\",\"integrity_mode\":\"luarocks_lock\",\"risk_mode\":\"luarocks_evidence\"},\"resolved_components\":[{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"lua-cjson\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"2.1.0.10-1\"}],\"resolved_without_external\":false,\"risk_evidence_sha256\":\"6db574be61b759169e4dc9c00511e35ef6fe26f0c24ec29932ada6359a485112\"}"
+            "comment": "{\"id\":\"lua-luarocks\",\"inputs\":[{\"path\":\"bindings/lua/strling-template.rockspec\",\"sha256\":\"e44a835616c7464b6e0ae2df60c873bdb3e085ada8cc22ac220e42ccc7b755b0\"},{\"path\":\"bindings/lua/luarocks.lock\",\"sha256\":\"f2fb2e3ca14e5ff386d032589b23ab545c30a84ade477a6ab7191a5c9a22439a\"}],\"policy\":{\"ecosystem\":\"luarocks\",\"integrity_mode\":\"luarocks_lock\",\"risk_mode\":\"luarocks_evidence\"},\"resolved_components\":[{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"lua-cjson\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"2.1.0.10-1\"}],\"resolved_without_external\":false,\"risk_evidence_sha256\":\"6db574be61b759169e4dc9c00511e35ef6fe26f0c24ec29932ada6359a485112\"}"
         }
     ],
     "creationInfo": {
@@ -19,22 +19,22 @@
     "documentDescribes": [
         "SPDXRef-Package"
     ],
-    "documentNamespace": "https://strling.dev/sbom/lua/888a7fd73828842400f614dbb46326216a342ca3272f5e94dae42605c5409884",
+    "documentNamespace": "https://strling.dev/sbom/lua/30cc4e3ffc91de1aed3313335505c33e240513a2e844d85fd84d6a44f7fdbba9",
     "files": [
         {
             "SPDXID": "SPDXRef-File-1",
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "19979f66655f833e58e41c7d93ad03087ab6bee15cfa8bf074b3b6866f25d960"
+                    "checksumValue": "19fc0eb03714565f818b3eee08c3f5c3339c42f35ef226d620df84674ad59e48"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "bd03b5df9ea27f4bd0972889041bb77c1b3b1654"
+                    "checksumValue": "2c740fa0aed83de6e12003c892998e291816fc51"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/lua/strling-4.0.3-1.rockspec!/strling-4.0.3-1.rockspec",
+            "fileName": "bindings/lua/strling-4.0.4-1.rockspec!/strling-4.0.4-1.rockspec",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -45,15 +45,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "19979f66655f833e58e41c7d93ad03087ab6bee15cfa8bf074b3b6866f25d960"
+                    "checksumValue": "19fc0eb03714565f818b3eee08c3f5c3339c42f35ef226d620df84674ad59e48"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "bd03b5df9ea27f4bd0972889041bb77c1b3b1654"
+                    "checksumValue": "2c740fa0aed83de6e12003c892998e291816fc51"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/lua/strling-4.0.3-1.src.rock!/strling-4.0.3-1.rockspec",
+            "fileName": "bindings/lua/strling-4.0.4-1.src.rock!/strling-4.0.4-1.rockspec",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -72,7 +72,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/lua/strling-4.0.3-1.src.rock!/strling/bindings/lua/LICENSE",
+            "fileName": "bindings/lua/strling-4.0.4-1.src.rock!/strling/bindings/lua/LICENSE",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -83,15 +83,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "e3a48c15793ee751a03750719440bb12b8e3e4565297a808ff794550e1371353"
+                    "checksumValue": "2bef966eb793c4a71ae2b97b4446ba316013b095de2899de7ef84ec3280a983a"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "78aeba834cec1cad5c5cd94dc9f302fdee3d554f"
+                    "checksumValue": "03fc1ab30b8db62f1dc1406c775648c8e109f2d9"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/lua/strling-4.0.3-1.src.rock!/strling/bindings/lua/README.md",
+            "fileName": "bindings/lua/strling-4.0.4-1.src.rock!/strling/bindings/lua/README.md",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -102,15 +102,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "b5f7f0c93fa5975fc81a4ba06d65f4f64bfb99d55c0633956a8f935e15c4a772"
+                    "checksumValue": "129235cd90e1bb99a33fa3d0913120d2e985d97f4cb656378e3cde6ea12bace7"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "ec07815271fbaba3a65d7044886d1fa5aba62f3a"
+                    "checksumValue": "158ec8969cc7bcd4912397cec306885dd4e93dd4"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/lua/strling-4.0.3-1.src.rock!/strling/bindings/lua/src/adapter.lua",
+            "fileName": "bindings/lua/strling-4.0.4-1.src.rock!/strling/bindings/lua/src/adapter.lua",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -129,7 +129,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/lua/strling-4.0.3-1.src.rock!/strling/bindings/lua/src/stdlib_generated.lua",
+            "fileName": "bindings/lua/strling-4.0.4-1.src.rock!/strling/bindings/lua/src/stdlib_generated.lua",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -148,7 +148,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/lua/strling-4.0.3-1.src.rock!/strling/bindings/lua/src/strling_native.c",
+            "fileName": "bindings/lua/strling-4.0.4-1.src.rock!/strling/bindings/lua/src/strling_native.c",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -162,7 +162,7 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "888a7fd73828842400f614dbb46326216a342ca3272f5e94dae42605c5409884"
+                    "checksumValue": "30cc4e3ffc91de1aed3313335505c33e240513a2e844d85fd84d6a44f7fdbba9"
                 }
             ],
             "copyrightText": "NOASSERTION",
@@ -179,9 +179,9 @@
             "licenseDeclared": "Apache-2.0",
             "name": "strling",
             "packageVerificationCode": {
-                "packageVerificationCodeValue": "ce6a45288e3f3086dd6640cd45cd693b437f2e05"
+                "packageVerificationCodeValue": "7a540812c423ad92f955716b13d59310712a6b41"
             },
-            "versionInfo": "4.0.3"
+            "versionInfo": "4.0.4"
         },
         {
             "SPDXID": "SPDXRef-Dependency-1-39ae900d33fe",

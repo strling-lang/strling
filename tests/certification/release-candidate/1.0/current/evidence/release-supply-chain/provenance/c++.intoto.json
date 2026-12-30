@@ -12,7 +12,7 @@
                     "--artifact-id",
                     "release:cpp"
                 ],
-                "productVersion": "4.0.3",
+                "productVersion": "4.0.4",
                 "registry": "conan",
                 "support": {
                     "external_prerequisites": [
@@ -46,14 +46,14 @@
                         "version": "cargo 1.75.0 (1d8b05cdd 2023-11-20)"
                     },
                     {
-                        "executable_sha256": "1b99826121ae6682a634e5efe09bd3e3df58ce58e0b28f849114ab5b89139c26",
+                        "executable_sha256": "d32b775cee11c3940d0ae8ca0cac87a0ff7d0506792b036100172134e8c0337c",
                         "id": "release:cpp:linux-x86_64:cc",
-                        "version": "gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0 Copyright (C) 2023 Free Software Foundation, Inc. This is free software; see the source for copying conditions. There is NO warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE."
+                        "version": "gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0 Copyright (C) 2023 Free Software Foundation, Inc. This is free software; see the source for copying conditions. There is NO warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE."
                     },
                     {
-                        "executable_sha256": "1c5227af4edd22d8d689def545e18ee458260c0fd579eba2187967f38817e638",
+                        "executable_sha256": "c40e28013813ec452de2b1723b399510c345b0f758d28811a98e0936824479c2",
                         "id": "release:cpp:linux-x86_64:cmake",
-                        "version": "cmake version 3.28.3 CMake suite maintained and supported by Kitware (kitware.com/cmake)."
+                        "version": "cmake version 3.31.10 CMake suite maintained and supported by Kitware (kitware.com/cmake)."
                     },
                     {
                         "executable_sha256": "fdbfa3fada93d16b20f17100f83bcbb646fe346b4a5a2012e1865f9a2ab61f0b",
@@ -61,12 +61,12 @@
                         "version": "Conan version 2.31.2"
                     },
                     {
-                        "executable_sha256": "1353e9bdd29a7295c7226bf6c63abccce056d8cac31f112e5cdbecc3f28c2769",
+                        "executable_sha256": "ad9c7cecc1abde5f9da20189dad25b53bf0ff1c6abd7cfed5545455bbd7b1fc7",
                         "id": "release:cpp:linux-x86_64:cxx",
-                        "version": "g++-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0 Copyright (C) 2023 Free Software Foundation, Inc. This is free software; see the source for copying conditions. There is NO warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE."
+                        "version": "g++-13 (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0 Copyright (C) 2023 Free Software Foundation, Inc. This is free software; see the source for copying conditions. There is NO warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE."
                     },
                     {
-                        "executable_sha256": "e50d468e8b0adfb05733f5b87b3cff34829c4a8c1aea50c865aa8bdfe4bb150f",
+                        "executable_sha256": "665275d9e92ca17f6d04903b20c235ff1071d121c0a920ce1e08b6f234c7091a",
                         "id": "release:cpp:linux-x86_64:python",
                         "version": "Python 3.12.3"
                     },
@@ -86,12 +86,12 @@
                         "version": "Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35213 for x64 Copyright (C) Microsoft Corporation. All rights reserved. usage: cl [ option... ] filename... [ /link linkoption... ]"
                     },
                     {
-                        "executable_sha256": "9f25f48a9fe355a5818592de3a83497db8441bf16107f57edcf3961ef682e4ce",
+                        "executable_sha256": "fb96bf2136d285b68da7dd8446dbd39d06b6a7543775b71f653b6c6be4925b58",
                         "id": "release:cpp:windows-x86_64:cmake",
                         "version": "cmake version 3.31.10 CMake suite maintained and supported by Kitware (kitware.com/cmake)."
                     },
                     {
-                        "executable_sha256": "43b031d8635f0c684a687030c6af6de19fdd13b7038887e60c01354967a29f11",
+                        "executable_sha256": "0fcd7e64ce10150bff9b6113df8dd474b7ab95a304c3d756189f2d18df943d92",
                         "id": "release:cpp:windows-x86_64:conan",
                         "version": "Conan version 2.31.2"
                     },
@@ -101,9 +101,9 @@
                         "version": "Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35213 for x64 Copyright (C) Microsoft Corporation. All rights reserved. usage: cl [ option... ] filename... [ /link linkoption... ]"
                     },
                     {
-                        "executable_sha256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+                        "executable_sha256": "d94d9d6431f66153e03b24dec580fe55eeca94e83ae0d4542a92b6ab244ccf35",
                         "id": "release:cpp:windows-x86_64:python",
-                        "version": "Python 3.12.10"
+                        "version": "Python 3.12.16"
                     },
                     {
                         "executable_sha256": "9e7863a6ea57c70e875d25c5818e0f836bd8da60b07f64a578298f0064144626",
@@ -115,9 +115,9 @@
             "resolvedDependencies": [
                 {
                     "digest": {
-                        "gitCommit": "d01ac3785736ad552c90f00b4ca13c0e2e5c9c62"
+                        "gitCommit": "67d5f6ad079ce58dabd39ded07097365b1fbcdc5"
                     },
-                    "uri": "git+https://github.com/strling-lang/strling@d01ac3785736ad552c90f00b4ca13c0e2e5c9c62"
+                    "uri": "git+https://github.com/strling-lang/strling@67d5f6ad079ce58dabd39ded07097365b1fbcdc5"
                 },
                 {
                     "digest": {
@@ -127,13 +127,13 @@
                 },
                 {
                     "digest": {
-                        "sha256": "0d4233a12fe3155d2d9f2c7c7e8e2a23f12ad5bdbb18b220e7ad01e445eaab47"
+                        "sha256": "da0c47c1b9313fedefa21c83fe4e90ec0c25a4a63023bf32c9c7c88ae0386707"
                     },
                     "uri": "strling:dependency-root:cpp-cmake"
                 },
                 {
                     "digest": {
-                        "sha256": "d34724bfe36c865abbbef0f01389ccbdc3b664ca116ca890731687840eb0bff2"
+                        "sha256": "7961ec14ead8101aa7b79c49c2eb17a9064f47e0ffb8cb8df25a882d1cc0a03f"
                     },
                     "uri": "strling:dependency-root:interop-cargo"
                 }
@@ -145,7 +145,7 @@
             },
             "metadata": {
                 "finishedOn": "1970-01-01T00:00:00Z",
-                "invocationId": "d01ac3785736ad552c90f00b4ca13c0e2e5c9c62:release:cpp",
+                "invocationId": "67d5f6ad079ce58dabd39ded07097365b1fbcdc5:release:cpp",
                 "startedOn": "1970-01-01T00:00:00Z"
             }
         }
@@ -154,27 +154,27 @@
     "subject": [
         {
             "digest": {
-                "sha256": "b8d09474d06390995ecdaff04fb96a387cab6838dce9f335b491e9958dd73267"
+                "sha256": "221a8d98e277fda9442edf7b47e2f46e2c331e1f05b31e9b82578f038fd81e39"
             },
-            "name": "bindings/cpp/dist/strling-4.0.3-linux-x86_64.tgz"
+            "name": "bindings/cpp/dist/strling-4.0.4-linux-x86_64.tgz"
         },
         {
             "digest": {
-                "sha256": "614aa9188d461da490ff70f0418f34b61b9530248e4af7d51b6f5261803ac6b2"
+                "sha256": "65de83df5d3d7a06c44f817f43dfed6c11cd6910f5ca80d8be57726aaa3d719c"
             },
-            "name": "bindings/cpp/dist/strling-4.0.3-linux-x86_64.upload.zip"
+            "name": "bindings/cpp/dist/strling-4.0.4-linux-x86_64.upload.zip"
         },
         {
             "digest": {
-                "sha256": "d1c1b8fc0672f44d2dd64fbbebb01fca3c2677518064bdc33369ef7c7edd9628"
+                "sha256": "d487e94a3fa6282272917d3a6e5d15941eb0bec885693bfbe7baccf110a692a5"
             },
-            "name": "bindings/cpp/dist/strling-4.0.3-windows-x86_64.tgz"
+            "name": "bindings/cpp/dist/strling-4.0.4-windows-x86_64.tgz"
         },
         {
             "digest": {
-                "sha256": "bf20e53f270f18172bef09ef25e97126119ddced9cc623c7ce2619a49555bd87"
+                "sha256": "6dd9d7c081821f603cb5dc334cd0105dfd97f3410b7cf503d6c5b0e67fbf56ed"
             },
-            "name": "bindings/cpp/dist/strling-4.0.3-windows-x86_64.upload.zip"
+            "name": "bindings/cpp/dist/strling-4.0.4-windows-x86_64.upload.zip"
         }
     ]
 }

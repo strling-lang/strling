@@ -5,7 +5,7 @@
       "installation_commands": {
         "commands": [
           {
-            "command": "mvn dependency:get -Dartifact=io.github.strling-lang:strling-kotlin:4.0.3 -DremoteRepositories=https://repo1.maven.org/maven2",
+            "command": "mvn dependency:get -Dartifact=io.github.strling-lang:strling-kotlin:4.0.4 -DremoteRepositories=https://repo1.maven.org/maven2",
             "executed": false,
             "status": "passed"
           }
@@ -14,21 +14,21 @@
         "execution_authority": "trusted-clean-consumer-contract",
         "status": "passed"
       },
-      "sha256": "3306b689ba600eda6a9c34edf502deb98546a03e791f8d25c89dd5f828cee76a",
+      "sha256": "d6405443fb5f8bb65c5b18f42135da13e0837428d59d29a1b87514af481d3735",
       "source_path": "bindings/kotlin/README.md",
       "url": "https://evidence.example.test/bindings/kotlin/README.md"
     },
     "provenance": {
-      "sha256": "1838d67f9457b08af2b293c15b5e58dfc5b0d7e30230a5a4ba161a109d0cac70",
+      "sha256": "201d34944e8cddac3cfda5a72d9aefca92d93a9688be7ce4a18ff7b53db508f0",
       "url": "https://evidence.example.test/release-kotlin.intoto.json"
     },
     "sbom": {
-      "sha256": "8197debb370f6bb1f75e6710a8af0183c4c5bfa7b2e04fc8bb8c5c5e9af9b67a",
+      "sha256": "11ebbc951c48643ea449532c0d06ee0af72c6d98358b3bc23c6aff6056f86058",
       "url": "https://evidence.example.test/release-kotlin.spdx.json"
     }
   },
   "authority": "synthetic",
-  "elapsed_seconds": 0.8283031120663509,
+  "elapsed_seconds": 0.014263667999983909,
   "metadata": {
     "fields": [],
     "status": "requires-authenticated-payload-metadata"
@@ -40,7 +40,7 @@
       "check": "coordinate",
       "id": "release:kotlin:coordinate",
       "platform": null,
-      "retrieval_sha256": "a3c98c890cd7b33c5df4ba7b46c829a64a5e23de2631476e58e5ef08c7f19ef2",
+      "retrieval_sha256": "84a4fc26c564a24dc116144636daa4dca5071cd9285fde24a89b16ec49142a86",
       "status": "READY",
       "tier": "Supported"
     },
@@ -50,7 +50,7 @@
       "check": "metadata",
       "id": "release:kotlin:metadata",
       "platform": null,
-      "retrieval_sha256": "a3c98c890cd7b33c5df4ba7b46c829a64a5e23de2631476e58e5ef08c7f19ef2",
+      "retrieval_sha256": "84a4fc26c564a24dc116144636daa4dca5071cd9285fde24a89b16ec49142a86",
       "status": "READY",
       "tier": "Supported"
     },
@@ -60,7 +60,7 @@
       "check": "artifact",
       "id": "release:kotlin:artifact",
       "platform": null,
-      "retrieval_sha256": "a3c98c890cd7b33c5df4ba7b46c829a64a5e23de2631476e58e5ef08c7f19ef2",
+      "retrieval_sha256": "84a4fc26c564a24dc116144636daa4dca5071cd9285fde24a89b16ec49142a86",
       "status": "READY",
       "tier": "Supported"
     },
@@ -70,7 +70,7 @@
       "check": "source",
       "id": "release:kotlin:source",
       "platform": null,
-      "retrieval_sha256": "a3c98c890cd7b33c5df4ba7b46c829a64a5e23de2631476e58e5ef08c7f19ef2",
+      "retrieval_sha256": "84a4fc26c564a24dc116144636daa4dca5071cd9285fde24a89b16ec49142a86",
       "status": "READY",
       "tier": "Supported"
     },
@@ -80,7 +80,7 @@
       "check": "sbom",
       "id": "release:kotlin:sbom",
       "platform": null,
-      "retrieval_sha256": "a3c98c890cd7b33c5df4ba7b46c829a64a5e23de2631476e58e5ef08c7f19ef2",
+      "retrieval_sha256": "84a4fc26c564a24dc116144636daa4dca5071cd9285fde24a89b16ec49142a86",
       "status": "READY",
       "tier": "Supported"
     },
@@ -90,7 +90,7 @@
       "check": "provenance",
       "id": "release:kotlin:provenance",
       "platform": null,
-      "retrieval_sha256": "a3c98c890cd7b33c5df4ba7b46c829a64a5e23de2631476e58e5ef08c7f19ef2",
+      "retrieval_sha256": "84a4fc26c564a24dc116144636daa4dca5071cd9285fde24a89b16ec49142a86",
       "status": "READY",
       "tier": "Supported"
     },
@@ -100,7 +100,7 @@
       "check": "documentation",
       "id": "release:kotlin:documentation",
       "platform": null,
-      "retrieval_sha256": "a3c98c890cd7b33c5df4ba7b46c829a64a5e23de2631476e58e5ef08c7f19ef2",
+      "retrieval_sha256": "84a4fc26c564a24dc116144636daa4dca5071cd9285fde24a89b16ec49142a86",
       "status": "READY",
       "tier": "Supported"
     },
@@ -110,7 +110,7 @@
       "check": "scope",
       "id": "release:kotlin:scope",
       "platform": null,
-      "retrieval_sha256": "a3c98c890cd7b33c5df4ba7b46c829a64a5e23de2631476e58e5ef08c7f19ef2",
+      "retrieval_sha256": "84a4fc26c564a24dc116144636daa4dca5071cd9285fde24a89b16ec49142a86",
       "status": "READY",
       "tier": "Supported"
     },
@@ -120,7 +120,7 @@
       "check": "installation",
       "id": "release:kotlin:windows-x86_64:installation",
       "platform": "windows-x86_64",
-      "retrieval_sha256": "a3c98c890cd7b33c5df4ba7b46c829a64a5e23de2631476e58e5ef08c7f19ef2",
+      "retrieval_sha256": "84a4fc26c564a24dc116144636daa4dca5071cd9285fde24a89b16ec49142a86",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -130,7 +130,7 @@
       "check": "public-api",
       "id": "release:kotlin:windows-x86_64:public-api",
       "platform": "windows-x86_64",
-      "retrieval_sha256": "a3c98c890cd7b33c5df4ba7b46c829a64a5e23de2631476e58e5ef08c7f19ef2",
+      "retrieval_sha256": "84a4fc26c564a24dc116144636daa4dca5071cd9285fde24a89b16ec49142a86",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -140,7 +140,7 @@
       "check": "product-version",
       "id": "release:kotlin:windows-x86_64:product-version",
       "platform": "windows-x86_64",
-      "retrieval_sha256": "a3c98c890cd7b33c5df4ba7b46c829a64a5e23de2631476e58e5ef08c7f19ef2",
+      "retrieval_sha256": "84a4fc26c564a24dc116144636daa4dca5071cd9285fde24a89b16ec49142a86",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -150,7 +150,7 @@
       "check": "canonical-compiler",
       "id": "release:kotlin:windows-x86_64:canonical-compiler",
       "platform": "windows-x86_64",
-      "retrieval_sha256": "a3c98c890cd7b33c5df4ba7b46c829a64a5e23de2631476e58e5ef08c7f19ef2",
+      "retrieval_sha256": "84a4fc26c564a24dc116144636daa4dca5071cd9285fde24a89b16ec49142a86",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -160,7 +160,7 @@
       "check": "native-wasm",
       "id": "release:kotlin:windows-x86_64:native-wasm",
       "platform": "windows-x86_64",
-      "retrieval_sha256": "a3c98c890cd7b33c5df4ba7b46c829a64a5e23de2631476e58e5ef08c7f19ef2",
+      "retrieval_sha256": "84a4fc26c564a24dc116144636daa4dca5071cd9285fde24a89b16ec49142a86",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -170,7 +170,7 @@
       "check": "target-compatibility",
       "id": "release:kotlin:windows-x86_64:target-compatibility",
       "platform": "windows-x86_64",
-      "retrieval_sha256": "a3c98c890cd7b33c5df4ba7b46c829a64a5e23de2631476e58e5ef08c7f19ef2",
+      "retrieval_sha256": "84a4fc26c564a24dc116144636daa4dca5071cd9285fde24a89b16ec49142a86",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -180,7 +180,7 @@
       "check": "kernel-rejection",
       "id": "release:kotlin:windows-x86_64:kernel-rejection",
       "platform": "windows-x86_64",
-      "retrieval_sha256": "a3c98c890cd7b33c5df4ba7b46c829a64a5e23de2631476e58e5ef08c7f19ef2",
+      "retrieval_sha256": "84a4fc26c564a24dc116144636daa4dca5071cd9285fde24a89b16ec49142a86",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -190,60 +190,60 @@
       "check": "isolation",
       "id": "release:kotlin:windows-x86_64:isolation",
       "platform": "windows-x86_64",
-      "retrieval_sha256": "a3c98c890cd7b33c5df4ba7b46c829a64a5e23de2631476e58e5ef08c7f19ef2",
+      "retrieval_sha256": "84a4fc26c564a24dc116144636daa4dca5071cd9285fde24a89b16ec49142a86",
       "status": "VERIFYING",
       "tier": "Supported"
     }
   ],
   "publication_authorized": false,
   "retrieval_files": {
-    "bindings/kotlin/build/libs/strling-kotlin-4.0.3-javadoc.jar": "7dceb375233f2fb428f3b46e969a04d0fbca34bd3820174c50fba2d023962c5f",
-    "bindings/kotlin/build/libs/strling-kotlin-4.0.3-sources.jar": "eed0e2041973bf885ef7f3ec692bc940fbab8f5b47960a0b29f0ab027303226c",
-    "bindings/kotlin/build/libs/strling-kotlin-4.0.3.jar": "e1c04a5b9b653b9d9c00fe10a88568e79556f1ffe54cddbfc40ad259a54d50a2",
-    "bindings/kotlin/build/publications/maven/pom-default.xml": "d5fe49dc1fa117bf9d2d8785e58d115368dd40ca8b11f9a563577f2b8a08d166"
+    "bindings/kotlin/build/libs/strling-kotlin-4.0.4-javadoc.jar": "f0c5c14412a834b695abc3779cfbb0f6fa6bdf9abc613d01982ee8d0397e35e7",
+    "bindings/kotlin/build/libs/strling-kotlin-4.0.4-sources.jar": "14b9808fdc143e65570aa926f46f60439a76cc6246ba95437125db0ba743938e",
+    "bindings/kotlin/build/libs/strling-kotlin-4.0.4.jar": "0c2da7b969e3aedae9f74436ed20eeba24eac704dc2a292ada87c8644a14ff60",
+    "bindings/kotlin/build/publications/maven/pom-default.xml": "d4f18edd0a7138517d923f1a803836f308a3d452cb25ca2a630ff0033c62887b"
   },
   "retrieval_observations": [
     {
       "authority": "synthetic",
-      "request_url": "https://repo1.maven.org/maven2/io/github/strling-lang/strling-kotlin/4.0.3/strling-kotlin-4.0.3-javadoc.jar",
-      "sha256": "7dceb375233f2fb428f3b46e969a04d0fbca34bd3820174c50fba2d023962c5f",
-      "size": 8041
+      "request_url": "https://repo1.maven.org/maven2/io/github/strling-lang/strling-kotlin/4.0.4/strling-kotlin-4.0.4-javadoc.jar",
+      "sha256": "f0c5c14412a834b695abc3779cfbb0f6fa6bdf9abc613d01982ee8d0397e35e7",
+      "size": 8191
     },
     {
       "authority": "synthetic",
-      "request_url": "https://repo1.maven.org/maven2/io/github/strling-lang/strling-kotlin/4.0.3/strling-kotlin-4.0.3-sources.jar",
-      "sha256": "eed0e2041973bf885ef7f3ec692bc940fbab8f5b47960a0b29f0ab027303226c",
+      "request_url": "https://repo1.maven.org/maven2/io/github/strling-lang/strling-kotlin/4.0.4/strling-kotlin-4.0.4-sources.jar",
+      "sha256": "14b9808fdc143e65570aa926f46f60439a76cc6246ba95437125db0ba743938e",
       "size": 9257
     },
     {
       "authority": "synthetic",
-      "request_url": "https://repo1.maven.org/maven2/io/github/strling-lang/strling-kotlin/4.0.3/strling-kotlin-4.0.3.jar",
-      "sha256": "e1c04a5b9b653b9d9c00fe10a88568e79556f1ffe54cddbfc40ad259a54d50a2",
+      "request_url": "https://repo1.maven.org/maven2/io/github/strling-lang/strling-kotlin/4.0.4/strling-kotlin-4.0.4.jar",
+      "sha256": "0c2da7b969e3aedae9f74436ed20eeba24eac704dc2a292ada87c8644a14ff60",
       "size": 36413
     },
     {
       "authority": "synthetic",
-      "request_url": "https://repo1.maven.org/maven2/io/github/strling-lang/strling-kotlin/4.0.3/strling-kotlin-4.0.3.pom",
-      "sha256": "d5fe49dc1fa117bf9d2d8785e58d115368dd40ca8b11f9a563577f2b8a08d166",
-      "size": 1948
+      "request_url": "https://repo1.maven.org/maven2/io/github/strling-lang/strling-kotlin/4.0.4/strling-kotlin-4.0.4.pom",
+      "sha256": "d4f18edd0a7138517d923f1a803836f308a3d452cb25ca2a630ff0033c62887b",
+      "size": 1940
     },
     {
       "authority": "synthetic",
       "request_url": "https://evidence.example.test/release-kotlin.spdx.json",
-      "sha256": "8197debb370f6bb1f75e6710a8af0183c4c5bfa7b2e04fc8bb8c5c5e9af9b67a",
+      "sha256": "11ebbc951c48643ea449532c0d06ee0af72c6d98358b3bc23c6aff6056f86058",
       "size": 89097
     },
     {
       "authority": "synthetic",
       "request_url": "https://evidence.example.test/release-kotlin.intoto.json",
-      "sha256": "1838d67f9457b08af2b293c15b5e58dfc5b0d7e30230a5a4ba161a109d0cac70",
-      "size": 7578
+      "sha256": "201d34944e8cddac3cfda5a72d9aefca92d93a9688be7ce4a18ff7b53db508f0",
+      "size": 7588
     },
     {
       "authority": "synthetic",
       "request_url": "https://evidence.example.test/bindings/kotlin/README.md",
-      "sha256": "3306b689ba600eda6a9c34edf502deb98546a03e791f8d25c89dd5f828cee76a",
-      "size": 3920
+      "sha256": "d6405443fb5f8bb65c5b18f42135da13e0837428d59d29a1b87514af481d3735",
+      "size": 4378
     }
   ]
 }

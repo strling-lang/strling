@@ -13,7 +13,7 @@
                     "release:r",
                     "--preview"
                 ],
-                "productVersion": "4.0.3",
+                "productVersion": "4.0.4",
                 "registry": "github-tag:r-vVERSION",
                 "support": {
                     "external_prerequisites": [
@@ -44,7 +44,7 @@
                         "version": "R version 4.3.3 (2024-02-29) -- \"Angel Food Cake\" Copyright (C) 2024 The R Foundation for Statistical Computing Platform: x86_64-pc-linux-gnu (64-bit) R is free software and comes with ABSOLUTELY NO WARRANTY. You are welcome to redistribute it under the terms of the GNU General Public License versions 2 or 3. For more information about these matters see https://www.gnu.org/licenses/."
                     },
                     {
-                        "executable_sha256": "e50d468e8b0adfb05733f5b87b3cff34829c4a8c1aea50c865aa8bdfe4bb150f",
+                        "executable_sha256": "665275d9e92ca17f6d04903b20c235ff1071d121c0a920ce1e08b6f234c7091a",
                         "id": "release:r:linux-x86_64:python",
                         "version": "Python 3.12.3"
                     }
@@ -53,13 +53,13 @@
             "resolvedDependencies": [
                 {
                     "digest": {
-                        "gitCommit": "d01ac3785736ad552c90f00b4ca13c0e2e5c9c62"
+                        "gitCommit": "67d5f6ad079ce58dabd39ded07097365b1fbcdc5"
                     },
-                    "uri": "git+https://github.com/strling-lang/strling@d01ac3785736ad552c90f00b4ca13c0e2e5c9c62"
+                    "uri": "git+https://github.com/strling-lang/strling@67d5f6ad079ce58dabd39ded07097365b1fbcdc5"
                 },
                 {
                     "digest": {
-                        "sha256": "0e9940113a09f2c920e244fb5b7466e87b663a87ce10f805b4c8687934c91c97"
+                        "sha256": "83524d2af2c60f773983bacd09fb4913251571e29ceaa116c068073cb3210904"
                     },
                     "uri": "strling:dependency-root:r-package"
                 }
@@ -71,7 +71,7 @@
             },
             "metadata": {
                 "finishedOn": "1970-01-01T00:00:00Z",
-                "invocationId": "d01ac3785736ad552c90f00b4ca13c0e2e5c9c62:release:r",
+                "invocationId": "67d5f6ad079ce58dabd39ded07097365b1fbcdc5:release:r",
                 "startedOn": "1970-01-01T00:00:00Z"
             }
         }
@@ -86,19 +86,19 @@
         },
         {
             "digest": {
-                "sha256": "d701466360c8ac80ba6056a5e0e24315e2dbdd4a85c899405400fea0beb95258"
+                "sha256": "77fd96e9a44126dc94e79c9828c5f68a57d231e525d6d1248e9c376f9796cc84"
             },
             "name": "bindings/interop"
         },
         {
             "digest": {
-                "sha256": "b4f562b4e5257ab58f26884bd79a34afb937e0796b1d4385e2523acd5797a5b7"
+                "sha256": "79257aef4a590a4f8753e19859d14a0bbc9726797dc58883cf8ef1029b4cf1b3"
             },
             "name": "bindings/r"
         },
         {
             "digest": {
-                "sha256": "7a2895234f57e82438eefe3cee07334f979ed1c4f501dbe3297da0399fe10be6"
+                "sha256": "cc660bcca49e2e6c34ce2e4abf23991f38b5313b61a4989670f3842e5a7cdcd1"
             },
             "name": "core"
         },

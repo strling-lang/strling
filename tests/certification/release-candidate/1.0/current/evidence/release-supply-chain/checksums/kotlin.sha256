@@ -1,5 +1,5 @@
-# surface-sha256 52e6edf7c2019c77fdeb1358119e1040de394c5e47aa90d36459998c520731a9
-7dceb375233f2fb428f3b46e969a04d0fbca34bd3820174c50fba2d023962c5f  bindings/kotlin/build/libs/strling-kotlin-4.0.3-javadoc.jar
-eed0e2041973bf885ef7f3ec692bc940fbab8f5b47960a0b29f0ab027303226c  bindings/kotlin/build/libs/strling-kotlin-4.0.3-sources.jar
-e1c04a5b9b653b9d9c00fe10a88568e79556f1ffe54cddbfc40ad259a54d50a2  bindings/kotlin/build/libs/strling-kotlin-4.0.3.jar
-d5fe49dc1fa117bf9d2d8785e58d115368dd40ca8b11f9a563577f2b8a08d166  bindings/kotlin/build/publications/maven/pom-default.xml
+# surface-sha256 604c07de0ca2dc3667840aa57ccc2c7d3e8d51396b3d952e27d157a73770a191
+f0c5c14412a834b695abc3779cfbb0f6fa6bdf9abc613d01982ee8d0397e35e7  bindings/kotlin/build/libs/strling-kotlin-4.0.4-javadoc.jar
+14b9808fdc143e65570aa926f46f60439a76cc6246ba95437125db0ba743938e  bindings/kotlin/build/libs/strling-kotlin-4.0.4-sources.jar
+0c2da7b969e3aedae9f74436ed20eeba24eac704dc2a292ada87c8644a14ff60  bindings/kotlin/build/libs/strling-kotlin-4.0.4.jar
+d4f18edd0a7138517d923f1a803836f308a3d452cb25ca2a630ff0033c62887b  bindings/kotlin/build/publications/maven/pom-default.xml

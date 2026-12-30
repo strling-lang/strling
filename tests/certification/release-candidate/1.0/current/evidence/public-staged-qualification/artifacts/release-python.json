@@ -5,7 +5,7 @@
       "installation_commands": {
         "commands": [
           {
-            "command": "python -m pip install STRling==4.0.3",
+            "command": "python -m pip install STRling==4.0.4",
             "executed": false,
             "status": "passed"
           }
@@ -14,21 +14,21 @@
         "execution_authority": "trusted-clean-consumer-contract",
         "status": "passed"
       },
-      "sha256": "a4792109aea0d4887e10971465a63e59e7799776e3aa6d5b340a9ba5a72a9b7a",
+      "sha256": "f70aaab462984a4d207bf063187812bf92fa10fc51a96501c27066d06010fb00",
       "source_path": "bindings/python/README.md",
       "url": "https://evidence.example.test/bindings/python/README.md"
     },
     "provenance": {
-      "sha256": "dc83c8a91daa226802c08684d615d67f8c5cdca61ba3b35d6aecbfc634fe9e0e",
+      "sha256": "4c734452173a41aa27a5c41d4916dda3936445ef7b6ff12af65d4be7f0e5b729",
       "url": "https://evidence.example.test/release-python.intoto.json"
     },
     "sbom": {
-      "sha256": "933b72f4c4ee807d2108ef346b5c86c8abdac9aad863d11fbc33a78883824d17",
+      "sha256": "1b4bd12e4b4ba19416f09f6be80bbea59f2b1c1b29a3ff22acd41d8cd3a6648c",
       "url": "https://evidence.example.test/release-python.spdx.json"
     }
   },
   "authority": "synthetic",
-  "elapsed_seconds": 0.8472900609485805,
+  "elapsed_seconds": 0.18051251200000706,
   "metadata": {
     "fields": [
       "license_expression",
@@ -47,7 +47,7 @@
       "check": "coordinate",
       "id": "release:python:coordinate",
       "platform": null,
-      "retrieval_sha256": "35621cf2493a803b40d3194bd3381391b5334d2016992b74f7df313045a67bfd",
+      "retrieval_sha256": "ac3ce3fd09d1e64c827a843d3e9b500162b3def68259e708878edb7fb8ec3a29",
       "status": "READY",
       "tier": "Supported"
     },
@@ -57,7 +57,7 @@
       "check": "metadata",
       "id": "release:python:metadata",
       "platform": null,
-      "retrieval_sha256": "35621cf2493a803b40d3194bd3381391b5334d2016992b74f7df313045a67bfd",
+      "retrieval_sha256": "ac3ce3fd09d1e64c827a843d3e9b500162b3def68259e708878edb7fb8ec3a29",
       "status": "READY",
       "tier": "Supported"
     },
@@ -67,7 +67,7 @@
       "check": "artifact",
       "id": "release:python:artifact",
       "platform": null,
-      "retrieval_sha256": "35621cf2493a803b40d3194bd3381391b5334d2016992b74f7df313045a67bfd",
+      "retrieval_sha256": "ac3ce3fd09d1e64c827a843d3e9b500162b3def68259e708878edb7fb8ec3a29",
       "status": "READY",
       "tier": "Supported"
     },
@@ -77,7 +77,7 @@
       "check": "source",
       "id": "release:python:source",
       "platform": null,
-      "retrieval_sha256": "35621cf2493a803b40d3194bd3381391b5334d2016992b74f7df313045a67bfd",
+      "retrieval_sha256": "ac3ce3fd09d1e64c827a843d3e9b500162b3def68259e708878edb7fb8ec3a29",
       "status": "READY",
       "tier": "Supported"
     },
@@ -87,7 +87,7 @@
       "check": "sbom",
       "id": "release:python:sbom",
       "platform": null,
-      "retrieval_sha256": "35621cf2493a803b40d3194bd3381391b5334d2016992b74f7df313045a67bfd",
+      "retrieval_sha256": "ac3ce3fd09d1e64c827a843d3e9b500162b3def68259e708878edb7fb8ec3a29",
       "status": "READY",
       "tier": "Supported"
     },
@@ -97,7 +97,7 @@
       "check": "provenance",
       "id": "release:python:provenance",
       "platform": null,
-      "retrieval_sha256": "35621cf2493a803b40d3194bd3381391b5334d2016992b74f7df313045a67bfd",
+      "retrieval_sha256": "ac3ce3fd09d1e64c827a843d3e9b500162b3def68259e708878edb7fb8ec3a29",
       "status": "READY",
       "tier": "Supported"
     },
@@ -107,7 +107,7 @@
       "check": "documentation",
       "id": "release:python:documentation",
       "platform": null,
-      "retrieval_sha256": "35621cf2493a803b40d3194bd3381391b5334d2016992b74f7df313045a67bfd",
+      "retrieval_sha256": "ac3ce3fd09d1e64c827a843d3e9b500162b3def68259e708878edb7fb8ec3a29",
       "status": "READY",
       "tier": "Supported"
     },
@@ -117,7 +117,7 @@
       "check": "scope",
       "id": "release:python:scope",
       "platform": null,
-      "retrieval_sha256": "35621cf2493a803b40d3194bd3381391b5334d2016992b74f7df313045a67bfd",
+      "retrieval_sha256": "ac3ce3fd09d1e64c827a843d3e9b500162b3def68259e708878edb7fb8ec3a29",
       "status": "READY",
       "tier": "Supported"
     },
@@ -127,7 +127,7 @@
       "check": "installation",
       "id": "release:python:windows-x86_64:installation",
       "platform": "windows-x86_64",
-      "retrieval_sha256": "35621cf2493a803b40d3194bd3381391b5334d2016992b74f7df313045a67bfd",
+      "retrieval_sha256": "ac3ce3fd09d1e64c827a843d3e9b500162b3def68259e708878edb7fb8ec3a29",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -137,7 +137,7 @@
       "check": "public-api",
       "id": "release:python:windows-x86_64:public-api",
       "platform": "windows-x86_64",
-      "retrieval_sha256": "35621cf2493a803b40d3194bd3381391b5334d2016992b74f7df313045a67bfd",
+      "retrieval_sha256": "ac3ce3fd09d1e64c827a843d3e9b500162b3def68259e708878edb7fb8ec3a29",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -147,7 +147,7 @@
       "check": "product-version",
       "id": "release:python:windows-x86_64:product-version",
       "platform": "windows-x86_64",
-      "retrieval_sha256": "35621cf2493a803b40d3194bd3381391b5334d2016992b74f7df313045a67bfd",
+      "retrieval_sha256": "ac3ce3fd09d1e64c827a843d3e9b500162b3def68259e708878edb7fb8ec3a29",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -157,7 +157,7 @@
       "check": "canonical-compiler",
       "id": "release:python:windows-x86_64:canonical-compiler",
       "platform": "windows-x86_64",
-      "retrieval_sha256": "35621cf2493a803b40d3194bd3381391b5334d2016992b74f7df313045a67bfd",
+      "retrieval_sha256": "ac3ce3fd09d1e64c827a843d3e9b500162b3def68259e708878edb7fb8ec3a29",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -167,7 +167,7 @@
       "check": "native-wasm",
       "id": "release:python:windows-x86_64:native-wasm",
       "platform": "windows-x86_64",
-      "retrieval_sha256": "35621cf2493a803b40d3194bd3381391b5334d2016992b74f7df313045a67bfd",
+      "retrieval_sha256": "ac3ce3fd09d1e64c827a843d3e9b500162b3def68259e708878edb7fb8ec3a29",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -177,7 +177,7 @@
       "check": "target-compatibility",
       "id": "release:python:windows-x86_64:target-compatibility",
       "platform": "windows-x86_64",
-      "retrieval_sha256": "35621cf2493a803b40d3194bd3381391b5334d2016992b74f7df313045a67bfd",
+      "retrieval_sha256": "ac3ce3fd09d1e64c827a843d3e9b500162b3def68259e708878edb7fb8ec3a29",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -187,7 +187,7 @@
       "check": "kernel-rejection",
       "id": "release:python:windows-x86_64:kernel-rejection",
       "platform": "windows-x86_64",
-      "retrieval_sha256": "35621cf2493a803b40d3194bd3381391b5334d2016992b74f7df313045a67bfd",
+      "retrieval_sha256": "ac3ce3fd09d1e64c827a843d3e9b500162b3def68259e708878edb7fb8ec3a29",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -197,7 +197,7 @@
       "check": "isolation",
       "id": "release:python:windows-x86_64:isolation",
       "platform": "windows-x86_64",
-      "retrieval_sha256": "35621cf2493a803b40d3194bd3381391b5334d2016992b74f7df313045a67bfd",
+      "retrieval_sha256": "ac3ce3fd09d1e64c827a843d3e9b500162b3def68259e708878edb7fb8ec3a29",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -207,7 +207,7 @@
       "check": "installation",
       "id": "release:python:linux-x86_64:installation",
       "platform": "linux-x86_64",
-      "retrieval_sha256": "35621cf2493a803b40d3194bd3381391b5334d2016992b74f7df313045a67bfd",
+      "retrieval_sha256": "ac3ce3fd09d1e64c827a843d3e9b500162b3def68259e708878edb7fb8ec3a29",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -217,7 +217,7 @@
       "check": "public-api",
       "id": "release:python:linux-x86_64:public-api",
       "platform": "linux-x86_64",
-      "retrieval_sha256": "35621cf2493a803b40d3194bd3381391b5334d2016992b74f7df313045a67bfd",
+      "retrieval_sha256": "ac3ce3fd09d1e64c827a843d3e9b500162b3def68259e708878edb7fb8ec3a29",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -227,7 +227,7 @@
       "check": "product-version",
       "id": "release:python:linux-x86_64:product-version",
       "platform": "linux-x86_64",
-      "retrieval_sha256": "35621cf2493a803b40d3194bd3381391b5334d2016992b74f7df313045a67bfd",
+      "retrieval_sha256": "ac3ce3fd09d1e64c827a843d3e9b500162b3def68259e708878edb7fb8ec3a29",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -237,7 +237,7 @@
       "check": "canonical-compiler",
       "id": "release:python:linux-x86_64:canonical-compiler",
       "platform": "linux-x86_64",
-      "retrieval_sha256": "35621cf2493a803b40d3194bd3381391b5334d2016992b74f7df313045a67bfd",
+      "retrieval_sha256": "ac3ce3fd09d1e64c827a843d3e9b500162b3def68259e708878edb7fb8ec3a29",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -247,7 +247,7 @@
       "check": "native-wasm",
       "id": "release:python:linux-x86_64:native-wasm",
       "platform": "linux-x86_64",
-      "retrieval_sha256": "35621cf2493a803b40d3194bd3381391b5334d2016992b74f7df313045a67bfd",
+      "retrieval_sha256": "ac3ce3fd09d1e64c827a843d3e9b500162b3def68259e708878edb7fb8ec3a29",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -257,7 +257,7 @@
       "check": "target-compatibility",
       "id": "release:python:linux-x86_64:target-compatibility",
       "platform": "linux-x86_64",
-      "retrieval_sha256": "35621cf2493a803b40d3194bd3381391b5334d2016992b74f7df313045a67bfd",
+      "retrieval_sha256": "ac3ce3fd09d1e64c827a843d3e9b500162b3def68259e708878edb7fb8ec3a29",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -267,7 +267,7 @@
       "check": "kernel-rejection",
       "id": "release:python:linux-x86_64:kernel-rejection",
       "platform": "linux-x86_64",
-      "retrieval_sha256": "35621cf2493a803b40d3194bd3381391b5334d2016992b74f7df313045a67bfd",
+      "retrieval_sha256": "ac3ce3fd09d1e64c827a843d3e9b500162b3def68259e708878edb7fb8ec3a29",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -277,59 +277,59 @@
       "check": "isolation",
       "id": "release:python:linux-x86_64:isolation",
       "platform": "linux-x86_64",
-      "retrieval_sha256": "35621cf2493a803b40d3194bd3381391b5334d2016992b74f7df313045a67bfd",
+      "retrieval_sha256": "ac3ce3fd09d1e64c827a843d3e9b500162b3def68259e708878edb7fb8ec3a29",
       "status": "VERIFYING",
       "tier": "Supported"
     }
   ],
   "publication_authorized": false,
   "retrieval_files": {
-    "bindings/python/dist/strling-4.0.3-cp312-none-manylinux_2_34_x86_64.whl": "b28fbaaaf96a20be6efdb87e61030e0ae164f8dcd4cb886224548eb2bb0f465d",
-    "bindings/python/dist/strling-4.0.3-cp312-none-win_amd64.whl": "1cbf17a5a9d8d46b5841aa43166257e4c8bd7fb62a6ee5695e07caf56d5e7324",
-    "bindings/python/dist/strling-4.0.3.tar.gz": "6c3b0fdab8a7b787abf1b15e0ff5e43cffc824663603fbd99a6f529041745290"
+    "bindings/python/dist/strling-4.0.4-cp312-none-manylinux_2_34_x86_64.whl": "6b7ffa3b32d59d7852eecd0b54e197efbf7ad52f92c95cad73cffc8ed9c3d796",
+    "bindings/python/dist/strling-4.0.4-cp312-none-win_amd64.whl": "dc9dba439f78a62820a8302cf03c7b20acc36fa6f88e0fc939ff1dd91448f100",
+    "bindings/python/dist/strling-4.0.4.tar.gz": "693a3a173a93e8fb3f9f77cfac59f7f40d75b41749268f1b44f7e8fd8b2795e4"
   },
   "retrieval_observations": [
     {
       "authority": "synthetic",
-      "request_url": "https://pypi.org/pypi/STRling/4.0.3/json",
-      "sha256": "c50b948d46e23948a27d6083c46a914d562386dcfe69a88fd044638436dafa3c",
-      "size": 1141
+      "request_url": "https://pypi.org/pypi/STRling/4.0.4/json",
+      "sha256": "3161972a212c801b73cd37d97d43e11819c1e1c49da7092b72a193ea66ac0457",
+      "size": 1170
     },
     {
       "authority": "synthetic",
-      "request_url": "https://files.pythonhosted.org/packages/synthetic/strling-4.0.3-cp312-none-manylinux_2_34_x86_64.whl",
-      "sha256": "b28fbaaaf96a20be6efdb87e61030e0ae164f8dcd4cb886224548eb2bb0f465d",
-      "size": 2772995
+      "request_url": "https://files.pythonhosted.org/packages/synthetic/strling-4.0.4-cp312-none-manylinux_2_34_x86_64.whl",
+      "sha256": "6b7ffa3b32d59d7852eecd0b54e197efbf7ad52f92c95cad73cffc8ed9c3d796",
+      "size": 2774872
     },
     {
       "authority": "synthetic",
-      "request_url": "https://files.pythonhosted.org/packages/synthetic/strling-4.0.3-cp312-none-win_amd64.whl",
-      "sha256": "1cbf17a5a9d8d46b5841aa43166257e4c8bd7fb62a6ee5695e07caf56d5e7324",
-      "size": 1657551
+      "request_url": "https://files.pythonhosted.org/packages/synthetic/strling-4.0.4-cp312-none-win_amd64.whl",
+      "sha256": "dc9dba439f78a62820a8302cf03c7b20acc36fa6f88e0fc939ff1dd91448f100",
+      "size": 1667109
     },
     {
       "authority": "synthetic",
-      "request_url": "https://files.pythonhosted.org/packages/synthetic/strling-4.0.3.tar.gz",
-      "sha256": "6c3b0fdab8a7b787abf1b15e0ff5e43cffc824663603fbd99a6f529041745290",
-      "size": 336055
+      "request_url": "https://files.pythonhosted.org/packages/synthetic/strling-4.0.4.tar.gz",
+      "sha256": "693a3a173a93e8fb3f9f77cfac59f7f40d75b41749268f1b44f7e8fd8b2795e4",
+      "size": 336335
     },
     {
       "authority": "synthetic",
       "request_url": "https://evidence.example.test/release-python.spdx.json",
-      "sha256": "933b72f4c4ee807d2108ef346b5c86c8abdac9aad863d11fbc33a78883824d17",
+      "sha256": "1b4bd12e4b4ba19416f09f6be80bbea59f2b1c1b29a3ff22acd41d8cd3a6648c",
       "size": 196039
     },
     {
       "authority": "synthetic",
       "request_url": "https://evidence.example.test/release-python.intoto.json",
-      "sha256": "dc83c8a91daa226802c08684d615d67f8c5cdca61ba3b35d6aecbfc634fe9e0e",
+      "sha256": "4c734452173a41aa27a5c41d4916dda3936445ef7b6ff12af65d4be7f0e5b729",
       "size": 6571
     },
     {
       "authority": "synthetic",
       "request_url": "https://evidence.example.test/bindings/python/README.md",
-      "sha256": "a4792109aea0d4887e10971465a63e59e7799776e3aa6d5b340a9ba5a72a9b7a",
-      "size": 4395
+      "sha256": "f70aaab462984a4d207bf063187812bf92fa10fc51a96501c27066d06010fb00",
+      "size": 4587
     }
   ]
 }

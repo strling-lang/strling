@@ -1,0 +1,10 @@
+{
+  "schema_version": "strling-evidence-byte-archive-v1",
+  "document_kind": "supplemental-evidence-bytes",
+  "source": "67d5f6ad079ce58dabd39ded07097365b1fbcdc5",
+  "original_name": "cdb4ee2aea69-consumer-command-0000.stdout",
+  "bytes": 335,
+  "sha256": "081de9f24d15d1a2c9321fbefd5ab6c8a7317fa869b4b4025796dd822fd47360",
+  "encoding": "gzip+base64",
+  "payload": "H4sIAAAAAAACA32QzU7DQAyE73kKH0Gqd9MqjRA3xKkSUnvjGG0dN1nkeqP9afv4pBUcQNCrPfPNaAYiwO0K8LDbvAJubEnReiUpPVspbm2WgAQpkk05itehU5f9ic3sC3/dwy9KNVwj0ugi9zfLT3n6D/J2g4jf28tT27UNzv9ywUEL4LssME4uj4s7Iuml+sJCY2rT4BJ8Ag1n8JqyE5kLeQWbj9N3Pk6RT57P2AcqR9Y81wmKFNq6W+8/rotgjszwIJ5YEz/Dy+RoZFyZ+rGqPgEFWPNqTwEAAA=="
+}

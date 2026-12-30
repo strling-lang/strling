@@ -6,24 +6,24 @@
       "command": [
         "luarocks",
         "--lua-version=5.1",
-        "--tree=/tmp/strling-preview-documentation-a1da5cgd/lua-tree",
+        "--tree=/tmp/strling-preview-documentation-co60_5bj/lua-tree",
         "install",
         "--deps-mode=none",
-        "/var/tmp/strling-pub-d01ac378-aggregate-first/bindings/lua/strling-4.0.3-1.src.rock"
+        "/var/tmp/strling-release-404-b7781139/primary-67d5f6ad/bindings/lua/strling-4.0.4-1.src.rock"
       ],
       "exit_code": 0,
       "metadata": "cdb4ee2aea69-consumer-command-0000.json",
-      "metadata_sha256": "d7e046d15f2cdf80c27c2eba871ef40a91f53d07d24895273b3fb6ab08f1a0e6"
+      "metadata_sha256": "dc8091a2853f38e63ecfd18a387e79ff7fb23f933c0eaaf40c241ae7418d54fb"
     },
     {
       "command": [
         "lua",
-        "/tmp/strling-preview-documentation-a1da5cgd/example.lua",
-        "/tmp/strling-preview-documentation-a1da5cgd/libstrling_interop.so"
+        "/tmp/strling-preview-documentation-co60_5bj/example.lua",
+        "/tmp/strling-preview-documentation-co60_5bj/libstrling_interop.so"
       ],
       "exit_code": 0,
       "metadata": "cdb4ee2aea69-consumer-command-0001.json",
-      "metadata_sha256": "e47e4042581aea8df294aa8577459ec8ca894fd77115c5dd7f82c436085ed27f"
+      "metadata_sha256": "f79a4aa69a3acbf74ef0fbb3876cb4b122b09473f78677a4a0a9263ae4bd0072"
     }
   ],
   "documentation_examples": [
@@ -33,30 +33,30 @@
       "status": "passed"
     }
   ],
-  "documentation_manifest_sha256": "754fca9205fd287de6dd3ae783a7921f0b677ef65473754af93ec994ad21fedc",
+  "documentation_manifest_sha256": "aec62e77167f8a0ff7b4254afe3f76e7118ceeb081d316eafd33bf75cb653f58",
   "engineering": false,
-  "evidence_fingerprint": "7673b4f1e717a1d9e062377e5af33228b9ee6342e7185652be14b92b2cabb9e6",
+  "evidence_fingerprint": "44f86dc45c6581d9f46e2fe20e363b8c8c77bc1da70abf45ba7f2698654f10b2",
   "fixture_sha256": {
     "spec/contracts/1.0/examples/compile-request/regex-compat-success.json": "47d12f98585228f966a081011ec21a5dd8143ee1e5fd6b9fc1bb44e03d216de2",
     "spec/contracts/1.0/examples/compile-request/target-artifact.json": "a4b321f28ee3d5b837d89f28895136109fb7403cd8af0d3b91fef791d1d50610",
     "spec/targets/profiles/pcre2-10.42.json": "b0231a85c3b65ce87aa8cad8c0a690c1b9f4fa31ff005fa9e372cf5ee4209ea8",
     "spec/targets/profiles/pcre2-10.43.json": "ef55252869e24da49fb7515e04bbb550cbd460d5ef34ac29fac9e0e075c2da77"
   },
-  "invocation_id": "870ba1dd532b49aea28caaaf48414a14",
+  "invocation_id": "808dffcc00b04ef485579c4f515f4346",
   "limitations": [
     "Preview policy and dependency-locking limits remain unchanged.",
     "Browser-safe factory execution on Node is not an actual browser support claim."
   ],
-  "native_sha256": "105b5e1268dcc24abbdd9bf84822be487cf40ad2fbad04319385449c201499c3",
-  "product_version": "4.0.3",
+  "native_sha256": "9019ac2bc8a924da6886147e86625469e436a026e0fb2b5bfc3d990ec14adacb",
+  "product_version": "4.0.4",
   "public_retrieval": false,
   "runner_scope": "linux-x86_64",
   "source": {
-    "commit": "d01ac3785736ad552c90f00b4ca13c0e2e5c9c62",
+    "commit": "67d5f6ad079ce58dabd39ded07097365b1fbcdc5",
     "dirty": false,
-    "tree_sha256": "aa02e71305eb52c6c657fb2c5188fc1c8dd316260c4ee2a90374a5aa90a74b09"
+    "tree_sha256": "4d45eac8a42ee95019404616d77a24399036f61ddbcff414d837e9c9646e093a"
   },
   "status": "passed",
-  "subject_sha256": "888a7fd73828842400f614dbb46326216a342ca3272f5e94dae42605c5409884",
+  "subject_sha256": "30cc4e3ffc91de1aed3313335505c33e240513a2e844d85fd84d6a44f7fdbba9",
   "supported_claim": false
 }

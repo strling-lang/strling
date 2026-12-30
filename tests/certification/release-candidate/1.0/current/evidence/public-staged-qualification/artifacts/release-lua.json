@@ -5,7 +5,7 @@
       "installation_commands": {
         "commands": [
           {
-            "command": "luarocks install strling 4.0.3-1",
+            "command": "luarocks install strling 4.0.4-1",
             "executed": false,
             "status": "passed"
           }
@@ -14,21 +14,21 @@
         "execution_authority": "trusted-clean-consumer-contract",
         "status": "passed"
       },
-      "sha256": "e3a48c15793ee751a03750719440bb12b8e3e4565297a808ff794550e1371353",
+      "sha256": "2bef966eb793c4a71ae2b97b4446ba316013b095de2899de7ef84ec3280a983a",
       "source_path": "bindings/lua/README.md",
       "url": "https://evidence.example.test/bindings/lua/README.md"
     },
     "provenance": {
-      "sha256": "5a80467ac0366a1fadea6fadd62dc9b22d6c73d936d647ff5f277cf82417893e",
+      "sha256": "3a75e6550eb9fbaafa5fee4598840884304c615194d3e15968e841f135f3edec",
       "url": "https://evidence.example.test/release-lua.intoto.json"
     },
     "sbom": {
-      "sha256": "805b7405f3f53a87656c2ab599db37526a5935e0721c0a49f2e066df6d04fb9f",
+      "sha256": "0f9b0bbd3e67d3e1d0e9868356b39848a3b8e4d8ecb8394865c1204988556984",
       "url": "https://evidence.example.test/release-lua.spdx.json"
     }
   },
   "authority": "synthetic",
-  "elapsed_seconds": 0.2664332300191745,
+  "elapsed_seconds": 0.00575585299998238,
   "metadata": {
     "fields": [],
     "status": "requires-authenticated-payload-metadata"
@@ -40,7 +40,7 @@
       "check": "coordinate",
       "id": "release:lua:coordinate",
       "platform": null,
-      "retrieval_sha256": "17ef413328291f1946e66157c96f0c1c192e8135c411e6fef305a6a09b09dda8",
+      "retrieval_sha256": "cb18cdac63a4767be361580f12ea6a62dd6e8ae1b5b710a02b159c3c74e68e97",
       "status": "READY",
       "tier": "Preview"
     },
@@ -50,7 +50,7 @@
       "check": "metadata",
       "id": "release:lua:metadata",
       "platform": null,
-      "retrieval_sha256": "17ef413328291f1946e66157c96f0c1c192e8135c411e6fef305a6a09b09dda8",
+      "retrieval_sha256": "cb18cdac63a4767be361580f12ea6a62dd6e8ae1b5b710a02b159c3c74e68e97",
       "status": "READY",
       "tier": "Preview"
     },
@@ -60,7 +60,7 @@
       "check": "artifact",
       "id": "release:lua:artifact",
       "platform": null,
-      "retrieval_sha256": "17ef413328291f1946e66157c96f0c1c192e8135c411e6fef305a6a09b09dda8",
+      "retrieval_sha256": "cb18cdac63a4767be361580f12ea6a62dd6e8ae1b5b710a02b159c3c74e68e97",
       "status": "READY",
       "tier": "Preview"
     },
@@ -70,7 +70,7 @@
       "check": "source",
       "id": "release:lua:source",
       "platform": null,
-      "retrieval_sha256": "17ef413328291f1946e66157c96f0c1c192e8135c411e6fef305a6a09b09dda8",
+      "retrieval_sha256": "cb18cdac63a4767be361580f12ea6a62dd6e8ae1b5b710a02b159c3c74e68e97",
       "status": "READY",
       "tier": "Preview"
     },
@@ -80,7 +80,7 @@
       "check": "sbom",
       "id": "release:lua:sbom",
       "platform": null,
-      "retrieval_sha256": "17ef413328291f1946e66157c96f0c1c192e8135c411e6fef305a6a09b09dda8",
+      "retrieval_sha256": "cb18cdac63a4767be361580f12ea6a62dd6e8ae1b5b710a02b159c3c74e68e97",
       "status": "READY",
       "tier": "Preview"
     },
@@ -90,7 +90,7 @@
       "check": "provenance",
       "id": "release:lua:provenance",
       "platform": null,
-      "retrieval_sha256": "17ef413328291f1946e66157c96f0c1c192e8135c411e6fef305a6a09b09dda8",
+      "retrieval_sha256": "cb18cdac63a4767be361580f12ea6a62dd6e8ae1b5b710a02b159c3c74e68e97",
       "status": "READY",
       "tier": "Preview"
     },
@@ -100,7 +100,7 @@
       "check": "documentation",
       "id": "release:lua:documentation",
       "platform": null,
-      "retrieval_sha256": "17ef413328291f1946e66157c96f0c1c192e8135c411e6fef305a6a09b09dda8",
+      "retrieval_sha256": "cb18cdac63a4767be361580f12ea6a62dd6e8ae1b5b710a02b159c3c74e68e97",
       "status": "READY",
       "tier": "Preview"
     },
@@ -110,46 +110,46 @@
       "check": "scope",
       "id": "release:lua:scope",
       "platform": null,
-      "retrieval_sha256": "17ef413328291f1946e66157c96f0c1c192e8135c411e6fef305a6a09b09dda8",
+      "retrieval_sha256": "cb18cdac63a4767be361580f12ea6a62dd6e8ae1b5b710a02b159c3c74e68e97",
       "status": "READY",
       "tier": "Preview"
     }
   ],
   "publication_authorized": false,
   "retrieval_files": {
-    "bindings/lua/strling-4.0.3-1.rockspec": "19979f66655f833e58e41c7d93ad03087ab6bee15cfa8bf074b3b6866f25d960",
-    "bindings/lua/strling-4.0.3-1.src.rock": "b9181efc7a5d5774d01c34f201ac9b3f0a9aea470c0b638d8980b0d63e5a9c5a"
+    "bindings/lua/strling-4.0.4-1.rockspec": "19fc0eb03714565f818b3eee08c3f5c3339c42f35ef226d620df84674ad59e48",
+    "bindings/lua/strling-4.0.4-1.src.rock": "4d65124d2d84bfd50f4f133c281aed3d905904ef1b3ebd4dbecd1c1514ecb1dd"
   },
   "retrieval_observations": [
     {
       "authority": "synthetic",
-      "request_url": "https://luarocks.org/manifests/STRLING/strling-4.0.3-1.rockspec",
-      "sha256": "19979f66655f833e58e41c7d93ad03087ab6bee15cfa8bf074b3b6866f25d960",
-      "size": 847
+      "request_url": "https://luarocks.org/manifests/STRLING/strling-4.0.4-1.rockspec",
+      "sha256": "19fc0eb03714565f818b3eee08c3f5c3339c42f35ef226d620df84674ad59e48",
+      "size": 839
     },
     {
       "authority": "synthetic",
-      "request_url": "https://luarocks.org/manifests/STRLING/strling-4.0.3-1.src.rock",
-      "sha256": "b9181efc7a5d5774d01c34f201ac9b3f0a9aea470c0b638d8980b0d63e5a9c5a",
-      "size": 12037
+      "request_url": "https://luarocks.org/manifests/STRLING/strling-4.0.4-1.src.rock",
+      "sha256": "4d65124d2d84bfd50f4f133c281aed3d905904ef1b3ebd4dbecd1c1514ecb1dd",
+      "size": 12117
     },
     {
       "authority": "synthetic",
       "request_url": "https://evidence.example.test/release-lua.spdx.json",
-      "sha256": "805b7405f3f53a87656c2ab599db37526a5935e0721c0a49f2e066df6d04fb9f",
+      "sha256": "0f9b0bbd3e67d3e1d0e9868356b39848a3b8e4d8ecb8394865c1204988556984",
       "size": 10214
     },
     {
       "authority": "synthetic",
       "request_url": "https://evidence.example.test/release-lua.intoto.json",
-      "sha256": "5a80467ac0366a1fadea6fadd62dc9b22d6c73d936d647ff5f277cf82417893e",
+      "sha256": "3a75e6550eb9fbaafa5fee4598840884304c615194d3e15968e841f135f3edec",
       "size": 4382
     },
     {
       "authority": "synthetic",
       "request_url": "https://evidence.example.test/bindings/lua/README.md",
-      "sha256": "e3a48c15793ee751a03750719440bb12b8e3e4565297a808ff794550e1371353",
-      "size": 3618
+      "sha256": "2bef966eb793c4a71ae2b97b4446ba316013b095de2899de7ef84ec3280a983a",
+      "size": 3898
     }
   ]
 }

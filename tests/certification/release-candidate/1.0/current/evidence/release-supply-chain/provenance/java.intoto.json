@@ -12,7 +12,7 @@
                     "--artifact-id",
                     "release:java"
                 ],
-                "productVersion": "4.0.3",
+                "productVersion": "4.0.4",
                 "registry": "maven-central",
                 "support": {
                     "external_prerequisites": [
@@ -57,12 +57,12 @@
                     {
                         "executable_sha256": "f89d866139add674690bba0702a0cc4f9769276362c4da01f96267ab85f6487e",
                         "id": "release:java:windows-x86_64:maven",
-                        "version": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b) Maven home: D:\\Projects\\strling-lang\\strling\\target\\codex-tools\\apache-maven-3.9.11 Java version: 21.0.12.1, vendor: Eclipse Adoptium, runtime: C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.12.101-hotspot Default locale: en_US, platform encoding: UTF-8 OS name: \"windows 11\", version: \"10.0\", arch: \"amd64\", family: \"windows\""
+                        "version": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b) Maven home: C:\\Users\\timdi\\Documents\\Codex\\2026-12-29\\he\\work\\maven404\\apache-maven-3.9.11 Java version: 21.0.12.1, vendor: Eclipse Adoptium, runtime: C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.12.101-hotspot Default locale: en_US, platform encoding: UTF-8 OS name: \"windows 11\", version: \"10.0\", arch: \"amd64\", family: \"windows\""
                     },
                     {
-                        "executable_sha256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+                        "executable_sha256": "d94d9d6431f66153e03b24dec580fe55eeca94e83ae0d4542a92b6ab244ccf35",
                         "id": "release:java:windows-x86_64:python",
-                        "version": "Python 3.12.10"
+                        "version": "Python 3.12.16"
                     },
                     {
                         "executable_sha256": "9e7863a6ea57c70e875d25c5818e0f836bd8da60b07f64a578298f0064144626",
@@ -74,19 +74,19 @@
             "resolvedDependencies": [
                 {
                     "digest": {
-                        "gitCommit": "d01ac3785736ad552c90f00b4ca13c0e2e5c9c62"
+                        "gitCommit": "67d5f6ad079ce58dabd39ded07097365b1fbcdc5"
                     },
-                    "uri": "git+https://github.com/strling-lang/strling@d01ac3785736ad552c90f00b4ca13c0e2e5c9c62"
+                    "uri": "git+https://github.com/strling-lang/strling@67d5f6ad079ce58dabd39ded07097365b1fbcdc5"
                 },
                 {
                     "digest": {
-                        "sha256": "31fcb3557afd4619c89ed7f17d8ded16d65b39aae8ad81df08c9c3d7fe3d2aa6"
+                        "sha256": "e630c351d76553f7486feecb6e4b0fb2813123108a9396772b3e8ab6d608c9bf"
                     },
                     "uri": "strling:dependency-root:java-maven"
                 },
                 {
                     "digest": {
-                        "sha256": "cd405a303dc54f688410b04e73c9d41ba7ed0ce88cb06bbf7cb9516dc891cd82"
+                        "sha256": "5cf5a172d84639ac7b8a4b4505d94b368407e5166757a9c9e8edb313f218146d"
                     },
                     "uri": "strling:dependency-root:jvm-maven"
                 }
@@ -98,7 +98,7 @@
             },
             "metadata": {
                 "finishedOn": "1970-01-01T00:00:00Z",
-                "invocationId": "d01ac3785736ad552c90f00b4ca13c0e2e5c9c62:release:java",
+                "invocationId": "67d5f6ad079ce58dabd39ded07097365b1fbcdc5:release:java",
                 "startedOn": "1970-01-01T00:00:00Z"
             }
         }
@@ -107,31 +107,31 @@
     "subject": [
         {
             "digest": {
-                "sha256": "0c4dd5dc71d0a1c8189245e85a3be88fa215df490a0a294b949ab091468a3b99"
+                "sha256": "1f4fbc079b200223a9203ce9c2ef61978557f36bf6e9d0d799abbd3a86e48b52"
             },
             "name": "bindings/java/pom.xml"
         },
         {
             "digest": {
-                "sha256": "bf16e2ec9307529d9a26d460f7d2bc4752545a63bdbe941a64a68fa6749e1484"
+                "sha256": "825f8f1aac3a2ddf9f438fcb07dd42ab3c00d249232b5b59c70800192942fbbd"
             },
-            "name": "bindings/java/target/strling-4.0.3-javadoc.jar"
+            "name": "bindings/java/target/strling-4.0.4-javadoc.jar"
         },
         {
             "digest": {
-                "sha256": "1548cb58246b90669a230e66e57623c60be1e8db3a5d209774431636223deb53"
+                "sha256": "bec89692e4675cab1a213d34edbadf046b6f3d3221da1c9a44e46f491113c551"
             },
-            "name": "bindings/java/target/strling-4.0.3-sources.jar"
+            "name": "bindings/java/target/strling-4.0.4-sources.jar"
         },
         {
             "digest": {
-                "sha256": "97e9f00bf317e7abeb47470e8ccb3baa6e19274a55b766d063f4a3b5ca88a064"
+                "sha256": "255cf680af8cffffa48cd1683508d01d9d80fda78f484defe71227b6912fd790"
             },
-            "name": "bindings/java/target/strling-4.0.3.jar"
+            "name": "bindings/java/target/strling-4.0.4.jar"
         },
         {
             "digest": {
-                "sha256": "4f88ed95d32dbb42d0fed0e9f41a2edf7bcab21fd993af566c0fe6cd312739e7"
+                "sha256": "27d13f49a62f55425b60f2ed8ce23965725cb196b90c2d3fac0331ecddf8c491"
             },
             "name": "bindings/jvm/pom.xml"
         },
@@ -139,19 +139,19 @@
             "digest": {
                 "sha256": "0273d518a29466b3d561a520c9b64b593bb7c05018b496fd817d3f30ae97b0f1"
             },
-            "name": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar"
+            "name": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar"
         },
         {
             "digest": {
-                "sha256": "63edf4210ccb40a23ad30477dad0ce77d25708a71638a5477697bc389af18bdb"
+                "sha256": "115f142fafa3b47108d1cb9c7731aea526c400454d980a4dda36e28fcd54461e"
             },
-            "name": "bindings/jvm/target/strling-jvm-4.0.3-sources.jar"
+            "name": "bindings/jvm/target/strling-jvm-4.0.4-sources.jar"
         },
         {
             "digest": {
-                "sha256": "4491ae5d8c166c0119b4053ca738a43a10f20413d6f1eeea67d97ab76ef6a764"
+                "sha256": "12093da373446a46565f571f8a51f3cc5c1d5607ea0692500c8e6e104b5a42a6"
             },
-            "name": "bindings/jvm/target/strling-jvm-4.0.3.jar"
+            "name": "bindings/jvm/target/strling-jvm-4.0.4.jar"
         }
     ]
 }

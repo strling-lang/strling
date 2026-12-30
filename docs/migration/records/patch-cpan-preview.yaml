@@ -1,0 +1,89 @@
+record_version: 2.0.0
+title: Publish website metadata in CPAN archives and verify the closed Preview
+status: in_progress
+objective: Populate MakeMaker metadata and verify the immutable Preview under its historical authority without current certification or publication.
+scope:
+    diff:
+        base: 38a5157f81055d630eb085b1111ea5f5d5bb9172
+        head: working-tree
+    allowed_paths:
+        - .github/workflows/rc4-preview-publication.yml
+        - bindings/perl/Makefile.PL
+        - bindings/python/pyproject.toml
+        - docs/migration/records/lab-wasm-rc4-hosted-excerpt.json
+        - docs/migration/records/patch-cpan-preview.yaml
+        - governance/change-control.json
+        - governance/dependency-lock-verification.json
+        - tooling/tests/test_launch_readiness.py
+    forbidden_paths:
+        - spec/**
+        - .github/workflows/certification-integrity.yml
+        - .github/workflows/cd.yml
+        - governance/*trust.json
+        - governance/waivers/**
+        - tests/certification/**
+    expected_files:
+        - .github/workflows/rc4-preview-publication.yml
+        - bindings/perl/Makefile.PL
+        - bindings/python/pyproject.toml
+        - docs/migration/records/lab-wasm-rc4-hosted-excerpt.json
+        - docs/migration/records/patch-cpan-preview.yaml
+        - governance/change-control.json
+        - governance/dependency-lock-verification.json
+        - tooling/tests/test_launch_readiness.py
+    permitted_generated_changes:
+        - version-synchronized-metadata
+    expected_generated_outputs:
+        - version-synchronized-metadata
+    required_verification_levels:
+        - contract
+        - quality
+    bounded_exemptions: []
+change_classification:
+    semantic_change:
+        level: none
+        evidence: []
+    public_api_change:
+        level: intentional-correction
+        evidence:
+            - MakeMaker emits the Pages homepage and distinct source and issue URLs. Python metadata distinguishes user documentation and source. Callable signatures and dependency declarations are unchanged.
+        affected_surfaces:
+            - perl-public-api
+            - python-public-api
+    schema_change:
+        level: none
+        evidence: []
+        affected_surfaces: []
+    diagnostic_change:
+        level: none
+        evidence: []
+    target_behavior_change:
+        level: none
+        evidence: []
+    architecture_change:
+        level: none
+        evidence: []
+    generated_output_change:
+        level: intentional-correction
+        evidence:
+            - The Python project metadata is version synchronized. The version remains 4.0.4.
+    documentation_only: false
+    internal_implementation: true
+required_verification:
+    - name: Check source metadata and Preview invariants
+      command: python -m pytest tooling/tests/test_launch_readiness.py tooling/tests/test_lab_wasm_rc4_publication.py
+      expected_result: Website fields and immutable release invariants pass.
+checkpoints:
+    - name: Inspect actual packaging
+      status: passed
+      evidence:
+          - check: Generate CPAN metadata with MakeMaker
+            result: passed
+            details: META.json and META.yml each contain the Pages homepage and preserve repository and issue URLs.
+          - check: Review dependency identities against 349bed1f
+            result: passed
+            details: Version, website fields, Composer content hash, Kotlin bridge and reviewed Cargo and npm updates account for the changes. Native integrity and all 22 manifest and 18 lock identities passed.
+          - check: Preserve original hosted verification
+            result: passed
+            details: The excerpt selects original fields from candidate-certification-verification-44983451950 for historical comparison only. The pinned verifier independently verifies the Git objects and signature.
+commits: []

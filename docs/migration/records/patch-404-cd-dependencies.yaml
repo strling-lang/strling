@@ -64,5 +64,5 @@ checkpoints:
       evidence:
           - check: Compare jobs with the signed source
             result: passed
-            details: Only compile jobs differ. The first and second build commands, capture, consumer checks, certification and publication jobs are unchanged.
+            details: Only uncredentialed compile and certification setup and failure diagnostics differ. The first and second build commands, capture, consumer checks, certification commands and publication jobs are unchanged.
 commits: []

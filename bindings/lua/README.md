@@ -2,14 +2,11 @@
 
 [Website](https://strling-lang.github.io/) · [Docs](https://strling-lang.github.io/docs/) · [Packages](https://strling-lang.github.io/packages/)
 
-STRling 4.0.4 public installation requires the separately authorized release.
-Check the release certificate for public availability and independent acceptance.
-Candidate tests use staged artifacts; certification alone does not prove publication.
-See the [support matrix](https://github.com/strling-lang/strling/blob/main/docs/support-matrix.md) for exact supported scopes.
+The [4.0.4 package guide](https://strling-lang.github.io/packages/lua/) lists installation steps and prerequisites.
+This Preview distribution passed [artifact and documentation verification](https://github.com/strling-lang/strling/actions/runs/52798312094/attempts/1).
+Preview verification excludes consumer installation tests.
 
 This rock is a thin Lua projection of the canonical STRling compiler. A minimal C module performs dynamic loading and bounded byte transport over a caller-selected `strling.c-abi` version 1 library; the Lua facade projects canonical requests and results. Neither layer implements STRling semantics.
-
-The adapter is a provisional Preview candidate during the Fourth Edition migration. This is not a publication or permanent support-tier promise.
 
 > **Migration status:** canonical native adapter implemented and locally
 > certified by P17-T07. The retired Lua implementation remains
@@ -68,9 +65,7 @@ Generated helpers are lexical-shape recipes, not semantic validators. The adapte
 
 See the [canonical interop contract](https://github.com/strling-lang/strling/blob/main/spec/interop/1.0/README.md) and the [migration record](https://github.com/strling-lang/strling/blob/main/docs/migration/dynamic-language-adapter-migration.md).
 
-## Proposed public installation
-
-After separately authorized publication, the exact proposed coordinate is:
+## Product release installation
 
 ```bash
 luarocks install strling 4.0.4-1

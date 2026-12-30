@@ -1,9 +1,10 @@
 # Migrating STRling 3.x applications to 4.0
 
 This guide describes the implemented Fourth Edition interfaces and intentional
-retirements. STRling 4.0.4 installation commands require the separately authorized
-public release. Check its release certificate for public availability and
-independent acceptance; staged candidate tests do not prove public installation.
+retirements. For [STRling 4.0.4](https://github.com/strling-lang/strling/releases/tag/v4.0.4), use the [package directory](https://strling-lang.github.io/packages/)
+to find installation commands, support tiers and native prerequisites.
+All 16 published distributions passed [independent verification](https://github.com/strling-lang/strling/actions/runs/52798312094/attempts/1).
+
 The [4.0.0 partial-publication record](migration/publication-400-partial.md)
 records the earlier release's incomplete public verification.
 

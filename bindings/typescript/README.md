@@ -2,10 +2,9 @@
 
 [Website](https://strling-lang.github.io/) · [Docs](https://strling-lang.github.io/docs/) · [Packages](https://strling-lang.github.io/packages/)
 
-STRling 4.0.4 public installation requires the separately authorized release.
-Check the release certificate for public availability and independent acceptance.
-Candidate tests use staged artifacts; certification alone does not prove publication.
-See the [support matrix](https://github.com/strling-lang/strling/blob/main/docs/support-matrix.md) for exact supported scopes.
+The [4.0.4 package guide](https://strling-lang.github.io/packages/typescript/) lists installation steps and prerequisites.
+This Preview distribution passed [artifact and documentation verification](https://github.com/strling-lang/strling/actions/runs/52798312094/attempts/1).
+Preview verification excludes consumer installation tests.
 
 This package is the Preview TypeScript host adapter for the canonical STRling
 compiler. It sends versioned JSON requests through the governed

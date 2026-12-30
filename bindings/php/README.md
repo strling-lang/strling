@@ -2,14 +2,11 @@
 
 [Website](https://strling-lang.github.io/) · [Docs](https://strling-lang.github.io/docs/) · [Packages](https://strling-lang.github.io/packages/)
 
-STRling 4.0.4 public installation requires the separately authorized release.
-Check the release certificate for public availability and independent acceptance.
-Candidate tests use staged artifacts; certification alone does not prove publication.
-See the [support matrix](https://github.com/strling-lang/strling/blob/main/docs/support-matrix.md) for exact supported scopes.
+The [4.0.4 package guide](https://strling-lang.github.io/packages/php/) lists installation steps and prerequisites.
+This Preview distribution passed [artifact and documentation verification](https://github.com/strling-lang/strling/actions/runs/52798312094/attempts/1).
+Preview verification excludes consumer installation tests.
 
 This package is a thin PHP 8.2+ projection of the canonical STRling compiler. It uses the PHP FFI extension to call a caller-selected `strling.c-abi` version 1 library. It owns request construction, host data projection, and native lifecycle only; no PHP parser, semantic model, validator, target planner, or emitter remains.
-
-The adapter is a provisional Preview candidate during the Fourth Edition migration. This is not a publication or permanent support-tier promise.
 
 ## Requirements
 
@@ -49,9 +46,7 @@ Generated helpers record lexical-shape recipes; they do not promise semantic val
 
 See the [canonical interop contract](https://github.com/strling-lang/strling/blob/main/spec/interop/1.0/README.md) and the [migration record](https://github.com/strling-lang/strling/blob/main/docs/migration/dynamic-language-adapter-migration.md).
 
-## Proposed public installation
-
-After separately authorized publication, the exact proposed coordinate is:
+## Product release installation
 
 ```bash
 git clone --branch php-v4.0.4 --single-branch https://github.com/strling-lang/strling.git

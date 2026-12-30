@@ -1,0 +1,106 @@
+record_version: 2.0.0
+title: Link installation guides to the verified 4.0.4 release
+status: in_progress
+objective: Replace provisional download instructions with verified package links while retaining support tiers and the direct C++ build.
+scope:
+    diff:
+        base: 4f99513c6f49c0c439d44beb441b94040b49f9ce
+        head: working-tree
+    allowed_paths:
+        - README.md
+        - bindings/c/README.md
+        - bindings/cpp/README.md
+        - bindings/csharp/README.md
+        - bindings/dart/README.md
+        - bindings/fsharp/README.md
+        - bindings/go/README.md
+        - bindings/java/README.md
+        - bindings/kotlin/README.md
+        - bindings/lua/README.md
+        - bindings/perl/README.md
+        - bindings/php/README.md
+        - bindings/python/README.md
+        - bindings/r/README.md
+        - bindings/ruby/README.md
+        - bindings/rust/README.md
+        - bindings/swift/README.md
+        - bindings/typescript/README.md
+        - docs/getting-started.md
+        - docs/migration-guide.md
+        - docs/migration/records/patch-404-release-docs.yaml
+        - governance/change-control.json
+    forbidden_paths:
+        - spec/**
+        - .github/workflows/**
+        - governance/*trust.json
+        - tests/certification/**
+        - docs/support-matrix.md
+    expected_files:
+        - README.md
+        - bindings/c/README.md
+        - bindings/cpp/README.md
+        - bindings/csharp/README.md
+        - bindings/dart/README.md
+        - bindings/fsharp/README.md
+        - bindings/go/README.md
+        - bindings/java/README.md
+        - bindings/kotlin/README.md
+        - bindings/lua/README.md
+        - bindings/perl/README.md
+        - bindings/php/README.md
+        - bindings/python/README.md
+        - bindings/r/README.md
+        - bindings/ruby/README.md
+        - bindings/rust/README.md
+        - bindings/swift/README.md
+        - bindings/typescript/README.md
+        - docs/getting-started.md
+        - docs/migration-guide.md
+        - docs/migration/records/patch-404-release-docs.yaml
+        - governance/change-control.json
+    permitted_generated_changes: []
+    expected_generated_outputs: []
+    required_verification_levels:
+        - contract
+        - quality
+    bounded_exemptions: []
+change_classification:
+    semantic_change:
+        level: none
+        evidence: []
+    public_api_change:
+        level: intentional-correction
+        evidence:
+            - The Go binding README links to the published guide and verification run. The module, exported signatures and runtime behavior remain unchanged.
+        affected_surfaces:
+            - go-public-api
+    schema_change:
+        level: none
+        evidence: []
+        affected_surfaces: []
+    diagnostic_change:
+        level: none
+        evidence: []
+    target_behavior_change:
+        level: none
+        evidence: []
+    architecture_change:
+        level: none
+        evidence: []
+    generated_output_change:
+        level: none
+        evidence: []
+    documentation_only: false
+    internal_implementation: true
+required_verification:
+    - name: Check the package links
+      command: python -m pytest -q tooling/tests/test_launch_readiness.py
+      expected_result: Every package exposes the canonical website and working documentation.
+checkpoints:
+    - name: Reconcile distribution guides with public verification
+      status: passed
+      evidence:
+          - check: Compare the public directory and the independent verification result
+            result: passed
+            details: Run 52798312094 verified 232 obligations for 16 destinations. The 17 website guides include the deferred C++ direct build. The certified support matrix and the tagged readmes remain historical records.
+commits: []

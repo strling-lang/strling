@@ -8,10 +8,11 @@ execute a regex engine for your application. Use Semantic STRling for textual
 authoring, Simply for programmatic construction, and the regex frontend for
 explicit compatibility imports.
 
-[STRling 4.0.3](https://github.com/strling-lang/strling/releases/tag/v4.0.3)
-was published on November 19, 2026. Use the [package directory](https://strling-lang.github.io/packages/)
-to check availability for your language. The commands below target 4.0.4 and
-require publication of that version before public installation.
+[STRling 4.0.4](https://github.com/strling-lang/strling/releases/tag/v4.0.4) was published on December 30, 2026.
+The [independent verification](https://github.com/strling-lang/strling/actions/runs/52798312094/attempts/1) covered all 16 published distributions.
+For installation instructions, choose your language in the [package directory](https://strling-lang.github.io/packages/).
+For C++, use the [direct build](../bindings/cpp/README.md).
+
 The [4.0.0 partial-publication record](migration/publication-400-partial.md)
 preserves the earlier release's actual outcomes.
 Check the [support matrix](support-matrix.md) before selecting an operating

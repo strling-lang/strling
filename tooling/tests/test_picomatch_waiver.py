@@ -8,6 +8,7 @@ from datetime import date, datetime, timezone
 import hashlib
 import json
 from pathlib import Path
+import subprocess
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -213,20 +214,44 @@ class PicomatchWaiverTests(unittest.TestCase):
                 if relative == "bindings/typescript/src/STRling/product_version.ts":
                     data = data.replace(version.encode(), b"4.0.2")
                 self.assertEqual(expected, hashlib.sha256(data).hexdigest())
+        reviewed = {
+            "tooling/lsp-server": (
+                "197690ff52a4fa61f0435eb3463351225a5b626ca7b9ef375b2ed9498e174444",
+                {"node_modules/entities", "node_modules/parse5"},
+            ),
+            "bindings/typescript": (
+                "020e8da7a411a1b391f432d64aef471d8ab7d7cd53813e549c843d143356efe4",
+                {"", "node_modules/cross-spawn"},
+            ),
+        }
+        self.assertCountEqual(
+            reviewed, [item["root"] for item in assessment["dependency_roots"]]
+        )
         for dependency in assessment["dependency_roots"]:
             path = ROOT / dependency["root"]
             manifest = json.loads((path / "package.json").read_text(encoding="utf-8"))
             self.assertFalse(manifest.get("dependencies"))
             self.assertFalse(manifest.get("optionalDependencies"))
-            lock_bytes = (path / "package-lock.json").read_bytes()
-            if dependency["root"] == "bindings/typescript":
-                lock_bytes = lock_bytes.replace(
-                    f'"version": "{version}"'.encode(), b'"version": "4.0.2"', 2
-                )
-            self.assertEqual(
-                dependency["lock_sha256"], hashlib.sha256(lock_bytes).hexdigest()
+            relative = dependency["root"] + "/package-lock.json"
+            frozen = subprocess.check_output(
+                ["git", "show", assessment["source"] + ":" + relative], cwd=ROOT
             )
-            lock = json.loads((path / "package-lock.json").read_text(encoding="utf-8"))
+            self.assertEqual(
+                dependency["lock_sha256"], hashlib.sha256(frozen).hexdigest()
+            )
+            digest, changes = reviewed[dependency["root"]]
+            current = (ROOT / relative).read_bytes()
+            self.assertEqual(digest, hashlib.sha256(current).hexdigest())
+            lock = json.loads(current)
+            before, after = json.loads(frozen)["packages"], lock["packages"]
+            self.assertEqual(before.keys(), after.keys())
+            self.assertEqual(
+                changes, {name for name in before if before[name] != after[name]}
+            )
+            self.assertEqual(
+                {item["path"] for item in dependency["affected"]},
+                {name for name in after if name.endswith("/picomatch")},
+            )
             for item in dependency["affected"]:
                 entry = lock["packages"][item["path"]]
                 self.assertTrue(entry["dev"])

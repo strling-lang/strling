@@ -11,9 +11,7 @@
         "certified_source_sha": "bab5a0aaf8d04a437d5c5f1aac3379a3c0511702",
         "evidence_root_sha256": "95753563a98e1473fc065fa0256f058075ee702bf3706f661b154dccc9583a76",
         "attestation_sha256": "9ed60971bc08247b2f207864b3a912ca0f490a0a644c5d75e1670368a89614fa",
-        "waiver_inventory": [
-            "WVR-SEC-VSCE-LICENSE-001"
-        ],
+        "waiver_inventory": ["WVR-SEC-VSCE-LICENSE-001"],
         "profile_results": [
             {
                 "counts": {

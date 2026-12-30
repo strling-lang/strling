@@ -114,7 +114,6 @@ class PublicCredibilityTests(unittest.TestCase):
                         target = link.removeprefix(source).split("#")[0]
                         self.assertTrue((ROOT / target).is_file(), link)
 
-
     def test_binding_api_references_are_nonempty_and_reject_retired_guidance(
         self,
     ) -> None:

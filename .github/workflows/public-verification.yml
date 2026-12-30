@@ -74,7 +74,7 @@ jobs:
             - name: Checkout immutable certification verifier
               uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
               with:
-                  ref: 38a5157f81055d630eb085b1111ea5f5d5bb9172
+                  ref: 1e0a1471cb56c4409b2ea26d4050cc712a9250ac
                   path: certification-verifier
                   fetch-depth: 0
                   persist-credentials: false

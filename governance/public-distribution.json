@@ -3,7 +3,7 @@
     "contract": "strling-public-distribution-v1",
     "identity_authority": "governance/release-policy.json",
     "artifact_authority": "tests/certification/release-supply-chain/1.0/manifest.json",
-    "certification_verifier": "38a5157f81055d630eb085b1111ea5f5d5bb9172",
+    "certification_verifier": "1e0a1471cb56c4409b2ea26d4050cc712a9250ac",
     "certification_trust": "governance/release-certification-trust.json",
     "initial_publication_scope": {
         "release_line": "4.0.4",

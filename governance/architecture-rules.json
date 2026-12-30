@@ -378,14 +378,14 @@
                 "historical_delivery_reference": {
                     "source_sha": "2d8d897504663211d3768517f0be9f0e28d0f11e",
                     "verifier_sha": "dd9d7702237ba9c56e1269418d5a9bd5b582b9f0",
-                    "preservation_verifier_sha": "38a5157f81055d630eb085b1111ea5f5d5bb9172"
+                    "preservation_verifier_sha": "1e0a1471cb56c4409b2ea26d4050cc712a9250ac"
                 },
                 "historical_integrity_reference": {
                     "source_sha": "2d8d897504663211d3768517f0be9f0e28d0f11e",
                     "verifier_sha": "dd9d7702237ba9c56e1269418d5a9bd5b582b9f0",
-                    "preservation_verifier_sha": "38a5157f81055d630eb085b1111ea5f5d5bb9172"
+                    "preservation_verifier_sha": "1e0a1471cb56c4409b2ea26d4050cc712a9250ac"
                 },
-                "closed_preservation_verifier_sha": "38a5157f81055d630eb085b1111ea5f5d5bb9172"
+                "closed_preservation_verifier_sha": "1e0a1471cb56c4409b2ea26d4050cc712a9250ac"
             }
         },
         {

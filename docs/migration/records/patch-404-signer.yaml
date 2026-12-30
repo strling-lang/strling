@@ -1,0 +1,84 @@
+record_version: 2.0.0
+title: Rotate the STRling local release certifier
+status: in_progress
+objective: Apply the owner-authorized Ed25519 replacement for new attestations and keep original trust for closed certificates.
+scope:
+    diff:
+        base: 800e7b4c03d045a75c486efd51db7ed0a6aed769
+        head: working-tree
+    allowed_paths:
+        - docs/migration/records/patch-404-signer.yaml
+        - docs/releasing.md
+        - governance/change-control.json
+        - governance/local-certification-trust.json
+        - governance/public-verification-certification-trust.json
+        - governance/release-candidate-certification-trust.json
+        - governance/release-certification-trust.json
+    forbidden_paths:
+        - spec/**
+        - bindings/**
+        - .github/workflows/**
+        - governance/closed-certifications.json
+        - governance/waivers/**
+        - tests/certification/**
+        - tooling/**
+    expected_files:
+        - docs/migration/records/patch-404-signer.yaml
+        - docs/releasing.md
+        - governance/change-control.json
+        - governance/local-certification-trust.json
+        - governance/public-verification-certification-trust.json
+        - governance/release-candidate-certification-trust.json
+        - governance/release-certification-trust.json
+    permitted_generated_changes:
+        - release-certification-trust
+        - release-candidate-certification-trust
+    expected_generated_outputs:
+        - release-certification-trust
+        - release-candidate-certification-trust
+    required_verification_levels:
+        - contract
+        - quality
+    bounded_exemptions: []
+change_classification:
+    semantic_change:
+        level: none
+        evidence: []
+    public_api_change:
+        level: none
+        evidence: []
+        affected_surfaces: []
+    schema_change:
+        level: none
+        evidence: []
+        affected_surfaces: []
+    diagnostic_change:
+        level: none
+        evidence: []
+    target_behavior_change:
+        level: none
+        evidence: []
+    architecture_change:
+        level: none
+        evidence: []
+    generated_output_change:
+        level: intentional-correction
+        evidence:
+            - Both packaging and candidate trust projections follow the replacement signer in local certification trust. Profiles and waiver authority are unchanged.
+    documentation_only: false
+    internal_implementation: true
+required_verification:
+    - name: Check active authority
+      command: python3 -I tooling/local_certification_attestation.py --trust-policy release-certification-trust.json contract --json
+      expected_result: Only the replacement signer is active.
+    - name: Verify preserved packaging
+      command: python3 -I tooling/closed_certification_integrity.py --repository-root . --subject packaging --json
+      expected_result: Historical evidence verifies with the original public key.
+checkpoints:
+    - name: Review authority and scope
+      status: passed
+      evidence:
+          - check: Compare exact identities
+            result: passed
+            details: Owner authorized replacement after loss of the previous key. OpenSSH and independent public-key hashing agree on SHA256:F55/9FdAadMAcACdjNzQIxfIQGcosBIxO3x8svuZPmw. Only certifier ID, public key and fingerprint changed in each trust policy.
+commits: []

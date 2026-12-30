@@ -15,9 +15,9 @@
     ],
     "authorized_certifiers": [
         {
-            "certifier_id": "strling-local-release-certifier-2026-01",
-            "public_key": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPXVkxZBPxZmtCLAj8dJSGrHGDzQf7SXOQ26KZN/Bnst strling-local-release-certifier-2026-01",
-            "ssh_key_fingerprint": "SHA256:ZebV/h+7zLn9D6T4tUO0tI62oHiJV54iGWqmYla7oBA",
+            "certifier_id": "strling-local-release-certifier-2026-02",
+            "public_key": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIF08MTeyZ2Pmw6AK4RdKgJmbj10Bcpb6Tn3/EzS7Pz/M strling-local-release-certifier-2026-02",
+            "ssh_key_fingerprint": "SHA256:F55/9FdAadMAcACdjNzQIxfIQGcosBIxO3x8svuZPmw",
             "authorized_profiles": ["full", "release"],
             "status": "active"
         }

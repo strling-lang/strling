@@ -1,0 +1,72 @@
+record_version: 2.0.0
+title: Separate the frozen Lab RC4 replay from private development qualification
+status: in_progress
+objective: Check the original admission and its source pin independently of the reviewed private rebuild.
+scope:
+    diff:
+        base: 6768e022972bcd30265fef5076ddd11ae38cb072
+        head: working-tree
+    allowed_paths:
+        - docs/migration/records/patch-404-frozen-preview.yaml
+        - governance/change-control.json
+        - tooling/lab_preview_certification.py
+        - tooling/tests/test_lab_preview_certification.py
+    forbidden_paths:
+        - spec/**
+        - bindings/**
+        - .github/workflows/**
+        - governance/*trust.json
+        - governance/waivers/**
+        - tests/certification/**
+    expected_files:
+        - docs/migration/records/patch-404-frozen-preview.yaml
+        - governance/change-control.json
+        - tooling/lab_preview_certification.py
+        - tooling/tests/test_lab_preview_certification.py
+    permitted_generated_changes: []
+    expected_generated_outputs: []
+    required_verification_levels:
+        - contract
+        - quality
+    bounded_exemptions: []
+change_classification:
+    semantic_change:
+        level: none
+        evidence: []
+    public_api_change:
+        level: none
+        evidence: []
+        affected_surfaces: []
+    schema_change:
+        level: none
+        evidence: []
+        affected_surfaces: []
+    diagnostic_change:
+        level: none
+        evidence: []
+    target_behavior_change:
+        level: none
+        evidence: []
+    architecture_change:
+        level: none
+        evidence: []
+    generated_output_change:
+        level: none
+        evidence: []
+    documentation_only: false
+    internal_implementation: true
+required_verification:
+    - name: Check both replay pins
+      command: python3 -m pytest -q tooling/tests/test_lab_preview_certification.py
+      expected_result: Reject modified bytes or contracts in either replay.
+    - name: Replay immutable RC4
+      command: python3 -m tooling.lab_preview_certification --qualify --json
+      expected_result: Original RC4 bytes pass against the sealed 4.0.3 package.
+checkpoints:
+    - name: Replay published RC4
+      status: passed
+      evidence:
+          - check: Verify sealed archive and original Preview
+            result: passed
+            details: Eight focused tests and offline replay under Node 22.23.2 passed with all four sealed operations.
+commits: []

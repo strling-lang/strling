@@ -1,0 +1,82 @@
+record_version: 2.0.0
+title: Bind current release verification to the qualified 4.0.4 policy
+status: in_progress
+objective: Pin an independent immutable reader for the patch version and approved waiver. Preserve all historical closure identities and protected deployment controls.
+scope:
+    diff:
+        base: fe6195d9e08c436241a7833ba69b68bba798dcf2
+        head: working-tree
+    allowed_paths:
+        - .github/workflows/cd.yml
+        - .github/workflows/certification-integrity.yml
+        - .github/workflows/ci.yml
+        - .github/workflows/public-verification.yml
+        - docs/migration/records/patch-404-verifier.yaml
+        - docs/releasing.md
+        - governance/architecture-rules.json
+        - governance/change-control.json
+        - governance/public-distribution.json
+    forbidden_paths:
+        - spec/**
+        - governance/*trust.json
+        - governance/waivers/**
+        - tests/certification/**
+        - tooling/**
+    expected_files:
+        - .github/workflows/cd.yml
+        - .github/workflows/certification-integrity.yml
+        - .github/workflows/ci.yml
+        - .github/workflows/public-verification.yml
+        - docs/migration/records/patch-404-verifier.yaml
+        - docs/releasing.md
+        - governance/architecture-rules.json
+        - governance/change-control.json
+        - governance/public-distribution.json
+    permitted_generated_changes: []
+    expected_generated_outputs: []
+    required_verification_levels:
+        - contract
+        - quality
+    bounded_exemptions: []
+change_classification:
+    semantic_change:
+        level: none
+        evidence: []
+    public_api_change:
+        level: none
+        evidence: []
+        affected_surfaces: []
+    schema_change:
+        level: none
+        evidence: []
+        affected_surfaces: []
+    diagnostic_change:
+        level: none
+        evidence: []
+    target_behavior_change:
+        level: none
+        evidence: []
+    architecture_change:
+        level: intentional-correction
+        evidence:
+            - Synchronize the three verifier identities with immutable workflow pins. Verification topology and checks are unchanged.
+    generated_output_change:
+        level: none
+        evidence: []
+    documentation_only: false
+    internal_implementation: true
+required_verification:
+    - name: Preserve evidence and reject altered inputs
+      command: python -m pytest tooling/tests/test_closed_certification_integrity.py tooling/tests/test_local_certification_attestation.py tooling/tests/test_supply_chain_waivers.py
+      expected_result: Preserved historical evidence remains non-authorizing. Live verification enforces signatures, scope and expiry.
+checkpoints:
+    - name: Verify independent reader identity
+      status: passed
+      evidence:
+          - check: Compare the qualified verifier with its predecessor
+            result: passed
+            details: The attestation, security engine, closed verifier and trust keys are unchanged. The exact waiver is checked against the renewed policy and the release allowlist includes the existing ConanCenter deferral for 4.0.4.
+          - check: Qualify immutable reader 38a5157f81055d630eb085b1111ea5f5d5bb9172
+            result: passed
+            details: Ubuntu passed 289 tests and 31 subtests for signed evidence, closed certificates, waiver scope, transport, package security and publication handoff. Content and integrity passed. Only the renewed VSCE exception applied. Windows passed 34 workflow, architecture and waiver tests.
+commits: []

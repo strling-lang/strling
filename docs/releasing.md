@@ -129,7 +129,7 @@ retains closure `d284446710c8164efc870d60071eeb5faf542a95` and original verifier
 `080107ed6d7893d60eb011fb83af09ac937eeb89`.
 
 Current workflows preserve those exact closed records through qualified
-immutable reader `c653d82504bf28f4d18bc0f80c9426912a2fb3e7` and its frozen
+immutable reader `38a5157f81055d630eb085b1111ea5f5d5bb9172` and its frozen
 `governance/closed-certifications.json`. The reader verifies original authority,
 signatures, Git identities, evidence roots and complete file inventories. This
 preservation does not renew a historical waiver or certify a new source.

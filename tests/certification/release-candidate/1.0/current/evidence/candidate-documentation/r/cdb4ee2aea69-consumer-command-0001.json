@@ -1,1 +1,1 @@
-{"command": ["Rscript", "--vanilla", "/tmp/strling-preview-documentation-lh8nbblv/example.R", "/tmp/strling-preview-documentation-lh8nbblv/libstrling_interop.so"], "exit_code": 0, "elapsed_seconds": 0.3005882139550522}
+{"command": ["Rscript", "--vanilla", "/tmp/strling-preview-documentation-gtv6cud0/example.R", "/tmp/strling-preview-documentation-gtv6cud0/libstrling_interop.so"], "exit_code": 0, "elapsed_seconds": 0.22257765299997345}

@@ -5,7 +5,7 @@
             "annotationDate": "1970-01-01T00:00:00Z",
             "annotationType": "OTHER",
             "annotator": "Tool: strling-release-supply-chain",
-            "comment": "{\"id\":\"perl-cpan\",\"inputs\":[{\"path\":\"bindings/perl/Makefile.PL\",\"sha256\":\"99172efca347ef49f0a1bc58bb01edb81fa35cdd6e368a50f47bad97c63b772a\"},{\"path\":\"bindings/perl/dist.ini\",\"sha256\":\"37f05650691395ec22cbff2a1bfdf9ffb277ef452824f5fda2e146edc1f0f708\"},{\"path\":\"bindings/perl/cpanfile\",\"sha256\":\"c63805db07aaeeb167fce9a569ef1db5eee9e0f1f4109ab89c989254aa717b73\"},{\"path\":\"bindings/perl/cpanfile.snapshot\",\"sha256\":\"f3b54b3304b0e9faed6bce49a55f099418bd761cb6e56ab3e8e85e6de740d766\"}],\"policy\":{\"ecosystem\":\"cpan\",\"integrity_mode\":\"carton_snapshot\",\"risk_mode\":\"cpansa_evidence\"},\"resolved_components\":[{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"Capture-Tiny\",\"reported_license\":\"Apache-2.0\",\"selected_license\":null,\"version\":\"0.50\"},{\"classification\":\"scoped_permitted\",\"disposition_id\":\"LIC-CPAN-FFI-CHECKLIB-0.31\",\"distribution_scope\":\"distributed-runtime\",\"name\":\"FFI-CheckLib\",\"reported_license\":\"Artistic-1.0-Perl OR GPL-1.0-or-later\",\"selected_license\":\"Artistic-1.0-Perl\",\"version\":\"0.31\"},{\"classification\":\"scoped_permitted\",\"disposition_id\":\"LIC-CPAN-FFI-PLATYPUS-2.11\",\"distribution_scope\":\"distributed-runtime\",\"name\":\"FFI-Platypus\",\"reported_license\":\"Artistic-1.0-Perl OR GPL-1.0-or-later\",\"selected_license\":\"Artistic-1.0-Perl\",\"version\":\"2.11\"},{\"classification\":\"scoped_permitted\",\"disposition_id\":\"LIC-CPAN-FILE-WHICH-1.27\",\"distribution_scope\":\"distributed-runtime\",\"name\":\"File-Which\",\"reported_license\":\"Artistic-1.0-Perl OR GPL-1.0-or-later\",\"selected_license\":\"Artistic-1.0-Perl\",\"version\":\"1.27\"}],\"resolved_without_external\":false,\"risk_evidence_sha256\":\"57f7a0fe9362cdd5552221ed6ef573c0e1dbb24766618898c104b0f325c62d2f\"}"
+            "comment": "{\"id\":\"perl-cpan\",\"inputs\":[{\"path\":\"bindings/perl/Makefile.PL\",\"sha256\":\"579d299b38abbb2d1da9d0769f53a46154655a23be05381c3ee199a9cbdd84aa\"},{\"path\":\"bindings/perl/dist.ini\",\"sha256\":\"3db81cd5307306aabaf374acdc2cf86304f53be3c0531ee607f023efb6109182\"},{\"path\":\"bindings/perl/cpanfile\",\"sha256\":\"c63805db07aaeeb167fce9a569ef1db5eee9e0f1f4109ab89c989254aa717b73\"},{\"path\":\"bindings/perl/cpanfile.snapshot\",\"sha256\":\"f3b54b3304b0e9faed6bce49a55f099418bd761cb6e56ab3e8e85e6de740d766\"}],\"policy\":{\"ecosystem\":\"cpan\",\"integrity_mode\":\"carton_snapshot\",\"risk_mode\":\"cpansa_evidence\"},\"resolved_components\":[{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"Capture-Tiny\",\"reported_license\":\"Apache-2.0\",\"selected_license\":null,\"version\":\"0.50\"},{\"classification\":\"scoped_permitted\",\"disposition_id\":\"LIC-CPAN-FFI-CHECKLIB-0.31\",\"distribution_scope\":\"distributed-runtime\",\"name\":\"FFI-CheckLib\",\"reported_license\":\"Artistic-1.0-Perl OR GPL-1.0-or-later\",\"selected_license\":\"Artistic-1.0-Perl\",\"version\":\"0.31\"},{\"classification\":\"scoped_permitted\",\"disposition_id\":\"LIC-CPAN-FFI-PLATYPUS-2.11\",\"distribution_scope\":\"distributed-runtime\",\"name\":\"FFI-Platypus\",\"reported_license\":\"Artistic-1.0-Perl OR GPL-1.0-or-later\",\"selected_license\":\"Artistic-1.0-Perl\",\"version\":\"2.11\"},{\"classification\":\"scoped_permitted\",\"disposition_id\":\"LIC-CPAN-FILE-WHICH-1.27\",\"distribution_scope\":\"distributed-runtime\",\"name\":\"File-Which\",\"reported_license\":\"Artistic-1.0-Perl OR GPL-1.0-or-later\",\"selected_license\":\"Artistic-1.0-Perl\",\"version\":\"1.27\"}],\"resolved_without_external\":false,\"risk_evidence_sha256\":\"57f7a0fe9362cdd5552221ed6ef573c0e1dbb24766618898c104b0f325c62d2f\"}"
         }
     ],
     "creationInfo": {
@@ -19,7 +19,7 @@
     "documentDescribes": [
         "SPDXRef-Package"
     ],
-    "documentNamespace": "https://strling.dev/sbom/perl/ca35071b2b23cec7598fde149f2ae90bd11f07a61bfc1c8e0c83198ed8fe8bcd",
+    "documentNamespace": "https://strling.dev/sbom/perl/dd9ce689a17ba408ff6ae0b273c63b8d26228dd3fa75cee6b9da9180d27cb482",
     "files": [
         {
             "SPDXID": "SPDXRef-File-1",
@@ -34,7 +34,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/perl/STRling-4.0.3.tar.gz!/STRling-4.0.3/LICENSE",
+            "fileName": "bindings/perl/STRling-4.0.4.tar.gz!/STRling-4.0.4/LICENSE",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -53,7 +53,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/perl/STRling-4.0.3.tar.gz!/STRling-4.0.3/MANIFEST",
+            "fileName": "bindings/perl/STRling-4.0.4.tar.gz!/STRling-4.0.4/MANIFEST",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -64,15 +64,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "0d750a39067422fd4898ea05edc14fa4ad3397f3b25e9ed592b20f022d892ba0"
+                    "checksumValue": "2e12b5f844ed4666e91152724953c1acf40967776bfbeb3ff98dc12c3a79803d"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "d19a39f1235c9f2c51fc5614cffd5a814532f6e6"
+                    "checksumValue": "efaadb92960c3dd43d21431a349e8e9b78040f5d"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/perl/STRling-4.0.3.tar.gz!/STRling-4.0.3/META.json",
+            "fileName": "bindings/perl/STRling-4.0.4.tar.gz!/STRling-4.0.4/META.json",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -83,15 +83,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "2dfc517078455b2f0d8e926c01e6a7200bdc2d986f808330ff9d3567454081da"
+                    "checksumValue": "b82f53ecbd6b9d98b7c1dea3f270e7cf1218aa0c971dc81ecb615a41ac7b1773"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "da488336c18ef7abc91582980c2c8159a58324c8"
+                    "checksumValue": "25429515ccc39111b3235a4bc8f085b8161d26c4"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/perl/STRling-4.0.3.tar.gz!/STRling-4.0.3/META.yml",
+            "fileName": "bindings/perl/STRling-4.0.4.tar.gz!/STRling-4.0.4/META.yml",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -102,15 +102,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "99172efca347ef49f0a1bc58bb01edb81fa35cdd6e368a50f47bad97c63b772a"
+                    "checksumValue": "579d299b38abbb2d1da9d0769f53a46154655a23be05381c3ee199a9cbdd84aa"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "e1e3dbc215a9f09664d941ec92212987112fbb95"
+                    "checksumValue": "9b671e3e0ea31e1e7b7be085ee4971ed9222e2e4"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/perl/STRling-4.0.3.tar.gz!/STRling-4.0.3/Makefile.PL",
+            "fileName": "bindings/perl/STRling-4.0.4.tar.gz!/STRling-4.0.4/Makefile.PL",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -121,15 +121,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "6ba7d3fb24a20cb5f74dbfa79769735631636e1c328e4efe984e089809797b75"
+                    "checksumValue": "a2551aa3903e317543d8604070443ce3bd6941b2ac1d9dca0e7455d36f2326ca"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "81a87fba9d158e3705914759063b1df40458ec19"
+                    "checksumValue": "fad7ed100181f8dad8a188835c9f6eedcc8ce59c"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/perl/STRling-4.0.3.tar.gz!/STRling-4.0.3/README.md",
+            "fileName": "bindings/perl/STRling-4.0.4.tar.gz!/STRling-4.0.4/README.md",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -148,7 +148,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/perl/STRling-4.0.3.tar.gz!/STRling-4.0.3/cpanfile",
+            "fileName": "bindings/perl/STRling-4.0.4.tar.gz!/STRling-4.0.4/cpanfile",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -159,15 +159,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "b03b5cb4400a89e60e65ff7ac8ea5a7bcae049e41068b294254c9f089a1beb8e"
+                    "checksumValue": "49d6efd9664c9d2c04ff99ada2d7011cb8a2af3df4af034bef4d689ded7993a3"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "2964de51e0eac7b7a3845ec66ebde02660c138d4"
+                    "checksumValue": "3c8cbf6e027332fd0f8c91298a89b4889fad22b5"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/perl/STRling-4.0.3.tar.gz!/STRling-4.0.3/lib/STRling.pm",
+            "fileName": "bindings/perl/STRling-4.0.4.tar.gz!/STRling-4.0.4/lib/STRling.pm",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -186,7 +186,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/perl/STRling-4.0.3.tar.gz!/STRling-4.0.3/lib/STRling/NativeClient.pm",
+            "fileName": "bindings/perl/STRling-4.0.4.tar.gz!/STRling-4.0.4/lib/STRling/NativeClient.pm",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -205,7 +205,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/perl/STRling-4.0.3.tar.gz!/STRling-4.0.3/lib/STRling/Requests.pm",
+            "fileName": "bindings/perl/STRling-4.0.4.tar.gz!/STRling-4.0.4/lib/STRling/Requests.pm",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -224,7 +224,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/perl/STRling-4.0.3.tar.gz!/STRling-4.0.3/lib/STRling/StdlibGenerated.pm",
+            "fileName": "bindings/perl/STRling-4.0.4.tar.gz!/STRling-4.0.4/lib/STRling/StdlibGenerated.pm",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -243,7 +243,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/perl/STRling-4.0.3.tar.gz!/STRling-4.0.3/lib/STRling/StrictJSON.pm",
+            "fileName": "bindings/perl/STRling-4.0.4.tar.gz!/STRling-4.0.4/lib/STRling/StrictJSON.pm",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -262,7 +262,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/perl/STRling-4.0.3.tar.gz!/STRling-4.0.3/t/adapter.t",
+            "fileName": "bindings/perl/STRling-4.0.4.tar.gz!/STRling-4.0.4/t/adapter.t",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -276,7 +276,7 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "ca35071b2b23cec7598fde149f2ae90bd11f07a61bfc1c8e0c83198ed8fe8bcd"
+                    "checksumValue": "dd9ce689a17ba408ff6ae0b273c63b8d26228dd3fa75cee6b9da9180d27cb482"
                 }
             ],
             "copyrightText": "NOASSERTION",
@@ -293,9 +293,9 @@
             "licenseDeclared": "Apache-2.0",
             "name": "STRling",
             "packageVerificationCode": {
-                "packageVerificationCodeValue": "f75a3e16aa6161373785abfa8d2506e232f1ebc1"
+                "packageVerificationCodeValue": "6f8df748cf44e33c238661b12264aabb368d4ada"
             },
-            "versionInfo": "4.0.3"
+            "versionInfo": "4.0.4"
         },
         {
             "SPDXID": "SPDXRef-Dependency-1-54dd268fcaa7",

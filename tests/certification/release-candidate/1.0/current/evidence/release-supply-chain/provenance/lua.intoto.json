@@ -13,7 +13,7 @@
                     "release:lua",
                     "--preview"
                 ],
-                "productVersion": "4.0.3",
+                "productVersion": "4.0.4",
                 "registry": "luarocks.org",
                 "support": {
                     "external_prerequisites": [
@@ -49,7 +49,7 @@
                         "version": "/usr/bin/luarocks 3.8.0 LuaRocks main command-line interface"
                     },
                     {
-                        "executable_sha256": "e50d468e8b0adfb05733f5b87b3cff34829c4a8c1aea50c865aa8bdfe4bb150f",
+                        "executable_sha256": "665275d9e92ca17f6d04903b20c235ff1071d121c0a920ce1e08b6f234c7091a",
                         "id": "release:lua:linux-x86_64:python",
                         "version": "Python 3.12.3"
                     }
@@ -58,13 +58,13 @@
             "resolvedDependencies": [
                 {
                     "digest": {
-                        "gitCommit": "d01ac3785736ad552c90f00b4ca13c0e2e5c9c62"
+                        "gitCommit": "67d5f6ad079ce58dabd39ded07097365b1fbcdc5"
                     },
-                    "uri": "git+https://github.com/strling-lang/strling@d01ac3785736ad552c90f00b4ca13c0e2e5c9c62"
+                    "uri": "git+https://github.com/strling-lang/strling@67d5f6ad079ce58dabd39ded07097365b1fbcdc5"
                 },
                 {
                     "digest": {
-                        "sha256": "6001dde65b6c9a6745fc4e43717d1f204649e10235bef433fab116aca229a53c"
+                        "sha256": "e454e6334921fb361bca3d7e820472bdf7886d7937c2907ef34425f2f4939383"
                     },
                     "uri": "strling:dependency-root:lua-luarocks"
                 }
@@ -76,7 +76,7 @@
             },
             "metadata": {
                 "finishedOn": "1970-01-01T00:00:00Z",
-                "invocationId": "d01ac3785736ad552c90f00b4ca13c0e2e5c9c62:release:lua",
+                "invocationId": "67d5f6ad079ce58dabd39ded07097365b1fbcdc5:release:lua",
                 "startedOn": "1970-01-01T00:00:00Z"
             }
         }
@@ -85,15 +85,15 @@
     "subject": [
         {
             "digest": {
-                "sha256": "19979f66655f833e58e41c7d93ad03087ab6bee15cfa8bf074b3b6866f25d960"
+                "sha256": "19fc0eb03714565f818b3eee08c3f5c3339c42f35ef226d620df84674ad59e48"
             },
-            "name": "bindings/lua/strling-4.0.3-1.rockspec"
+            "name": "bindings/lua/strling-4.0.4-1.rockspec"
         },
         {
             "digest": {
-                "sha256": "b9181efc7a5d5774d01c34f201ac9b3f0a9aea470c0b638d8980b0d63e5a9c5a"
+                "sha256": "4d65124d2d84bfd50f4f133c281aed3d905904ef1b3ebd4dbecd1c1514ecb1dd"
             },
-            "name": "bindings/lua/strling-4.0.3-1.src.rock"
+            "name": "bindings/lua/strling-4.0.4-1.src.rock"
         }
     ]
 }

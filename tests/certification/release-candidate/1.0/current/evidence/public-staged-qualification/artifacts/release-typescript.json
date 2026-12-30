@@ -5,7 +5,7 @@
       "installation_commands": {
         "commands": [
           {
-            "command": "npm install @strling-lang/strling@4.0.3",
+            "command": "npm install @strling-lang/strling@4.0.4",
             "executed": false,
             "status": "passed"
           }
@@ -14,21 +14,21 @@
         "execution_authority": "trusted-clean-consumer-contract",
         "status": "passed"
       },
-      "sha256": "8bb625f3db8e28287b708860c27315246ea329ee00fbd27bf41ad99eca64c710",
+      "sha256": "b456db4c54f835d19cb4f41ed74bfd83ae9793046ad96715bd2a84d5636c406a",
       "source_path": "bindings/typescript/README.md",
       "url": "https://evidence.example.test/bindings/typescript/README.md"
     },
     "provenance": {
-      "sha256": "59cb3f332ccbaea5b9cb88d9e3c5d9618fe91397ed29aff6820e2b025f9594b3",
+      "sha256": "bee930b0a83cb6f4d9913b14a6bd890694947cb5b41066adf0369ec2288e1109",
       "url": "https://evidence.example.test/release-typescript.intoto.json"
     },
     "sbom": {
-      "sha256": "49e8e71afee4e81c966cbe54cbf445ffe0c75661f19814276616d5363cc13e7a",
+      "sha256": "4c5ce666466f91089a639a664681406b187c7de7657511caeb6cddaab0726f41",
       "url": "https://evidence.example.test/release-typescript.spdx.json"
     }
   },
   "authority": "synthetic",
-  "elapsed_seconds": 0.37898673000745475,
+  "elapsed_seconds": 0.07568782000001306,
   "metadata": {
     "fields": [
       "dependencies",
@@ -51,7 +51,7 @@
       "check": "coordinate",
       "id": "release:typescript:coordinate",
       "platform": null,
-      "retrieval_sha256": "1d6e7521d01be7db81e806df681f743610b354dc90f6e94561f2aa44f3ed09eb",
+      "retrieval_sha256": "9d3c74322bb1b6e60d189826ebcdc11b543188188fb55c8ca8e7b61b8b307b69",
       "status": "READY",
       "tier": "Preview"
     },
@@ -61,7 +61,7 @@
       "check": "metadata",
       "id": "release:typescript:metadata",
       "platform": null,
-      "retrieval_sha256": "1d6e7521d01be7db81e806df681f743610b354dc90f6e94561f2aa44f3ed09eb",
+      "retrieval_sha256": "9d3c74322bb1b6e60d189826ebcdc11b543188188fb55c8ca8e7b61b8b307b69",
       "status": "READY",
       "tier": "Preview"
     },
@@ -71,7 +71,7 @@
       "check": "artifact",
       "id": "release:typescript:artifact",
       "platform": null,
-      "retrieval_sha256": "1d6e7521d01be7db81e806df681f743610b354dc90f6e94561f2aa44f3ed09eb",
+      "retrieval_sha256": "9d3c74322bb1b6e60d189826ebcdc11b543188188fb55c8ca8e7b61b8b307b69",
       "status": "READY",
       "tier": "Preview"
     },
@@ -81,7 +81,7 @@
       "check": "source",
       "id": "release:typescript:source",
       "platform": null,
-      "retrieval_sha256": "1d6e7521d01be7db81e806df681f743610b354dc90f6e94561f2aa44f3ed09eb",
+      "retrieval_sha256": "9d3c74322bb1b6e60d189826ebcdc11b543188188fb55c8ca8e7b61b8b307b69",
       "status": "READY",
       "tier": "Preview"
     },
@@ -91,7 +91,7 @@
       "check": "sbom",
       "id": "release:typescript:sbom",
       "platform": null,
-      "retrieval_sha256": "1d6e7521d01be7db81e806df681f743610b354dc90f6e94561f2aa44f3ed09eb",
+      "retrieval_sha256": "9d3c74322bb1b6e60d189826ebcdc11b543188188fb55c8ca8e7b61b8b307b69",
       "status": "READY",
       "tier": "Preview"
     },
@@ -101,7 +101,7 @@
       "check": "provenance",
       "id": "release:typescript:provenance",
       "platform": null,
-      "retrieval_sha256": "1d6e7521d01be7db81e806df681f743610b354dc90f6e94561f2aa44f3ed09eb",
+      "retrieval_sha256": "9d3c74322bb1b6e60d189826ebcdc11b543188188fb55c8ca8e7b61b8b307b69",
       "status": "READY",
       "tier": "Preview"
     },
@@ -111,7 +111,7 @@
       "check": "documentation",
       "id": "release:typescript:documentation",
       "platform": null,
-      "retrieval_sha256": "1d6e7521d01be7db81e806df681f743610b354dc90f6e94561f2aa44f3ed09eb",
+      "retrieval_sha256": "9d3c74322bb1b6e60d189826ebcdc11b543188188fb55c8ca8e7b61b8b307b69",
       "status": "READY",
       "tier": "Preview"
     },
@@ -121,45 +121,45 @@
       "check": "scope",
       "id": "release:typescript:scope",
       "platform": null,
-      "retrieval_sha256": "1d6e7521d01be7db81e806df681f743610b354dc90f6e94561f2aa44f3ed09eb",
+      "retrieval_sha256": "9d3c74322bb1b6e60d189826ebcdc11b543188188fb55c8ca8e7b61b8b307b69",
       "status": "READY",
       "tier": "Preview"
     }
   ],
   "publication_authorized": false,
   "retrieval_files": {
-    "bindings/typescript/strling-lang-strling-4.0.3.tgz": "3697ed259950fc7a501921a8c231de54ba27de86809f533d9ff9cef4d33816d8"
+    "bindings/typescript/strling-lang-strling-4.0.4.tgz": "02ff850ef93c3f47cc527c46a3bfe103d3d22601f7c448221f1c2333eabc4520"
   },
   "retrieval_observations": [
     {
       "authority": "synthetic",
-      "request_url": "https://registry.npmjs.org/@strling-lang%2Fstrling/4.0.3",
-      "sha256": "8deb04fc15b645d87a6ed7803c272706a3f02ff2b917362a54286994cd83d8f1",
-      "size": 1429
+      "request_url": "https://registry.npmjs.org/@strling-lang%2Fstrling/4.0.4",
+      "sha256": "824052b5630d7557e98b4308c0cd0eed3719127be5a398298131e14b9dd6c5aa",
+      "size": 1421
     },
     {
       "authority": "synthetic",
-      "request_url": "https://registry.npmjs.org/@strling-lang/strling/-/strling-4.0.3.tgz",
-      "sha256": "3697ed259950fc7a501921a8c231de54ba27de86809f533d9ff9cef4d33816d8",
-      "size": 1331077
+      "request_url": "https://registry.npmjs.org/@strling-lang/strling/-/strling-4.0.4.tgz",
+      "sha256": "02ff850ef93c3f47cc527c46a3bfe103d3d22601f7c448221f1c2333eabc4520",
+      "size": 1325836
     },
     {
       "authority": "synthetic",
       "request_url": "https://evidence.example.test/release-typescript.spdx.json",
-      "sha256": "49e8e71afee4e81c966cbe54cbf445ffe0c75661f19814276616d5363cc13e7a",
+      "sha256": "4c5ce666466f91089a639a664681406b187c7de7657511caeb6cddaab0726f41",
       "size": 586700
     },
     {
       "authority": "synthetic",
       "request_url": "https://evidence.example.test/release-typescript.intoto.json",
-      "sha256": "59cb3f332ccbaea5b9cb88d9e3c5d9618fe91397ed29aff6820e2b025f9594b3",
+      "sha256": "bee930b0a83cb6f4d9913b14a6bd890694947cb5b41066adf0369ec2288e1109",
       "size": 4686
     },
     {
       "authority": "synthetic",
       "request_url": "https://evidence.example.test/bindings/typescript/README.md",
-      "sha256": "8bb625f3db8e28287b708860c27315246ea329ee00fbd27bf41ad99eca64c710",
-      "size": 4537
+      "sha256": "b456db4c54f835d19cb4f41ed74bfd83ae9793046ad96715bd2a84d5636c406a",
+      "size": 4729
     }
   ]
 }

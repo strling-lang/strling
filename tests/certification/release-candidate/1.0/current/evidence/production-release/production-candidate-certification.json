@@ -4,30 +4,30 @@
         "aggregate": {
             "failed": 0,
             "incomplete": 0,
-            "passed": 124,
+            "passed": 125,
             "status": "waived",
-            "total": 125,
+            "total": 126,
             "unavailable": 0,
             "waived": 1
         },
         "artifact_identities": {
             "product": {
-                "sha256": "68369159d8f1c2966c8d8e947d7ef119a1dd1c370bc92a0e103884b8b118b2d9",
-                "size_bytes": 2425623
+                "sha256": "74edafd2c104c8a04f2f2e557e67081317620c8f833e0fba885dd5ebb09ba2ca",
+                "size_bytes": 2491160
             },
             "product_report": {
-                "sha256": "bb42d72669f64e60bd67c368308af4bca34ffdf29fc4e06efc665042586739e0",
+                "sha256": "b76322c27b742dd65c8277bb2a2bdadde31a8f0bfc5cfe029d127ccda73d0c71",
                 "size_bytes": 1177
             },
             "profile": {
-                "sha256": "83ccc8e361fcfc8cda2b83afb56914a491e3962b2d9004217853697f64077caa",
-                "size_bytes": 1187903
+                "sha256": "c9bb4f674770c1aebd5b2a1aa9fd30ee13d1eadae8fd27d78ae59dfddcd3e54c",
+                "size_bytes": 1218804
             }
         },
         "artifacts": {
-            "product": "/var/tmp/strling-publication-d01ac378-certification/artifacts/production-certification/d01ac3785736ad552c90f00b4ca13c0e2e5c9c62/d01ac3785736-20261119T031621Z/product-certification-release.json",
-            "product_report": "/var/tmp/strling-publication-d01ac378-certification/artifacts/production-certification/d01ac3785736ad552c90f00b4ca13c0e2e5c9c62/d01ac3785736-20261119T031621Z/product-certification-release.md",
-            "profile": "/var/tmp/strling-publication-d01ac378-certification/artifacts/production-certification/d01ac3785736ad552c90f00b4ca13c0e2e5c9c62/d01ac3785736-20261119T031621Z/profile-release.json"
+            "product": "/var/tmp/strling-release-404-b7781139/authority-67d5f6ad/artifacts/production-certification/67d5f6ad079ce58dabd39ded07097365b1fbcdc5/67d5f6ad079c-20261230T092926Z/product-certification-release.json",
+            "product_report": "/var/tmp/strling-release-404-b7781139/authority-67d5f6ad/artifacts/production-certification/67d5f6ad079ce58dabd39ded07097365b1fbcdc5/67d5f6ad079c-20261230T092926Z/product-certification-release.md",
+            "profile": "/var/tmp/strling-release-404-b7781139/authority-67d5f6ad/artifacts/production-certification/67d5f6ad079ce58dabd39ded07097365b1fbcdc5/67d5f6ad079c-20261230T092926Z/profile-release.json"
         },
         "certification": {
             "claim_summary": {
@@ -45,18 +45,18 @@
                     "not_applicable": 0,
                     "not_yet_configured": 0,
                     "not_yet_enforceable": 0,
-                    "passed": 124,
+                    "passed": 125,
                     "skipped": 0,
                     "unavailable": 0,
                     "waived": 1
                 },
                 "exit_code": 0,
-                "result_count": 125,
+                "result_count": 126,
                 "status": "waived"
             },
             "evidence_areas": {
                 "adapter-package": {
-                    "passed": 10
+                    "passed": 11
                 },
                 "architecture-governance": {
                     "passed": 7
@@ -90,11 +90,11 @@
                     "passed": 7
                 }
             },
-            "product_evidence_fingerprint": "0c852c96af29e95718100840e0ae2bde6ac7ce40b2949c3bb8729282636d2226",
+            "product_evidence_fingerprint": "8312bedc53d54c2d587af81522bfbaf0b0be499f0d0187cda393a3e4783212f7",
             "product_schema_version": "1.0.0",
             "profile_artifact_schema_version": "2.0.0",
-            "profile_definition_fingerprint": "cb74cea9b780829286c05265f7e6e3b827137cde96934a1ab68a6964496c08f3",
-            "profile_definition_version": "1.33.0",
+            "profile_definition_fingerprint": "805797b84bfc68fad7153ca6ad2a34455212d92ab7cb423b306b6eb9fca6496b",
+            "profile_definition_version": "1.34.0",
             "waiver_references": [
                 "WVR-SEC-VSCE-LICENSE-001"
             ]
@@ -107,7 +107,7 @@
                     "sha256": "89656b63d58055a8f200f46d52986610f944b5bcff076a7b60521fc6068422cc"
                 },
                 "STRLING_NODE_22_BINARY": {
-                    "path": "/usr/local/bin/node",
+                    "path": "/opt/node-v22.23.2-linux-x64/bin/node",
                     "sha256": "3517c2df0b2f8cd7f422b4b8450ef81c6889f08eb03e281d6de9079b15e6a327"
                 },
                 "STRLING_OSV_SCANNER": {
@@ -123,7 +123,7 @@
                     "sha256": "c1426544954ea17aa2d006dca0b0c31d641d8fa3a22eeb5e591e2d51bc721b5c"
                 }
             },
-            "disk_free_bytes": 447626899456,
+            "disk_free_bytes": 788128395264,
             "exact_runtime_toolchains": {
                 "manifest_sha256": "c79424081e94168fdb394dfe1f258b0cb1644a6d40e2bbb8d95bd0da37a0ff76",
                 "schema_version": "1.0.0",
@@ -148,7 +148,7 @@
                             "platform": "linux",
                             "v8": "12.4.254.21-node.56"
                         },
-                        "path": "/usr/local/bin/node",
+                        "path": "/opt/node-v22.23.2-linux-x64/bin/node",
                         "sha256": "3517c2df0b2f8cd7f422b4b8450ef81c6889f08eb03e281d6de9079b15e6a327"
                     },
                     "pcre2-10.42": {
@@ -181,7 +181,7 @@
             "preserved_execution_evidence": [
                 {
                     "path": "adversarial-semantic-runtime/evidence.json",
-                    "sha256": "af7d4be5e61ee07e25b89c2780e81e9f3460c9f645a3d53e807c54a3a11a7022",
+                    "sha256": "54ce4aed99d392a4f8ec72936c702014bc5260cb79eaff1fffa43feac2bb8127",
                     "size_bytes": 26105
                 },
                 {
@@ -390,19 +390,19 @@
                     "size_bytes": 101384
                 },
                 {
-                    "path": "operation-results/c08560c661944496a30bee73a29e0612/result.json",
-                    "sha256": "6afa49ba1e337f0236618386bd06e54bf02d682cf202dc571f7eb10d02927655",
-                    "size_bytes": 47038
+                    "path": "operation-results/4e6f0f4b1134461e98ed06c7032d8815/result.json",
+                    "sha256": "fcb09b25617075dbb4f45e1526e679d7732fa0010b4dc4e8499d0485159ea1c7",
+                    "size_bytes": 47096
                 },
                 {
-                    "path": "operation-results/c08560c661944496a30bee73a29e0612/stderr.txt",
+                    "path": "operation-results/4e6f0f4b1134461e98ed06c7032d8815/stderr.txt",
                     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
                     "size_bytes": 0
                 },
                 {
-                    "path": "operation-results/c08560c661944496a30bee73a29e0612/stdout.txt",
-                    "sha256": "36ca72503c7943fe7cc24da0010a7cab8ada0f0a54ec4a3f68de0cfb2d002551",
-                    "size_bytes": 40874
+                    "path": "operation-results/4e6f0f4b1134461e98ed06c7032d8815/stdout.txt",
+                    "sha256": "dc5b4222f97c839668cdd491075027fe078d9601df0b4f0d076e77d511f67473",
+                    "size_bytes": 40932
                 }
             ],
             "probes": {
@@ -516,9 +516,9 @@
                         "--format",
                         "{{json .}}"
                     ],
-                    "exit_code": 1,
-                    "stderr": "failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.",
-                    "stdout": "{\"Client\":{\"Version\":\"29.9.3\",\"ApiVersion\":\"1.56\",\"DefaultAPIVersion\":\"1.56\",\"GitCommit\":\"5457199\",\"GoVersion\":\"go1.26.10\",\"Os\":\"windows\",\"Arch\":\"amd64\",\"BuildTime\":\"Tue Nov  3 21:46:10 2026\",\"Context\":\"desktop-linux\"},\"Server\":null}"
+                    "exit_code": 0,
+                    "stderr": "",
+                    "stdout": "{\"Client\":{\"Platform\":{\"Name\":\"Docker Engine - Community\"},\"Version\":\"29.10.2\",\"ApiVersion\":\"1.57\",\"DefaultAPIVersion\":\"1.57\",\"GitCommit\":\"57d3ebd\",\"GoVersion\":\"go1.27.5\",\"Os\":\"windows\",\"Arch\":\"amd64\",\"BuildTime\":\"Thu Dec 10 20:28:42 2026\",\"Context\":\"desktop-linux\"},\"Server\":{\"Platform\":{\"Name\":\"Docker Desktop 4.103.0 (249122)\"},\"Version\":\"29.10.2\",\"ApiVersion\":\"1.57\",\"MinAPIVersion\":\"1.40\",\"Os\":\"linux\",\"Arch\":\"amd64\",\"Components\":[{\"Name\":\"Engine\",\"Version\":\"29.10.2\",\"Details\":{\"ApiVersion\":\"1.57\",\"Arch\":\"amd64\",\"BuildTime\":\"Thu Dec 10 20:26:38 2026\",\"Experimental\":\"false\",\"GitCommit\":\"d47b472\",\"GoVersion\":\"go1.27.5\",\"KernelVersion\":\"5.15.167.4-microsoft-standard-WSL2\",\"MinAPIVersion\":\"1.40\",\"Module\":\"github.com/moby/moby/v2\",\"ModuleVersion\":\"v2.0.0-beta.31+d47b47223495\",\"Os\":\"linux\"}},{\"Name\":\"containerd\",\"Version\":\"v2.4.2\",\"Details\":{\"GitCommit\":\"b7a25261e029d68978bbf290df0a62fc819b3c51\"}},{\"Name\":\"runc\",\"Version\":\"1.5.3\",\"Details\":{\"GitCommit\":\"v1.5.3-0-g46365c62\"}},{\"Name\":\"docker-init\",\"Version\":\"0.19.0\",\"Details\":{\"GitCommit\":\"de40ad0\"}}],\"GitCommit\":\"d47b472\",\"GoVersion\":\"go1.27.5\",\"KernelVersion\":\"5.15.167.4-microsoft-standard-WSL2\",\"BuildTime\":\"2026-12-10T20:26:38.000000000+00:00\"}}"
                 },
                 "dotnet": {
                     "command": [
@@ -536,7 +536,7 @@
                     ],
                     "exit_code": 0,
                     "stderr": "",
-                    "stdout": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE."
+                    "stdout": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE."
                 },
                 "go": {
                     "command": [
@@ -627,11 +627,11 @@
                     ],
                     "exit_code": 0,
                     "stderr": "",
-                    "stdout": "PHP 8.3.6 (cli) (built: Oct 19 2026 15:16:58) (NTS)\nCopyright (c) The PHP Group\nZend Engine v4.3.6, Copyright (c) Zend Technologies\n    with Zend OPcache v8.3.6, Copyright (c), by Zend Technologies"
+                    "stdout": "PHP 8.3.6 (cli) (built: Dec 17 2026 16:03:43) (NTS)\nCopyright (c) The PHP Group\nZend Engine v4.3.6, Copyright (c) Zend Technologies\n    with Zend OPcache v8.3.6, Copyright (c), by Zend Technologies"
                 },
                 "python": {
                     "command": [
-                        "/mnt/d/Projects/strling-lang/strling/target/release-packaging/python-env/bin/python3",
+                        "/var/tmp/strling-release-404-b7781139/build-env/bin/python3",
                         "--version"
                     ],
                     "exit_code": 0,
@@ -708,7 +708,7 @@
             "storage_capacity": {
                 "contract_fingerprint": "bdaedd6454f2a965a113237ca6513e444dbf5d6dab106814b714b24979a34779",
                 "contract_path": "governance/production-certification-capacity.json",
-                "free_bytes": 447626899456,
+                "free_bytes": 788128395264,
                 "maximum_expected_transient_bytes": 103079215104,
                 "required_free_bytes": 120259084288,
                 "rounded_workspace_envelope_bytes": 34359738368,
@@ -719,7 +719,7 @@
         },
         "failure": null,
         "no_reuse": {
-            "clean_detached_worktree": "/var/tmp/strling-publication-d01ac378-certification/.cert/production-certification/d01ac3785736-20261119T031621Z/source",
+            "clean_detached_worktree": "/var/tmp/strling-release-404-b7781139/authority-67d5f6ad/.cert/production-certification/67d5f6ad079c-20261230T092926Z/source",
             "final_root_status": "",
             "final_source_status": "",
             "generated_artifacts_recreated": true,
@@ -729,15 +729,15 @@
         "profile": "release",
         "publication_authorized": false,
         "source": {
-            "branch": "dev",
-            "sha": "d01ac3785736ad552c90f00b4ca13c0e2e5c9c62",
+            "branch": "",
+            "sha": "67d5f6ad079ce58dabd39ded07097365b1fbcdc5",
             "status_porcelain": ""
         },
         "status": "passed"
     },
-    "evidence_fingerprint": "e83d71d441e736888bd38ee95d59ae87e288cfb2c3cde4367a471c51fab12a88",
+    "evidence_fingerprint": "351935cfd9eae386421efdcafa7b887ad85ad3c49bbc9637f326943d2895c487",
     "execution_metadata": {
-        "generated_at": "2026-11-19T05:10:33.624513+00:00"
+        "generated_at": "2026-12-30T10:54:08.419228+00:00"
     },
     "schema_version": "1.0.0"
 }

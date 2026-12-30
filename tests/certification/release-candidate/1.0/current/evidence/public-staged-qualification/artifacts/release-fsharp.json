@@ -5,7 +5,7 @@
       "installation_commands": {
         "commands": [
           {
-            "command": "dotnet add package STRling.FSharp --version 4.0.3",
+            "command": "dotnet add package STRling.FSharp --version 4.0.4",
             "executed": false,
             "status": "passed"
           }
@@ -14,21 +14,21 @@
         "execution_authority": "trusted-clean-consumer-contract",
         "status": "passed"
       },
-      "sha256": "18ab04769b122d032f7851958d855609fcc6cba4344d6bd99cab5ec6e682ebac",
+      "sha256": "69d580bc4e245e785ef450ab3bdac2816ad0f0401ef20f23edb5f7dc198a3acf",
       "source_path": "bindings/fsharp/README.md",
       "url": "https://evidence.example.test/bindings/fsharp/README.md"
     },
     "provenance": {
-      "sha256": "ac77fae4010b62d4e1cdeacc10de8e7339661bc13233314e5bcbdadbda40544c",
+      "sha256": "6b1057db8f783f87a31c349b3e53b610b61498dd3c7740f80338c777f59fccaf",
       "url": "https://evidence.example.test/release-fsharp.intoto.json"
     },
     "sbom": {
-      "sha256": "543c8adfd9d19cb3c53555cf273e2ac1ec1afc47747e0446d7d5ea5d5d5a4835",
+      "sha256": "45fc8af161aa12dd90c2c6b1df47e5063936629143b19d09ee5f8746af8647f4",
       "url": "https://evidence.example.test/release-fsharp.spdx.json"
     }
   },
   "authority": "synthetic",
-  "elapsed_seconds": 0.2395401500398293,
+  "elapsed_seconds": 0.006510281999993595,
   "metadata": {
     "fields": [],
     "status": "requires-authenticated-payload-metadata"
@@ -40,7 +40,7 @@
       "check": "coordinate",
       "id": "release:fsharp:coordinate",
       "platform": null,
-      "retrieval_sha256": "8189a1e4b1f0047374cf0b16f462d32691dbd6ce1bc1dd79784ca77d26af0b76",
+      "retrieval_sha256": "39739278cf33e2032df9e9ec41ba112572d7253314f44da012efa0941f03f530",
       "status": "READY",
       "tier": "Supported"
     },
@@ -50,7 +50,7 @@
       "check": "metadata",
       "id": "release:fsharp:metadata",
       "platform": null,
-      "retrieval_sha256": "8189a1e4b1f0047374cf0b16f462d32691dbd6ce1bc1dd79784ca77d26af0b76",
+      "retrieval_sha256": "39739278cf33e2032df9e9ec41ba112572d7253314f44da012efa0941f03f530",
       "status": "READY",
       "tier": "Supported"
     },
@@ -60,7 +60,7 @@
       "check": "artifact",
       "id": "release:fsharp:artifact",
       "platform": null,
-      "retrieval_sha256": "8189a1e4b1f0047374cf0b16f462d32691dbd6ce1bc1dd79784ca77d26af0b76",
+      "retrieval_sha256": "39739278cf33e2032df9e9ec41ba112572d7253314f44da012efa0941f03f530",
       "status": "READY",
       "tier": "Supported"
     },
@@ -70,7 +70,7 @@
       "check": "source",
       "id": "release:fsharp:source",
       "platform": null,
-      "retrieval_sha256": "8189a1e4b1f0047374cf0b16f462d32691dbd6ce1bc1dd79784ca77d26af0b76",
+      "retrieval_sha256": "39739278cf33e2032df9e9ec41ba112572d7253314f44da012efa0941f03f530",
       "status": "READY",
       "tier": "Supported"
     },
@@ -80,7 +80,7 @@
       "check": "sbom",
       "id": "release:fsharp:sbom",
       "platform": null,
-      "retrieval_sha256": "8189a1e4b1f0047374cf0b16f462d32691dbd6ce1bc1dd79784ca77d26af0b76",
+      "retrieval_sha256": "39739278cf33e2032df9e9ec41ba112572d7253314f44da012efa0941f03f530",
       "status": "READY",
       "tier": "Supported"
     },
@@ -90,7 +90,7 @@
       "check": "provenance",
       "id": "release:fsharp:provenance",
       "platform": null,
-      "retrieval_sha256": "8189a1e4b1f0047374cf0b16f462d32691dbd6ce1bc1dd79784ca77d26af0b76",
+      "retrieval_sha256": "39739278cf33e2032df9e9ec41ba112572d7253314f44da012efa0941f03f530",
       "status": "READY",
       "tier": "Supported"
     },
@@ -100,7 +100,7 @@
       "check": "documentation",
       "id": "release:fsharp:documentation",
       "platform": null,
-      "retrieval_sha256": "8189a1e4b1f0047374cf0b16f462d32691dbd6ce1bc1dd79784ca77d26af0b76",
+      "retrieval_sha256": "39739278cf33e2032df9e9ec41ba112572d7253314f44da012efa0941f03f530",
       "status": "READY",
       "tier": "Supported"
     },
@@ -110,7 +110,7 @@
       "check": "scope",
       "id": "release:fsharp:scope",
       "platform": null,
-      "retrieval_sha256": "8189a1e4b1f0047374cf0b16f462d32691dbd6ce1bc1dd79784ca77d26af0b76",
+      "retrieval_sha256": "39739278cf33e2032df9e9ec41ba112572d7253314f44da012efa0941f03f530",
       "status": "READY",
       "tier": "Supported"
     },
@@ -120,7 +120,7 @@
       "check": "installation",
       "id": "release:fsharp:windows-x86_64:installation",
       "platform": "windows-x86_64",
-      "retrieval_sha256": "8189a1e4b1f0047374cf0b16f462d32691dbd6ce1bc1dd79784ca77d26af0b76",
+      "retrieval_sha256": "39739278cf33e2032df9e9ec41ba112572d7253314f44da012efa0941f03f530",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -130,7 +130,7 @@
       "check": "public-api",
       "id": "release:fsharp:windows-x86_64:public-api",
       "platform": "windows-x86_64",
-      "retrieval_sha256": "8189a1e4b1f0047374cf0b16f462d32691dbd6ce1bc1dd79784ca77d26af0b76",
+      "retrieval_sha256": "39739278cf33e2032df9e9ec41ba112572d7253314f44da012efa0941f03f530",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -140,7 +140,7 @@
       "check": "product-version",
       "id": "release:fsharp:windows-x86_64:product-version",
       "platform": "windows-x86_64",
-      "retrieval_sha256": "8189a1e4b1f0047374cf0b16f462d32691dbd6ce1bc1dd79784ca77d26af0b76",
+      "retrieval_sha256": "39739278cf33e2032df9e9ec41ba112572d7253314f44da012efa0941f03f530",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -150,7 +150,7 @@
       "check": "canonical-compiler",
       "id": "release:fsharp:windows-x86_64:canonical-compiler",
       "platform": "windows-x86_64",
-      "retrieval_sha256": "8189a1e4b1f0047374cf0b16f462d32691dbd6ce1bc1dd79784ca77d26af0b76",
+      "retrieval_sha256": "39739278cf33e2032df9e9ec41ba112572d7253314f44da012efa0941f03f530",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -160,7 +160,7 @@
       "check": "native-wasm",
       "id": "release:fsharp:windows-x86_64:native-wasm",
       "platform": "windows-x86_64",
-      "retrieval_sha256": "8189a1e4b1f0047374cf0b16f462d32691dbd6ce1bc1dd79784ca77d26af0b76",
+      "retrieval_sha256": "39739278cf33e2032df9e9ec41ba112572d7253314f44da012efa0941f03f530",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -170,7 +170,7 @@
       "check": "target-compatibility",
       "id": "release:fsharp:windows-x86_64:target-compatibility",
       "platform": "windows-x86_64",
-      "retrieval_sha256": "8189a1e4b1f0047374cf0b16f462d32691dbd6ce1bc1dd79784ca77d26af0b76",
+      "retrieval_sha256": "39739278cf33e2032df9e9ec41ba112572d7253314f44da012efa0941f03f530",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -180,7 +180,7 @@
       "check": "kernel-rejection",
       "id": "release:fsharp:windows-x86_64:kernel-rejection",
       "platform": "windows-x86_64",
-      "retrieval_sha256": "8189a1e4b1f0047374cf0b16f462d32691dbd6ce1bc1dd79784ca77d26af0b76",
+      "retrieval_sha256": "39739278cf33e2032df9e9ec41ba112572d7253314f44da012efa0941f03f530",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -190,14 +190,14 @@
       "check": "isolation",
       "id": "release:fsharp:windows-x86_64:isolation",
       "platform": "windows-x86_64",
-      "retrieval_sha256": "8189a1e4b1f0047374cf0b16f462d32691dbd6ce1bc1dd79784ca77d26af0b76",
+      "retrieval_sha256": "39739278cf33e2032df9e9ec41ba112572d7253314f44da012efa0941f03f530",
       "status": "VERIFYING",
       "tier": "Supported"
     }
   ],
   "publication_authorized": false,
   "retrieval_files": {
-    "bindings/fsharp/src/STRling.FSharp/bin/Release/STRling.FSharp.4.0.3.nupkg": "8664ad2f74721e5221cd56fbbfd9543af202e748a67351839bae7eab0051ee61"
+    "bindings/fsharp/src/STRling.FSharp/bin/Release/STRling.FSharp.4.0.4.nupkg": "f0fec47b3e4c10810e21ce461a209516c69f46770abee6ec210558ed88550122"
   },
   "retrieval_observations": [
     {
@@ -208,33 +208,33 @@
     },
     {
       "authority": "synthetic",
-      "request_url": "https://api.nuget.org/v3-flatcontainer/strling.fsharp/4.0.3/strling.fsharp.nuspec",
-      "sha256": "fea8888f7edacb642e83fb93b6583ce738bca20c1be2f08e18e5833fa9eb91b9",
-      "size": 844
+      "request_url": "https://api.nuget.org/v3-flatcontainer/strling.fsharp/4.0.4/strling.fsharp.nuspec",
+      "sha256": "4ba28ac9021135515c7e1c33e59bd6fa7f26354f41e6d437a9573451937f2a07",
+      "size": 906
     },
     {
       "authority": "synthetic",
-      "request_url": "https://api.nuget.org/v3-flatcontainer/strling.fsharp/4.0.3/strling.fsharp.4.0.3.nupkg",
-      "sha256": "8664ad2f74721e5221cd56fbbfd9543af202e748a67351839bae7eab0051ee61",
-      "size": 15827
+      "request_url": "https://api.nuget.org/v3-flatcontainer/strling.fsharp/4.0.4/strling.fsharp.4.0.4.nupkg",
+      "sha256": "f0fec47b3e4c10810e21ce461a209516c69f46770abee6ec210558ed88550122",
+      "size": 15929
     },
     {
       "authority": "synthetic",
       "request_url": "https://evidence.example.test/release-fsharp.spdx.json",
-      "sha256": "543c8adfd9d19cb3c53555cf273e2ac1ec1afc47747e0446d7d5ea5d5d5a4835",
+      "sha256": "45fc8af161aa12dd90c2c6b1df47e5063936629143b19d09ee5f8746af8647f4",
       "size": 16747
     },
     {
       "authority": "synthetic",
       "request_url": "https://evidence.example.test/release-fsharp.intoto.json",
-      "sha256": "ac77fae4010b62d4e1cdeacc10de8e7339661bc13233314e5bcbdadbda40544c",
+      "sha256": "6b1057db8f783f87a31c349b3e53b610b61498dd3c7740f80338c777f59fccaf",
       "size": 4855
     },
     {
       "authority": "synthetic",
       "request_url": "https://evidence.example.test/bindings/fsharp/README.md",
-      "sha256": "18ab04769b122d032f7851958d855609fcc6cba4344d6bd99cab5ec6e682ebac",
-      "size": 3099
+      "sha256": "69d580bc4e245e785ef450ab3bdac2816ad0f0401ef20f23edb5f7dc198a3acf",
+      "size": 3379
     }
   ]
 }

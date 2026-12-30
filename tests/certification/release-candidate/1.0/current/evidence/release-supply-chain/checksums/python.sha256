@@ -1,4 +1,4 @@
-# surface-sha256 65e73d25339a3a494c5fb8affab7160f126c98a3a3bde6cac3a4d5c9222e2dcc
-b28fbaaaf96a20be6efdb87e61030e0ae164f8dcd4cb886224548eb2bb0f465d  bindings/python/dist/strling-4.0.3-cp312-none-manylinux_2_34_x86_64.whl
-1cbf17a5a9d8d46b5841aa43166257e4c8bd7fb62a6ee5695e07caf56d5e7324  bindings/python/dist/strling-4.0.3-cp312-none-win_amd64.whl
-6c3b0fdab8a7b787abf1b15e0ff5e43cffc824663603fbd99a6f529041745290  bindings/python/dist/strling-4.0.3.tar.gz
+# surface-sha256 141e16b79acaa80c47cdf8728f44af385f21ca2381cf556fe134820a14640707
+6b7ffa3b32d59d7852eecd0b54e197efbf7ad52f92c95cad73cffc8ed9c3d796  bindings/python/dist/strling-4.0.4-cp312-none-manylinux_2_34_x86_64.whl
+dc9dba439f78a62820a8302cf03c7b20acc36fa6f88e0fc939ff1dd91448f100  bindings/python/dist/strling-4.0.4-cp312-none-win_amd64.whl
+693a3a173a93e8fb3f9f77cfac59f7f40d75b41749268f1b44f7e8fd8b2795e4  bindings/python/dist/strling-4.0.4.tar.gz

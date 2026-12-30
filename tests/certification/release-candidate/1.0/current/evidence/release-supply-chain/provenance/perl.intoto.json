@@ -13,7 +13,7 @@
                     "release:perl",
                     "--preview"
                 ],
-                "productVersion": "4.0.3",
+                "productVersion": "4.0.4",
                 "registry": "cpan",
                 "support": {
                     "external_prerequisites": [
@@ -45,12 +45,12 @@
                         "version": "GNU Make 4.3 Built for x86_64-pc-linux-gnu Copyright (C) 1988-2020 Free Software Foundation, Inc. License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html> This is free software: you are free to change and redistribute it. There is NO WARRANTY, to the extent permitted by law."
                     },
                     {
-                        "executable_sha256": "3c035de4fbf090969421d4d5d5ec06ad939e342e79351e4f817906ff7e7e8dc8",
+                        "executable_sha256": "66a075b684cc20c6b8ce3daf539390bd1b8e15000dcf2ad575c4df762e344bc3",
                         "id": "release:perl:linux-x86_64:perl",
-                        "version": "This is perl 5, version 38, subversion 2 (v5.38.2) built for x86_64-linux-gnu-thread-multi (with 68 registered patches, see perl -V for more detail) Copyright 1987-2023, Larry Wall Perl may be copied only under the terms of either the Artistic License or the GNU General Public License, which may be found in the Perl 5 source kit. Complete documentation for Perl, including FAQ lists, should be found on this system using \"man perl\" or \"perldoc perl\". If you have access to the Internet, point your browser at https://www.perl.org/, the Perl Home Page."
+                        "version": "This is perl 5, version 38, subversion 2 (v5.38.2) built for x86_64-linux-gnu-thread-multi (with 76 registered patches, see perl -V for more detail) Copyright 1987-2023, Larry Wall Perl may be copied only under the terms of either the Artistic License or the GNU General Public License, which may be found in the Perl 5 source kit. Complete documentation for Perl, including FAQ lists, should be found on this system using \"man perl\" or \"perldoc perl\". If you have access to the Internet, point your browser at https://www.perl.org/, the Perl Home Page."
                     },
                     {
-                        "executable_sha256": "e50d468e8b0adfb05733f5b87b3cff34829c4a8c1aea50c865aa8bdfe4bb150f",
+                        "executable_sha256": "665275d9e92ca17f6d04903b20c235ff1071d121c0a920ce1e08b6f234c7091a",
                         "id": "release:perl:linux-x86_64:python",
                         "version": "Python 3.12.3"
                     }
@@ -59,13 +59,13 @@
             "resolvedDependencies": [
                 {
                     "digest": {
-                        "gitCommit": "d01ac3785736ad552c90f00b4ca13c0e2e5c9c62"
+                        "gitCommit": "67d5f6ad079ce58dabd39ded07097365b1fbcdc5"
                     },
-                    "uri": "git+https://github.com/strling-lang/strling@d01ac3785736ad552c90f00b4ca13c0e2e5c9c62"
+                    "uri": "git+https://github.com/strling-lang/strling@67d5f6ad079ce58dabd39ded07097365b1fbcdc5"
                 },
                 {
                     "digest": {
-                        "sha256": "66a72d2d54a3eafcb7a3ec1c4afc26dbe2260d3772db6ec092c9bbd8cdf57353"
+                        "sha256": "1bab8b186589d0fee9a1f6c575fa3082954bb923fa7547b19cda6c92f73dee27"
                     },
                     "uri": "strling:dependency-root:perl-cpan"
                 }
@@ -77,7 +77,7 @@
             },
             "metadata": {
                 "finishedOn": "1970-01-01T00:00:00Z",
-                "invocationId": "d01ac3785736ad552c90f00b4ca13c0e2e5c9c62:release:perl",
+                "invocationId": "67d5f6ad079ce58dabd39ded07097365b1fbcdc5:release:perl",
                 "startedOn": "1970-01-01T00:00:00Z"
             }
         }
@@ -86,9 +86,9 @@
     "subject": [
         {
             "digest": {
-                "sha256": "ca35071b2b23cec7598fde149f2ae90bd11f07a61bfc1c8e0c83198ed8fe8bcd"
+                "sha256": "dd9ce689a17ba408ff6ae0b273c63b8d26228dd3fa75cee6b9da9180d27cb482"
             },
-            "name": "bindings/perl/STRling-4.0.3.tar.gz"
+            "name": "bindings/perl/STRling-4.0.4.tar.gz"
         }
     ]
 }

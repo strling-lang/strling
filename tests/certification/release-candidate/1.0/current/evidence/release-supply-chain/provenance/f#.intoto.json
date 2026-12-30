@@ -12,7 +12,7 @@
                     "--artifact-id",
                     "release:fsharp"
                 ],
-                "productVersion": "4.0.3",
+                "productVersion": "4.0.4",
                 "registry": "nuget.org",
                 "support": {
                     "external_prerequisites": [
@@ -48,14 +48,14 @@
                         "version": "Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35213 for x64 Copyright (C) Microsoft Corporation. All rights reserved. usage: cl [ option... ] filename... [ /link linkoption... ]"
                     },
                     {
-                        "executable_sha256": "0a1b7ca731245de1f267a9c3c4d1ef8705e0821923fcdd6e0d61c31132f51240",
+                        "executable_sha256": "64a0b49be5cce1c90c1d980fc195eb851be503fc6c66a314df5ccfd06308b0cd",
                         "id": "release:fsharp:windows-x86_64:dotnet",
                         "version": "9.0.302"
                     },
                     {
-                        "executable_sha256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+                        "executable_sha256": "d94d9d6431f66153e03b24dec580fe55eeca94e83ae0d4542a92b6ab244ccf35",
                         "id": "release:fsharp:windows-x86_64:python",
-                        "version": "Python 3.12.10"
+                        "version": "Python 3.12.16"
                     },
                     {
                         "executable_sha256": "9e7863a6ea57c70e875d25c5818e0f836bd8da60b07f64a578298f0064144626",
@@ -67,13 +67,13 @@
             "resolvedDependencies": [
                 {
                     "digest": {
-                        "gitCommit": "d01ac3785736ad552c90f00b4ca13c0e2e5c9c62"
+                        "gitCommit": "67d5f6ad079ce58dabd39ded07097365b1fbcdc5"
                     },
-                    "uri": "git+https://github.com/strling-lang/strling@d01ac3785736ad552c90f00b4ca13c0e2e5c9c62"
+                    "uri": "git+https://github.com/strling-lang/strling@67d5f6ad079ce58dabd39ded07097365b1fbcdc5"
                 },
                 {
                     "digest": {
-                        "sha256": "4feccdc70c9c7b62650a438cc79d77eb9589fe05669375e7c653907bfe681236"
+                        "sha256": "91025458249d16ea47e21b661f0a493f99ae7032ea6740a6f673ab8f23382580"
                     },
                     "uri": "strling:dependency-root:fsharp-nuget"
                 }
@@ -85,7 +85,7 @@
             },
             "metadata": {
                 "finishedOn": "1970-01-01T00:00:00Z",
-                "invocationId": "d01ac3785736ad552c90f00b4ca13c0e2e5c9c62:release:fsharp",
+                "invocationId": "67d5f6ad079ce58dabd39ded07097365b1fbcdc5:release:fsharp",
                 "startedOn": "1970-01-01T00:00:00Z"
             }
         }
@@ -94,9 +94,9 @@
     "subject": [
         {
             "digest": {
-                "sha256": "8664ad2f74721e5221cd56fbbfd9543af202e748a67351839bae7eab0051ee61"
+                "sha256": "f0fec47b3e4c10810e21ce461a209516c69f46770abee6ec210558ed88550122"
             },
-            "name": "bindings/fsharp/src/STRling.FSharp/bin/Release/STRling.FSharp.4.0.3.nupkg"
+            "name": "bindings/fsharp/src/STRling.FSharp/bin/Release/STRling.FSharp.4.0.4.nupkg"
         }
     ]
 }

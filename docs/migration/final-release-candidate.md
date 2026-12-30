@@ -1,4 +1,22 @@
-# STRling 4.0.3 fix-forward certification
+# STRling 4.0.4 candidate certification
+
+The isolated reader verified source `67d5f6ad079ce58dabd39ded07097365b1fbcdc5`
+and its [publication handoff](final-release-candidate-handoff.json).
+The signed candidate root is
+`c15be6d01a8e25ba621069b16e098829d032fee90ddb07420840a9becbbdb8cf`.
+The nested package root is
+`ec76ebf7c23f654b409a6e66b34459f8a3a0fecb91a32240a2bfe4a02d7a645e`.
+
+Full and fresh no-reuse Release each passed 125 operations and recorded the
+approved VSCE license waiver through January 28, 2027. All 17 staged routes,
+15 Supported consumer scopes and six Preview documentation suites passed.
+The 256 staged checks include 24 deferred ConanCenter obligations. Public
+verification of the 232 applicable obligations follows authorized publication.
+
+The [previous task record](https://github.com/strling-lang/strling/blob/67d5f6ad079ce58dabd39ded07097365b1fbcdc5/docs/migration/records/final-release-candidate.yaml)
+and the certificate at that revision retain their original 4.0.3 scope.
+
+## STRling 4.0.3 fix-forward certification
 
 **STRling 4.0.3 is officially released and independently publicly verified.**
 

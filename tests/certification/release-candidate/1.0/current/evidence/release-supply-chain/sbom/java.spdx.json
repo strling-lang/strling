@@ -5,13 +5,13 @@
             "annotationDate": "1970-01-01T00:00:00Z",
             "annotationType": "OTHER",
             "annotator": "Tool: strling-release-supply-chain",
-            "comment": "{\"id\":\"java-maven\",\"inputs\":[{\"path\":\"bindings/java/pom.xml\",\"sha256\":\"0c4dd5dc71d0a1c8189245e85a3be88fa215df490a0a294b949ab091468a3b99\"}],\"policy\":{\"ecosystem\":\"maven\",\"integrity_mode\":\"direct_pins\",\"risk_mode\":\"osv_scan\"},\"resolved_components\":[{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"io.github.strling-lang:strling-jvm\",\"reported_license\":\"Apache-2.0\",\"selected_license\":null,\"version\":\"4.0.3\"},{\"classification\":\"scoped_permitted\",\"disposition_id\":\"LIC-MAVEN-JAVA-JUNIT-API-5.10.1\",\"distribution_scope\":\"non-distributed-build-test\",\"name\":\"org.junit.jupiter:junit-jupiter-api\",\"reported_license\":\"EPL-2.0\",\"selected_license\":null,\"version\":\"5.10.1\"},{\"classification\":\"scoped_permitted\",\"disposition_id\":\"LIC-MAVEN-JAVA-JUNIT-ENGINE-5.10.1\",\"distribution_scope\":\"non-distributed-build-test\",\"name\":\"org.junit.jupiter:junit-jupiter-engine\",\"reported_license\":\"EPL-2.0\",\"selected_license\":null,\"version\":\"5.10.1\"},{\"classification\":\"scoped_permitted\",\"disposition_id\":\"LIC-MAVEN-JAVA-JUNIT-PARAMS-5.10.1\",\"distribution_scope\":\"non-distributed-build-test\",\"name\":\"org.junit.jupiter:junit-jupiter-params\",\"reported_license\":\"EPL-2.0\",\"selected_license\":null,\"version\":\"5.10.1\"}],\"resolved_without_external\":false,\"risk_evidence_sha256\":\"1c561ad6bd53490d03ac4157a1d2739a7d21f1bbcd226414ca00d920d49894e1\"}"
+            "comment": "{\"id\":\"java-maven\",\"inputs\":[{\"path\":\"bindings/java/pom.xml\",\"sha256\":\"1f4fbc079b200223a9203ce9c2ef61978557f36bf6e9d0d799abbd3a86e48b52\"}],\"policy\":{\"ecosystem\":\"maven\",\"integrity_mode\":\"direct_pins\",\"risk_mode\":\"osv_scan\"},\"resolved_components\":[{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"io.github.strling-lang:strling-jvm\",\"reported_license\":\"Apache-2.0\",\"selected_license\":null,\"version\":\"4.0.4\"},{\"classification\":\"scoped_permitted\",\"disposition_id\":\"LIC-MAVEN-JAVA-JUNIT-API-5.10.1\",\"distribution_scope\":\"non-distributed-build-test\",\"name\":\"org.junit.jupiter:junit-jupiter-api\",\"reported_license\":\"EPL-2.0\",\"selected_license\":null,\"version\":\"5.10.1\"},{\"classification\":\"scoped_permitted\",\"disposition_id\":\"LIC-MAVEN-JAVA-JUNIT-ENGINE-5.10.1\",\"distribution_scope\":\"non-distributed-build-test\",\"name\":\"org.junit.jupiter:junit-jupiter-engine\",\"reported_license\":\"EPL-2.0\",\"selected_license\":null,\"version\":\"5.10.1\"},{\"classification\":\"scoped_permitted\",\"disposition_id\":\"LIC-MAVEN-JAVA-JUNIT-PARAMS-5.10.1\",\"distribution_scope\":\"non-distributed-build-test\",\"name\":\"org.junit.jupiter:junit-jupiter-params\",\"reported_license\":\"EPL-2.0\",\"selected_license\":null,\"version\":\"5.10.1\"}],\"resolved_without_external\":false,\"risk_evidence_sha256\":\"f5c00908eede6872cf1fc18b518a5f1084dec4717487147713c026f55413e826\"}"
         },
         {
             "annotationDate": "1970-01-01T00:00:00Z",
             "annotationType": "OTHER",
             "annotator": "Tool: strling-release-supply-chain",
-            "comment": "{\"id\":\"jvm-maven\",\"inputs\":[{\"path\":\"bindings/jvm/pom.xml\",\"sha256\":\"4f88ed95d32dbb42d0fed0e9f41a2edf7bcab21fd993af566c0fe6cd312739e7\"}],\"policy\":{\"ecosystem\":\"maven\",\"integrity_mode\":\"direct_pins\",\"risk_mode\":\"osv_scan\"},\"resolved_components\":[{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"com.fasterxml.jackson.core:jackson-databind\",\"reported_license\":\"Apache-2.0\",\"selected_license\":null,\"version\":\"2.18.11\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"net.java.dev.jna:jna\",\"reported_license\":\"Apache-2.0 OR LGPL-2.1-or-later\",\"selected_license\":null,\"version\":\"5.19.1\"},{\"classification\":\"scoped_permitted\",\"disposition_id\":\"LIC-MAVEN-JVM-JUNIT-JUPITER-5.10.1\",\"distribution_scope\":\"non-distributed-build-test\",\"name\":\"org.junit.jupiter:junit-jupiter\",\"reported_license\":\"EPL-2.0\",\"selected_license\":null,\"version\":\"5.10.1\"}],\"resolved_without_external\":false,\"risk_evidence_sha256\":\"5672bc3a0842e83f04176f25c7f25f72804fae88b67e6c7b3eed3f5ee0b4be49\"}"
+            "comment": "{\"id\":\"jvm-maven\",\"inputs\":[{\"path\":\"bindings/jvm/pom.xml\",\"sha256\":\"27d13f49a62f55425b60f2ed8ce23965725cb196b90c2d3fac0331ecddf8c491\"}],\"policy\":{\"ecosystem\":\"maven\",\"integrity_mode\":\"direct_pins\",\"risk_mode\":\"osv_scan\"},\"resolved_components\":[{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"com.fasterxml.jackson.core:jackson-databind\",\"reported_license\":\"Apache-2.0\",\"selected_license\":null,\"version\":\"2.18.11\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"net.java.dev.jna:jna\",\"reported_license\":\"Apache-2.0 OR LGPL-2.1-or-later\",\"selected_license\":null,\"version\":\"5.19.1\"},{\"classification\":\"scoped_permitted\",\"disposition_id\":\"LIC-MAVEN-JVM-JUNIT-JUPITER-5.10.1\",\"distribution_scope\":\"non-distributed-build-test\",\"name\":\"org.junit.jupiter:junit-jupiter\",\"reported_license\":\"EPL-2.0\",\"selected_license\":null,\"version\":\"5.10.1\"}],\"resolved_without_external\":false,\"risk_evidence_sha256\":\"5672bc3a0842e83f04176f25c7f25f72804fae88b67e6c7b3eed3f5ee0b4be49\"}"
         }
     ],
     "creationInfo": {
@@ -25,18 +25,18 @@
     "documentDescribes": [
         "SPDXRef-Package"
     ],
-    "documentNamespace": "https://strling.dev/sbom/java/612d52c1230ba583224185e1f58a9ba6bc4affb938e18fc4957a19aa762cd8ad",
+    "documentNamespace": "https://strling.dev/sbom/java/abe08bed95f3865b95ba047b48451b297ff8eb555b0370baff8e270876f9ccce",
     "files": [
         {
             "SPDXID": "SPDXRef-File-1",
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "0c4dd5dc71d0a1c8189245e85a3be88fa215df490a0a294b949ab091468a3b99"
+                    "checksumValue": "1f4fbc079b200223a9203ce9c2ef61978557f36bf6e9d0d799abbd3a86e48b52"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "af870bb6433eaa97cfe355ba8c3cb30e35d37bf9"
+                    "checksumValue": "7d74284c36f3214410fb66608614cecff94aba3b"
                 }
             ],
             "copyrightText": "NOASSERTION",
@@ -59,7 +59,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/META-INF/LICENSE",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/META-INF/LICENSE",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -78,7 +78,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/allclasses-index.html",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/allclasses-index.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -97,7 +97,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/allpackages-index.html",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/allpackages-index.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -116,7 +116,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/com/strling/Compiler.html",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/com/strling/Compiler.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -135,7 +135,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/com/strling/SourceCompileOptions.Builder.html",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/com/strling/SourceCompileOptions.Builder.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -154,7 +154,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/com/strling/SourceCompileOptions.html",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/com/strling/SourceCompileOptions.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -173,7 +173,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/com/strling/Strling.html",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/com/strling/Strling.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -192,7 +192,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/com/strling/package-summary.html",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/com/strling/package-summary.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -211,7 +211,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/com/strling/package-tree.html",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/com/strling/package-tree.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -230,7 +230,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/com/strling/simply/Essential.html",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/com/strling/simply/Essential.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -249,7 +249,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/com/strling/simply/Pattern.html",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/com/strling/simply/Pattern.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -268,7 +268,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/com/strling/simply/STRlingError.html",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/com/strling/simply/STRlingError.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -287,7 +287,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/com/strling/simply/Simply.html",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/com/strling/simply/Simply.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -306,7 +306,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/com/strling/simply/SimplyBuilder.Value.html",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/com/strling/simply/SimplyBuilder.Value.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -325,7 +325,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/com/strling/simply/SimplyBuilder.html",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/com/strling/simply/SimplyBuilder.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -344,7 +344,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/com/strling/simply/package-summary.html",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/com/strling/simply/package-summary.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -363,7 +363,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/com/strling/simply/package-tree.html",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/com/strling/simply/package-tree.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -374,15 +374,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "024bd423a3a6506ee237eb9f81962843f952a41e7d89536350c86493a4fc4b8e"
+                    "checksumValue": "812c09e0d11aae7e2a0e717d447e4a2942a3a38e5bdc7d92aca53608f49a5aa0"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "6bc2aa07792fda401455517c6a63a67c1d98ce96"
+                    "checksumValue": "de38e1f5f24feca21e94e692d0381b0a1a7b2e6c"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/constant-values.html",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/constant-values.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -401,7 +401,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/copy.svg",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/copy.svg",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -420,7 +420,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/element-list",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/element-list",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -439,7 +439,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/help-doc.html",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/help-doc.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -458,7 +458,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/index-all.html",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/index-all.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -477,7 +477,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/index.html",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/index.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -496,7 +496,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/legal/ADDITIONAL_LICENSE_INFO",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/legal/ADDITIONAL_LICENSE_INFO",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -515,7 +515,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/legal/ASSEMBLY_EXCEPTION",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/legal/ASSEMBLY_EXCEPTION",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -534,7 +534,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/legal/LICENSE",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/legal/LICENSE",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -553,7 +553,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/legal/jquery.md",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/legal/jquery.md",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -572,7 +572,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/legal/jqueryUI.md",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/legal/jqueryUI.md",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -591,7 +591,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/link.svg",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/link.svg",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -610,7 +610,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/member-search-index.js",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/member-search-index.js",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -629,7 +629,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/module-search-index.js",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/module-search-index.js",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -648,7 +648,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/overview-summary.html",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/overview-summary.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -667,7 +667,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/overview-tree.html",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/overview-tree.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -686,7 +686,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/package-search-index.js",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/package-search-index.js",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -705,7 +705,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/resources/glass.png",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/resources/glass.png",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -724,7 +724,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/resources/x.png",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/resources/x.png",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -743,7 +743,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/script-dir/jquery-3.7.1.min.js",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/script-dir/jquery-3.7.1.min.js",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -762,7 +762,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/script-dir/jquery-ui.min.css",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/script-dir/jquery-ui.min.css",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -781,7 +781,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/script-dir/jquery-ui.min.js",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/script-dir/jquery-ui.min.js",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -800,7 +800,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/script.js",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/script.js",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -819,7 +819,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/search-page.js",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/search-page.js",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -838,7 +838,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/search.html",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/search.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -857,7 +857,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/search.js",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/search.js",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -876,7 +876,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/serialized-form.html",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/serialized-form.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -895,7 +895,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/stylesheet.css",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/stylesheet.css",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -914,7 +914,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/tag-search-index.js",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/tag-search-index.js",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -933,7 +933,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-javadoc.jar!/type-search-index.js",
+            "fileName": "bindings/java/target/strling-4.0.4-javadoc.jar!/type-search-index.js",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -952,7 +952,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-sources.jar!/META-INF/LICENSE",
+            "fileName": "bindings/java/target/strling-4.0.4-sources.jar!/META-INF/LICENSE",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -971,7 +971,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-sources.jar!/com/strling/Compiler.java",
+            "fileName": "bindings/java/target/strling-4.0.4-sources.jar!/com/strling/Compiler.java",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -990,7 +990,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-sources.jar!/com/strling/SourceCompileOptions.java",
+            "fileName": "bindings/java/target/strling-4.0.4-sources.jar!/com/strling/SourceCompileOptions.java",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1001,15 +1001,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "8639bc94f3ad45a24570dac66b16a3869be578c7fa99aa9c1a7f4819e8fd477d"
+                    "checksumValue": "41702ac7b8b8e4c3e08e2da2df1755f17f44a9299eb6bea298c02eace58cc80a"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "3ccd14df72eb64e4e33f0eff8f915e997a22f5bb"
+                    "checksumValue": "1462dc6c744acafdf8286b0239d7bf4d6533edd5"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-sources.jar!/com/strling/Strling.java",
+            "fileName": "bindings/java/target/strling-4.0.4-sources.jar!/com/strling/Strling.java",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1028,7 +1028,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-sources.jar!/com/strling/simply/Essential.java",
+            "fileName": "bindings/java/target/strling-4.0.4-sources.jar!/com/strling/simply/Essential.java",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1047,7 +1047,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-sources.jar!/com/strling/simply/Pattern.java",
+            "fileName": "bindings/java/target/strling-4.0.4-sources.jar!/com/strling/simply/Pattern.java",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1066,7 +1066,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-sources.jar!/com/strling/simply/STRlingError.java",
+            "fileName": "bindings/java/target/strling-4.0.4-sources.jar!/com/strling/simply/STRlingError.java",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1085,7 +1085,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-sources.jar!/com/strling/simply/Simply.java",
+            "fileName": "bindings/java/target/strling-4.0.4-sources.jar!/com/strling/simply/Simply.java",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1104,7 +1104,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3-sources.jar!/com/strling/simply/SimplyBuilder.java",
+            "fileName": "bindings/java/target/strling-4.0.4-sources.jar!/com/strling/simply/SimplyBuilder.java",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1123,7 +1123,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3.jar!/META-INF/LICENSE",
+            "fileName": "bindings/java/target/strling-4.0.4.jar!/META-INF/LICENSE",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1142,7 +1142,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3.jar!/META-INF/MANIFEST.MF",
+            "fileName": "bindings/java/target/strling-4.0.4.jar!/META-INF/MANIFEST.MF",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1153,15 +1153,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "2d74d97bf0ebba1abf2c597a9549e7cb706f3e694d55c7b232ee9ba41cce17d5"
+                    "checksumValue": "0562a151e50463b7a4210c10c24c3ba11c4e85656334f1d1c08dbe32e461e17b"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "4d64da644287b88dbd5f6b114b5ee99718fcddf7"
+                    "checksumValue": "090abbf48415002788c3a4aaa5db01ca24622324"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3.jar!/META-INF/maven/io.github.strling-lang/strling/pom.properties",
+            "fileName": "bindings/java/target/strling-4.0.4.jar!/META-INF/maven/io.github.strling-lang/strling/pom.properties",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1172,15 +1172,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "0c4dd5dc71d0a1c8189245e85a3be88fa215df490a0a294b949ab091468a3b99"
+                    "checksumValue": "1f4fbc079b200223a9203ce9c2ef61978557f36bf6e9d0d799abbd3a86e48b52"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "af870bb6433eaa97cfe355ba8c3cb30e35d37bf9"
+                    "checksumValue": "7d74284c36f3214410fb66608614cecff94aba3b"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3.jar!/META-INF/maven/io.github.strling-lang/strling/pom.xml",
+            "fileName": "bindings/java/target/strling-4.0.4.jar!/META-INF/maven/io.github.strling-lang/strling/pom.xml",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1199,7 +1199,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3.jar!/com/strling/Compiler.class",
+            "fileName": "bindings/java/target/strling-4.0.4.jar!/com/strling/Compiler.class",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1218,7 +1218,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3.jar!/com/strling/SourceCompileOptions$Builder.class",
+            "fileName": "bindings/java/target/strling-4.0.4.jar!/com/strling/SourceCompileOptions$Builder.class",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1237,7 +1237,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3.jar!/com/strling/SourceCompileOptions.class",
+            "fileName": "bindings/java/target/strling-4.0.4.jar!/com/strling/SourceCompileOptions.class",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1248,15 +1248,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "e372d70ddd907753277099d7f8806316f313a0262bb3e01ef44d1cd7c1c02fc0"
+                    "checksumValue": "905d251fdd357dfcb56200f77c15a9dcc4bb7bc234d9fee01f2432a4b2f612a3"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "e037e14778ddb8fd536b6c7f52670fe866157d76"
+                    "checksumValue": "0c655de76cd6b2151daea5008b033c567061da17"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3.jar!/com/strling/Strling.class",
+            "fileName": "bindings/java/target/strling-4.0.4.jar!/com/strling/Strling.class",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1275,7 +1275,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3.jar!/com/strling/simply/Essential.class",
+            "fileName": "bindings/java/target/strling-4.0.4.jar!/com/strling/simply/Essential.class",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1294,7 +1294,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3.jar!/com/strling/simply/Pattern$Context.class",
+            "fileName": "bindings/java/target/strling-4.0.4.jar!/com/strling/simply/Pattern$Context.class",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1313,7 +1313,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3.jar!/com/strling/simply/Pattern$Recipe.class",
+            "fileName": "bindings/java/target/strling-4.0.4.jar!/com/strling/simply/Pattern$Recipe.class",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1332,7 +1332,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3.jar!/com/strling/simply/Pattern.class",
+            "fileName": "bindings/java/target/strling-4.0.4.jar!/com/strling/simply/Pattern.class",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1351,7 +1351,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3.jar!/com/strling/simply/STRlingError.class",
+            "fileName": "bindings/java/target/strling-4.0.4.jar!/com/strling/simply/STRlingError.class",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1370,7 +1370,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3.jar!/com/strling/simply/Simply.class",
+            "fileName": "bindings/java/target/strling-4.0.4.jar!/com/strling/simply/Simply.class",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1389,7 +1389,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3.jar!/com/strling/simply/SimplyBuilder$Value.class",
+            "fileName": "bindings/java/target/strling-4.0.4.jar!/com/strling/simply/SimplyBuilder$Value.class",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1408,7 +1408,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/java/target/strling-4.0.3.jar!/com/strling/simply/SimplyBuilder.class",
+            "fileName": "bindings/java/target/strling-4.0.4.jar!/com/strling/simply/SimplyBuilder.class",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1419,11 +1419,11 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "4f88ed95d32dbb42d0fed0e9f41a2edf7bcab21fd993af566c0fe6cd312739e7"
+                    "checksumValue": "27d13f49a62f55425b60f2ed8ce23965725cb196b90c2d3fac0331ecddf8c491"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "d7af47710f50d115515c42773b35ab94df62a8dd"
+                    "checksumValue": "641fceda44d52059115e15959e18865df00bd52a"
                 }
             ],
             "copyrightText": "NOASSERTION",
@@ -1446,7 +1446,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/META-INF/LICENSE",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/META-INF/LICENSE",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1465,7 +1465,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/allclasses-index.html",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/allclasses-index.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1484,7 +1484,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/allpackages-index.html",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/allpackages-index.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1503,7 +1503,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/com/strling/jvm/AbiMismatchException.html",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/com/strling/jvm/AbiMismatchException.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1522,7 +1522,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/com/strling/jvm/ClosedClientException.html",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/com/strling/jvm/ClosedClientException.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1541,7 +1541,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/com/strling/jvm/NativeAdapterException.html",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/com/strling/jvm/NativeAdapterException.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1560,7 +1560,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/com/strling/jvm/NativeClient.html",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/com/strling/jvm/NativeClient.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1579,7 +1579,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/com/strling/jvm/NativeLoadException.html",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/com/strling/jvm/NativeLoadException.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1598,7 +1598,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/com/strling/jvm/ProtocolException.html",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/com/strling/jvm/ProtocolException.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1617,7 +1617,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/com/strling/jvm/TransportException.html",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/com/strling/jvm/TransportException.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1636,7 +1636,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/com/strling/jvm/package-summary.html",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/com/strling/jvm/package-summary.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1655,7 +1655,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/com/strling/jvm/package-tree.html",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/com/strling/jvm/package-tree.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1674,7 +1674,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/constant-values.html",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/constant-values.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1693,7 +1693,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/copy.svg",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/copy.svg",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1712,7 +1712,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/element-list",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/element-list",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1731,7 +1731,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/help-doc.html",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/help-doc.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1750,7 +1750,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/index-all.html",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/index-all.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1769,7 +1769,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/index.html",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/index.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1788,7 +1788,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/legal/ADDITIONAL_LICENSE_INFO",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/legal/ADDITIONAL_LICENSE_INFO",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1807,7 +1807,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/legal/ASSEMBLY_EXCEPTION",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/legal/ASSEMBLY_EXCEPTION",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1826,7 +1826,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/legal/LICENSE",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/legal/LICENSE",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1845,7 +1845,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/legal/jquery.md",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/legal/jquery.md",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1864,7 +1864,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/legal/jqueryUI.md",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/legal/jqueryUI.md",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1883,7 +1883,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/link.svg",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/link.svg",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1902,7 +1902,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/member-search-index.js",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/member-search-index.js",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1921,7 +1921,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/module-search-index.js",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/module-search-index.js",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1940,7 +1940,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/overview-tree.html",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/overview-tree.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1959,7 +1959,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/package-search-index.js",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/package-search-index.js",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1978,7 +1978,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/resources/glass.png",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/resources/glass.png",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1997,7 +1997,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/resources/x.png",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/resources/x.png",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2016,7 +2016,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/script-dir/jquery-3.7.1.min.js",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/script-dir/jquery-3.7.1.min.js",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2035,7 +2035,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/script-dir/jquery-ui.min.css",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/script-dir/jquery-ui.min.css",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2054,7 +2054,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/script-dir/jquery-ui.min.js",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/script-dir/jquery-ui.min.js",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2073,7 +2073,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/script.js",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/script.js",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2092,7 +2092,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/search-page.js",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/search-page.js",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2111,7 +2111,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/search.html",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/search.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2130,7 +2130,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/search.js",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/search.js",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2149,7 +2149,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/serialized-form.html",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/serialized-form.html",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2168,7 +2168,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/stylesheet.css",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/stylesheet.css",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2187,7 +2187,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/tag-search-index.js",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/tag-search-index.js",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2206,7 +2206,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-javadoc.jar!/type-search-index.js",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-javadoc.jar!/type-search-index.js",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2225,7 +2225,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-sources.jar!/META-INF/LICENSE",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-sources.jar!/META-INF/LICENSE",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2244,7 +2244,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-sources.jar!/com/strling/jvm/AbiMismatchException.java",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-sources.jar!/com/strling/jvm/AbiMismatchException.java",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2263,7 +2263,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-sources.jar!/com/strling/jvm/ClosedClientException.java",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-sources.jar!/com/strling/jvm/ClosedClientException.java",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2282,7 +2282,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-sources.jar!/com/strling/jvm/InteropLibrary.java",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-sources.jar!/com/strling/jvm/InteropLibrary.java",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2301,7 +2301,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-sources.jar!/com/strling/jvm/NativeAdapterException.java",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-sources.jar!/com/strling/jvm/NativeAdapterException.java",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2312,15 +2312,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "90754af5c72c76cf7635c969b6529c50eaa9d9db62b3ca8ce3edac8720a22e87"
+                    "checksumValue": "6a580af70c8c8ee4290a4124d30391410c042c6f395e982593aca6424aaa739a"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "e3148f08c8c96abb709ba985c911c78e00429afa"
+                    "checksumValue": "1512a90d634ba2b620475730d0ede4d365796a15"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-sources.jar!/com/strling/jvm/NativeClient.java",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-sources.jar!/com/strling/jvm/NativeClient.java",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2339,7 +2339,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-sources.jar!/com/strling/jvm/NativeLoadException.java",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-sources.jar!/com/strling/jvm/NativeLoadException.java",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2358,7 +2358,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-sources.jar!/com/strling/jvm/ProtocolException.java",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-sources.jar!/com/strling/jvm/ProtocolException.java",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2377,7 +2377,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3-sources.jar!/com/strling/jvm/TransportException.java",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4-sources.jar!/com/strling/jvm/TransportException.java",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2396,7 +2396,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3.jar!/META-INF/LICENSE",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4.jar!/META-INF/LICENSE",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2415,7 +2415,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3.jar!/META-INF/MANIFEST.MF",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4.jar!/META-INF/MANIFEST.MF",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2434,7 +2434,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3.jar!/com/strling/jvm/AbiMismatchException.class",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4.jar!/com/strling/jvm/AbiMismatchException.class",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2453,7 +2453,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3.jar!/com/strling/jvm/ClosedClientException.class",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4.jar!/com/strling/jvm/ClosedClientException.class",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2472,7 +2472,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3.jar!/com/strling/jvm/InteropLibrary$OwnedBytes.class",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4.jar!/com/strling/jvm/InteropLibrary$OwnedBytes.class",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2491,7 +2491,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3.jar!/com/strling/jvm/InteropLibrary$SizeT.class",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4.jar!/com/strling/jvm/InteropLibrary$SizeT.class",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2510,7 +2510,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3.jar!/com/strling/jvm/InteropLibrary.class",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4.jar!/com/strling/jvm/InteropLibrary.class",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2529,7 +2529,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3.jar!/com/strling/jvm/NativeAdapterException.class",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4.jar!/com/strling/jvm/NativeAdapterException.class",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2540,15 +2540,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "8d0a0a26d1877667b0eace9f62c7913311ff86b6c1fc8bc3d0589626144e9968"
+                    "checksumValue": "d944892e8799a1ad62eb0dc717436d25a25ea4240ffcfbc412e0906a206647cf"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "6feed2eab126cdeaac312cb5128fd3f20f5455d6"
+                    "checksumValue": "df7d5aa63e81efd67b99d8dc4fca4fce8ff51024"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3.jar!/com/strling/jvm/NativeClient.class",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4.jar!/com/strling/jvm/NativeClient.class",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2567,7 +2567,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3.jar!/com/strling/jvm/NativeLoadException.class",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4.jar!/com/strling/jvm/NativeLoadException.class",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2586,7 +2586,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3.jar!/com/strling/jvm/ProtocolException.class",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4.jar!/com/strling/jvm/ProtocolException.class",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2605,7 +2605,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/jvm/target/strling-jvm-4.0.3.jar!/com/strling/jvm/TransportException.class",
+            "fileName": "bindings/jvm/target/strling-jvm-4.0.4.jar!/com/strling/jvm/TransportException.class",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2619,7 +2619,7 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "612d52c1230ba583224185e1f58a9ba6bc4affb938e18fc4957a19aa762cd8ad"
+                    "checksumValue": "abe08bed95f3865b95ba047b48451b297ff8eb555b0370baff8e270876f9ccce"
                 }
             ],
             "copyrightText": "NOASSERTION",
@@ -2636,12 +2636,12 @@
             "licenseDeclared": "Apache-2.0",
             "name": "io.github.strling-lang:strling",
             "packageVerificationCode": {
-                "packageVerificationCodeValue": "302e1bdc3c55af96bf0c1f062665c57b6371eaf7"
+                "packageVerificationCodeValue": "b0c939720d2ae54dcf9dff5ff7937000cfac5cac"
             },
-            "versionInfo": "4.0.3"
+            "versionInfo": "4.0.4"
         },
         {
-            "SPDXID": "SPDXRef-Dependency-1-9765affa665f",
+            "SPDXID": "SPDXRef-Dependency-1-fd4d1b61702c",
             "annotations": [
                 {
                     "annotationDate": "1970-01-01T00:00:00Z",
@@ -2655,7 +2655,7 @@
             "externalRefs": [
                 {
                     "referenceCategory": "OTHER",
-                    "referenceLocator": "{\"dependency_root\":\"java-maven\",\"ecosystem\":\"maven\",\"name\":\"io.github.strling-lang:strling-jvm\",\"version\":\"4.0.3\"}",
+                    "referenceLocator": "{\"dependency_root\":\"java-maven\",\"ecosystem\":\"maven\",\"name\":\"io.github.strling-lang:strling-jvm\",\"version\":\"4.0.4\"}",
                     "referenceType": "strling-dependency-coordinate"
                 }
             ],
@@ -2663,7 +2663,7 @@
             "licenseConcluded": "Apache-2.0",
             "licenseDeclared": "Apache-2.0",
             "name": "io.github.strling-lang:strling-jvm",
-            "versionInfo": "4.0.3"
+            "versionInfo": "4.0.4"
         },
         {
             "SPDXID": "SPDXRef-Dependency-2-0ee4f4efc594",
@@ -3503,7 +3503,7 @@
             "spdxElementId": "SPDXRef-Package"
         },
         {
-            "relatedSpdxElement": "SPDXRef-Dependency-1-9765affa665f",
+            "relatedSpdxElement": "SPDXRef-Dependency-1-fd4d1b61702c",
             "relationshipType": "DEPENDS_ON",
             "spdxElementId": "SPDXRef-Package"
         },

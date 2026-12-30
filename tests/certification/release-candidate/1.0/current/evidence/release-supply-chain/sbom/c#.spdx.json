@@ -5,13 +5,13 @@
             "annotationDate": "1970-01-01T00:00:00Z",
             "annotationType": "OTHER",
             "annotator": "Tool: strling-release-supply-chain",
-            "comment": "{\"id\":\"csharp-nuget\",\"inputs\":[{\"path\":\"bindings/csharp/src/STRling/STRling.csproj\",\"sha256\":\"c2ab7bf2a6461f12818a734cf0ea7587ac4a2c32577737673492170a94e17a52\"},{\"path\":\"bindings/csharp/src/STRling.Cli/STRling.Cli.csproj\",\"sha256\":\"092697625b7e5ec03847d92cd17e726f59e5fcd1bb2efc6664a0181d7d21337a\"},{\"path\":\"bindings/csharp/tests/STRling.Tests/STRling.Tests.csproj\",\"sha256\":\"bb50c7778739372348464a0f50abe156cabb5ccfaee8ab8efbb4f17701a2e744\"}],\"policy\":{\"ecosystem\":\"nuget\",\"integrity_mode\":\"inventory_only\",\"risk_mode\":\"osv_scan\"},\"resolved_components\":[{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"Microsoft.NET.Test.Sdk\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"17.12.0\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"coverlet.collector\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"6.0.2\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"xunit\",\"reported_license\":\"Apache-2.0\",\"selected_license\":null,\"version\":\"2.9.2\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"xunit.runner.visualstudio\",\"reported_license\":\"Apache-2.0\",\"selected_license\":null,\"version\":\"2.8.2\"}],\"resolved_without_external\":false,\"risk_evidence_sha256\":\"47e3740d3c5e43646f5dff76841617d84fc92d37d15c94506b3853318fe03f46\"}"
+            "comment": "{\"id\":\"csharp-nuget\",\"inputs\":[{\"path\":\"bindings/csharp/src/STRling/STRling.csproj\",\"sha256\":\"d766dc5fa8aa731b7199acce37023d16861c5d37044a19d391258670dbfa90b5\"},{\"path\":\"bindings/csharp/src/STRling.Cli/STRling.Cli.csproj\",\"sha256\":\"65dfa931ec8abf806585df835918c54691e5a7af72c798e3743ff9312eaf6210\"},{\"path\":\"bindings/csharp/tests/STRling.Tests/STRling.Tests.csproj\",\"sha256\":\"bb50c7778739372348464a0f50abe156cabb5ccfaee8ab8efbb4f17701a2e744\"}],\"policy\":{\"ecosystem\":\"nuget\",\"integrity_mode\":\"inventory_only\",\"risk_mode\":\"osv_scan\"},\"resolved_components\":[{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"Microsoft.NET.Test.Sdk\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"17.12.0\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"coverlet.collector\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"6.0.2\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"xunit\",\"reported_license\":\"Apache-2.0\",\"selected_license\":null,\"version\":\"2.9.2\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"xunit.runner.visualstudio\",\"reported_license\":\"Apache-2.0\",\"selected_license\":null,\"version\":\"2.8.2\"}],\"resolved_without_external\":false,\"risk_evidence_sha256\":\"40453ea0be6adc56d3dfcb6694b22cb5488cb37383e566474d72a1a39a6b36dd\"}"
         },
         {
             "annotationDate": "1970-01-01T00:00:00Z",
             "annotationType": "OTHER",
             "annotator": "Tool: strling-release-supply-chain",
-            "comment": "{\"id\":\"interop-cargo\",\"inputs\":[{\"path\":\"bindings/interop/Cargo.toml\",\"sha256\":\"5bcb3272f8ef96432fe1fe1b4da4180f59fba4c57815c005c0844f895f976e66\"},{\"path\":\"bindings/interop/Cargo.lock\",\"sha256\":\"dbeaba68feacab6f025dbafbf6d47798441f9b9adb0c111bda46c9af05cf5d9f\"}],\"policy\":{\"ecosystem\":\"cargo\",\"integrity_mode\":\"cargo_lock\",\"risk_mode\":\"cargo_audit\"},\"resolved_components\":[{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"block-buffer\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"0.10.4\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"cfg-if\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.0.4\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"cpufeatures\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"0.2.17\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"crypto-common\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"0.1.7\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"digest\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"0.10.7\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"generic-array\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"0.14.7\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"itoa\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.0.18\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"libc\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"0.2.189\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"memchr\",\"reported_license\":\"Unlicense OR MIT\",\"selected_license\":null,\"version\":\"2.8.3\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"proc-macro2\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.0.107\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"quote\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.0.47\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"serde\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.0.229\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"serde_core\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.0.229\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"serde_derive\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.0.229\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"serde_json\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.0.151\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"sha2\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"0.10.9\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"syn\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"3.0.3\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"typenum\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.20.1\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"unicode-ident\",\"reported_license\":\"(MIT OR Apache-2.0) AND Unicode-3.0\",\"selected_license\":null,\"version\":\"1.0.24\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"version_check\",\"reported_license\":\"MIT/Apache-2.0\",\"selected_license\":null,\"version\":\"0.9.5\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"zmij\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"1.0.23\"}],\"resolved_without_external\":false,\"risk_evidence_sha256\":\"816737bc433f0a137a71e1e19b52b6885fed56161c4940a6e88f03d42a05600d\"}"
+            "comment": "{\"id\":\"interop-cargo\",\"inputs\":[{\"path\":\"bindings/interop/Cargo.toml\",\"sha256\":\"5bcb3272f8ef96432fe1fe1b4da4180f59fba4c57815c005c0844f895f976e66\"},{\"path\":\"bindings/interop/Cargo.lock\",\"sha256\":\"cd12e6ea1443a6ef8d67573c82caf0531f49d1a480395731fa576499fd9d0213\"}],\"policy\":{\"ecosystem\":\"cargo\",\"integrity_mode\":\"cargo_lock\",\"risk_mode\":\"cargo_audit\"},\"resolved_components\":[{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"block-buffer\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"0.10.4\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"cfg-if\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.0.4\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"cpufeatures\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"0.2.17\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"crypto-common\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"0.1.7\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"digest\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"0.10.7\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"generic-array\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"0.14.7\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"itoa\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.0.18\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"libc\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"0.2.189\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"memchr\",\"reported_license\":\"Unlicense OR MIT\",\"selected_license\":null,\"version\":\"2.8.3\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"proc-macro2\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.0.107\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"quote\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.0.47\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"serde\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.0.229\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"serde_core\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.0.229\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"serde_derive\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.0.229\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"serde_json\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.0.157\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"sha2\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"0.10.9\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"syn\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"3.0.3\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"typenum\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.20.1\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"unicode-ident\",\"reported_license\":\"(MIT OR Apache-2.0) AND Unicode-3.0\",\"selected_license\":null,\"version\":\"1.0.24\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"version_check\",\"reported_license\":\"MIT/Apache-2.0\",\"selected_license\":null,\"version\":\"0.9.5\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"zmij\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"1.0.23\"}],\"resolved_without_external\":false,\"risk_evidence_sha256\":\"05c7e68445fbf9dce5457d6b17ba46c62f5547fcc74ec67e97e6685c8143ead7\"}"
         }
     ],
     "creationInfo": {
@@ -25,22 +25,22 @@
     "documentDescribes": [
         "SPDXRef-Package"
     ],
-    "documentNamespace": "https://strling.dev/sbom/c#/ca7076791dd4a0286eb8968e0c36004f9591ca7f97dfb44dad7974b8622ca2e8",
+    "documentNamespace": "https://strling.dev/sbom/c#/d87436dc7ef81e5f06b9f4c77a1b2ccb0f57507dbfb81f5ddb4fc16c6d1e71ed",
     "files": [
         {
             "SPDXID": "SPDXRef-File-1",
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "76a0882fae2a8ab91146b7997289de4821b7e6fdb816a1bc7d29dac885668805"
+                    "checksumValue": "45e992066fe841c12a25a9a8490a42898d1c1977c598285c5feb50d16df5467c"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "8c1e1a05a8a1f38fa8e930dd25c31c0c8324bc06"
+                    "checksumValue": "19859a323789ca53a1bd9049e46ab0912ff8ab86"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/csharp/src/STRling/bin/Release/STRling.4.0.3.nupkg!/README.md",
+            "fileName": "bindings/csharp/src/STRling/bin/Release/STRling.4.0.4.nupkg!/README.md",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -51,15 +51,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "29409ddce75e7010cb24d04f7a49aba3d6558c7ca4e86284a861f5d618d27c67"
+                    "checksumValue": "c916881725e128fa6e38d9afae32d299d8a1ca2c194d4a71e719759f6bb6fe6a"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "1ab39a15cf6bc4a0fede6344c8056cb6574883d8"
+                    "checksumValue": "ca3bede59b119372b383e83d40c1c91da886089d"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/csharp/src/STRling/bin/Release/STRling.4.0.3.nupkg!/STRling.nuspec",
+            "fileName": "bindings/csharp/src/STRling/bin/Release/STRling.4.0.4.nupkg!/STRling.nuspec",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -70,15 +70,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "f2d1c861c81244b967209683242c7c7db7b30d7c6e3fb549ecc17c358fb12d05"
+                    "checksumValue": "73a37175b6514903e38fe459f7399b1eb88865ebbf75b854e4ddcf2bfa0c799d"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "eb789f5bc5782b02df07f08c824b20d78804999f"
+                    "checksumValue": "0141f2ec9532fb642ce91062da51be8d636a9425"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/csharp/src/STRling/bin/Release/STRling.4.0.3.nupkg!/THIRD_PARTY_NOTICES.txt",
+            "fileName": "bindings/csharp/src/STRling/bin/Release/STRling.4.0.4.nupkg!/THIRD_PARTY_NOTICES.txt",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -97,7 +97,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/csharp/src/STRling/bin/Release/STRling.4.0.3.nupkg!/[Content_Types].xml",
+            "fileName": "bindings/csharp/src/STRling/bin/Release/STRling.4.0.4.nupkg!/[Content_Types].xml",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -108,15 +108,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "36b849a5e4c144336e2b95bb77788ee6f2c354b9cee070c983dc680a202002be"
+                    "checksumValue": "b699de811fd7fa3d23dd20cf997b4ae0397ddeef44cab6645fe7e00f9ebac38e"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "4f11d4b9af9b8de2fea28655fd0d2de237b2736d"
+                    "checksumValue": "e0a8929fabec7e328b3ee062e24bc56a97b2fab4"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/csharp/src/STRling/bin/Release/STRling.4.0.3.nupkg!/_rels/.rels",
+            "fileName": "bindings/csharp/src/STRling/bin/Release/STRling.4.0.4.nupkg!/_rels/.rels",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -127,15 +127,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "1f79c4892ed3db4ae99a14580e3919201431b8f3e3aaaab64f2658833fa4bfea"
+                    "checksumValue": "407a8bdd604a421054439a58a931b4562b3b77c00fff12db842a70c04a73f623"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "1725303bc725c39b5ccb7ac6b82e6a13bc09b0c1"
+                    "checksumValue": "ceaca4f81ec981f5825719402dd8722c4d4adacb"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/csharp/src/STRling/bin/Release/STRling.4.0.3.nupkg!/lib/net9.0/STRling.dll",
+            "fileName": "bindings/csharp/src/STRling/bin/Release/STRling.4.0.4.nupkg!/lib/net9.0/STRling.dll",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -154,7 +154,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/csharp/src/STRling/bin/Release/STRling.4.0.3.nupkg!/lib/net9.0/STRling.xml",
+            "fileName": "bindings/csharp/src/STRling/bin/Release/STRling.4.0.4.nupkg!/lib/net9.0/STRling.xml",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -165,15 +165,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "4d29a5569e9c6018a273168ba3fde7f7079eedc900fed42188b24cee8623da94"
+                    "checksumValue": "31e805afe7d756e965277942a0e205d28ed8908dad805c0ab26fba0564daa201"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "898462012972b63a38990347be524444d1ff9b8f"
+                    "checksumValue": "3a691e040ddac6d1c13b71855f77a94c0bdaec12"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/csharp/src/STRling/bin/Release/STRling.4.0.3.nupkg!/package/services/metadata/core-properties/4d29a5569e9c6018a273168ba3fde7f7.psmdcp",
+            "fileName": "bindings/csharp/src/STRling/bin/Release/STRling.4.0.4.nupkg!/package/services/metadata/core-properties/31e805afe7d756e965277942a0e205d2.psmdcp",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -184,15 +184,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "b41e8a65635a0055c65a9f733a019e7c3f3e66ba7e24f3ecae3be413a3cc9ae2"
+                    "checksumValue": "001c122b518538ae3a46a3833cd6ccb4355e50948c106031c4e64ab6666195ad"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "4b2b2fa4770afc414fb08413771e06c19aa8ae75"
+                    "checksumValue": "fccb86558486fca1483fcdf70c0b10d3ad467813"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/csharp/src/STRling/bin/Release/STRling.4.0.3.nupkg!/runtimes/win-x64/native/strling_interop.dll",
+            "fileName": "bindings/csharp/src/STRling/bin/Release/STRling.4.0.4.nupkg!/runtimes/win-x64/native/strling_interop.dll",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -206,7 +206,7 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "ca7076791dd4a0286eb8968e0c36004f9591ca7f97dfb44dad7974b8622ca2e8"
+                    "checksumValue": "d87436dc7ef81e5f06b9f4c77a1b2ccb0f57507dbfb81f5ddb4fc16c6d1e71ed"
                 }
             ],
             "copyrightText": "NOASSERTION",
@@ -223,9 +223,9 @@
             "licenseDeclared": "Apache-2.0",
             "name": "STRling",
             "packageVerificationCode": {
-                "packageVerificationCodeValue": "4d821a8d9e72fa40858490785fefdbc4ac444e10"
+                "packageVerificationCodeValue": "9df08ec298d55963b0d7b70c47cc92f01c76ff87"
             },
-            "versionInfo": "4.0.3"
+            "versionInfo": "4.0.4"
         },
         {
             "SPDXID": "SPDXRef-Dependency-1-b578fc9be75f",
@@ -678,7 +678,7 @@
             "versionInfo": "1.0.229"
         },
         {
-            "SPDXID": "SPDXRef-Dependency-19-c3bc0325c7ac",
+            "SPDXID": "SPDXRef-Dependency-19-629f366c55e3",
             "annotations": [
                 {
                     "annotationDate": "1970-01-01T00:00:00Z",
@@ -692,7 +692,7 @@
             "externalRefs": [
                 {
                     "referenceCategory": "OTHER",
-                    "referenceLocator": "{\"dependency_root\":\"interop-cargo\",\"ecosystem\":\"cargo\",\"name\":\"serde_json\",\"version\":\"1.0.151\"}",
+                    "referenceLocator": "{\"dependency_root\":\"interop-cargo\",\"ecosystem\":\"cargo\",\"name\":\"serde_json\",\"version\":\"1.0.157\"}",
                     "referenceType": "strling-dependency-coordinate"
                 }
             ],
@@ -700,7 +700,7 @@
             "licenseConcluded": "MIT OR Apache-2.0",
             "licenseDeclared": "MIT OR Apache-2.0",
             "name": "serde_json",
-            "versionInfo": "1.0.151"
+            "versionInfo": "1.0.157"
         },
         {
             "SPDXID": "SPDXRef-Dependency-20-2e7fb4d699eb",
@@ -995,7 +995,7 @@
             "spdxElementId": "SPDXRef-Package"
         },
         {
-            "relatedSpdxElement": "SPDXRef-Dependency-19-c3bc0325c7ac",
+            "relatedSpdxElement": "SPDXRef-Dependency-19-629f366c55e3",
             "relationshipType": "DEPENDS_ON",
             "spdxElementId": "SPDXRef-Package"
         },

@@ -12,7 +12,7 @@
                     "--artifact-id",
                     "release:swift"
                 ],
-                "productVersion": "4.0.3",
+                "productVersion": "4.0.4",
                 "registry": "github-tag:swift-vVERSION",
                 "support": {
                     "external_prerequisites": [
@@ -43,12 +43,12 @@
                         "version": "cargo 1.75.0 (1d8b05cdd 2023-11-20)"
                     },
                     {
-                        "executable_sha256": "1b99826121ae6682a634e5efe09bd3e3df58ce58e0b28f849114ab5b89139c26",
+                        "executable_sha256": "d32b775cee11c3940d0ae8ca0cac87a0ff7d0506792b036100172134e8c0337c",
                         "id": "release:swift:linux-x86_64:cc",
-                        "version": "gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0 Copyright (C) 2023 Free Software Foundation, Inc. This is free software; see the source for copying conditions. There is NO warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE."
+                        "version": "gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0 Copyright (C) 2023 Free Software Foundation, Inc. This is free software; see the source for copying conditions. There is NO warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE."
                     },
                     {
-                        "executable_sha256": "e50d468e8b0adfb05733f5b87b3cff34829c4a8c1aea50c865aa8bdfe4bb150f",
+                        "executable_sha256": "665275d9e92ca17f6d04903b20c235ff1071d121c0a920ce1e08b6f234c7091a",
                         "id": "release:swift:linux-x86_64:python",
                         "version": "Python 3.12.3"
                     },
@@ -67,9 +67,9 @@
             "resolvedDependencies": [
                 {
                     "digest": {
-                        "gitCommit": "d01ac3785736ad552c90f00b4ca13c0e2e5c9c62"
+                        "gitCommit": "67d5f6ad079ce58dabd39ded07097365b1fbcdc5"
                     },
-                    "uri": "git+https://github.com/strling-lang/strling@d01ac3785736ad552c90f00b4ca13c0e2e5c9c62"
+                    "uri": "git+https://github.com/strling-lang/strling@67d5f6ad079ce58dabd39ded07097365b1fbcdc5"
                 },
                 {
                     "digest": {
@@ -85,7 +85,7 @@
             },
             "metadata": {
                 "finishedOn": "1970-01-01T00:00:00Z",
-                "invocationId": "d01ac3785736ad552c90f00b4ca13c0e2e5c9c62:release:swift",
+                "invocationId": "67d5f6ad079ce58dabd39ded07097365b1fbcdc5:release:swift",
                 "startedOn": "1970-01-01T00:00:00Z"
             }
         }
@@ -100,19 +100,19 @@
         },
         {
             "digest": {
-                "sha256": "d701466360c8ac80ba6056a5e0e24315e2dbdd4a85c899405400fea0beb95258"
+                "sha256": "77fd96e9a44126dc94e79c9828c5f68a57d231e525d6d1248e9c376f9796cc84"
             },
             "name": "bindings/interop"
         },
         {
             "digest": {
-                "sha256": "95d5a502321606f631d1111d2c6c7e3d0708ea5d6ca244e30ed00fbc50c49cf8"
+                "sha256": "031a36173083994e922a7c6cd21b07a65681995c4b6756decc9dada2c4d180c9"
             },
             "name": "bindings/swift"
         },
         {
             "digest": {
-                "sha256": "7a2895234f57e82438eefe3cee07334f979ed1c4f501dbe3297da0399fe10be6"
+                "sha256": "cc660bcca49e2e6c34ce2e4abf23991f38b5313b61a4989670f3842e5a7cdcd1"
             },
             "name": "core"
         },

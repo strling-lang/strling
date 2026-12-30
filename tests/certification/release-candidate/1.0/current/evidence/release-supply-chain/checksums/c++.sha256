@@ -1,5 +1,5 @@
-# surface-sha256 78603bc0ea08d1f566a384c1157eb97cb2898e1b0b1f8080efaed01c3e9c5e22
-b8d09474d06390995ecdaff04fb96a387cab6838dce9f335b491e9958dd73267  bindings/cpp/dist/strling-4.0.3-linux-x86_64.tgz
-614aa9188d461da490ff70f0418f34b61b9530248e4af7d51b6f5261803ac6b2  bindings/cpp/dist/strling-4.0.3-linux-x86_64.upload.zip
-d1c1b8fc0672f44d2dd64fbbebb01fca3c2677518064bdc33369ef7c7edd9628  bindings/cpp/dist/strling-4.0.3-windows-x86_64.tgz
-bf20e53f270f18172bef09ef25e97126119ddced9cc623c7ce2619a49555bd87  bindings/cpp/dist/strling-4.0.3-windows-x86_64.upload.zip
+# surface-sha256 5ba3299cdd7a297a7f72ac14016076a5341eed479820214624562210553e7aef
+221a8d98e277fda9442edf7b47e2f46e2c331e1f05b31e9b82578f038fd81e39  bindings/cpp/dist/strling-4.0.4-linux-x86_64.tgz
+65de83df5d3d7a06c44f817f43dfed6c11cd6910f5ca80d8be57726aaa3d719c  bindings/cpp/dist/strling-4.0.4-linux-x86_64.upload.zip
+d487e94a3fa6282272917d3a6e5d15941eb0bec885693bfbe7baccf110a692a5  bindings/cpp/dist/strling-4.0.4-windows-x86_64.tgz
+6dd9d7c081821f603cb5dc334cd0105dfd97f3410b7cf503d6c5b0e67fbf56ed  bindings/cpp/dist/strling-4.0.4-windows-x86_64.upload.zip

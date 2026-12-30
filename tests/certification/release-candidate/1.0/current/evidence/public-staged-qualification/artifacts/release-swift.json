@@ -5,7 +5,7 @@
       "installation_commands": {
         "commands": [
           {
-            "command": "git clone --branch swift-v4.0.3 --single-branch https://github.com/strling-lang/strling.git",
+            "command": "git clone --branch swift-v4.0.4 --single-branch https://github.com/strling-lang/strling.git",
             "executed": false,
             "status": "passed"
           }
@@ -14,21 +14,21 @@
         "execution_authority": "trusted-clean-consumer-contract",
         "status": "passed"
       },
-      "sha256": "7a14ea2fdf223fce970195ce7357b1f63cde3d0edefeba2235deca585ed13536",
+      "sha256": "7a9725e9a519049261960833503f59a4b9eecbfd75d4b660c83d0323f29a5528",
       "source_path": "bindings/swift/README.md",
       "url": "https://evidence.example.test/bindings/swift/README.md"
     },
     "provenance": {
-      "sha256": "d56cc90cf08018f545a3e4fd2f503d7656ff35ff22bfa16eaf23dfbdbd728204",
+      "sha256": "c1a931a9e482b080d832d86d87a752007fc88de0270948514380cb6abac69a3a",
       "url": "https://evidence.example.test/release-swift.intoto.json"
     },
     "sbom": {
-      "sha256": "0a97c1a84d8e4f1f24246c679bab2134532512efe67f49964aede7c40e2e60a9",
+      "sha256": "509c3d174e389f4a9f56bfb2940bfd42376e9a47e5c505b43666880626330bf1",
       "url": "https://evidence.example.test/release-swift.spdx.json"
     }
   },
   "authority": "synthetic",
-  "elapsed_seconds": 38.50932593795005,
+  "elapsed_seconds": 0.7999113420000015,
   "metadata": {
     "fields": [],
     "status": "requires-authenticated-payload-metadata"
@@ -40,7 +40,7 @@
       "check": "coordinate",
       "id": "release:swift:coordinate",
       "platform": null,
-      "retrieval_sha256": "fda06a43d0f28f6c0ed8ee7f2c21e8c4d9fb1c1c2001aad85f25e50c168bf566",
+      "retrieval_sha256": "b7f74d6d675587ec373a73a1e64e74fd198853b0b81adabda62f95a999559952",
       "status": "READY",
       "tier": "Supported"
     },
@@ -50,7 +50,7 @@
       "check": "metadata",
       "id": "release:swift:metadata",
       "platform": null,
-      "retrieval_sha256": "fda06a43d0f28f6c0ed8ee7f2c21e8c4d9fb1c1c2001aad85f25e50c168bf566",
+      "retrieval_sha256": "b7f74d6d675587ec373a73a1e64e74fd198853b0b81adabda62f95a999559952",
       "status": "READY",
       "tier": "Supported"
     },
@@ -60,7 +60,7 @@
       "check": "artifact",
       "id": "release:swift:artifact",
       "platform": null,
-      "retrieval_sha256": "fda06a43d0f28f6c0ed8ee7f2c21e8c4d9fb1c1c2001aad85f25e50c168bf566",
+      "retrieval_sha256": "b7f74d6d675587ec373a73a1e64e74fd198853b0b81adabda62f95a999559952",
       "status": "READY",
       "tier": "Supported"
     },
@@ -70,7 +70,7 @@
       "check": "source",
       "id": "release:swift:source",
       "platform": null,
-      "retrieval_sha256": "fda06a43d0f28f6c0ed8ee7f2c21e8c4d9fb1c1c2001aad85f25e50c168bf566",
+      "retrieval_sha256": "b7f74d6d675587ec373a73a1e64e74fd198853b0b81adabda62f95a999559952",
       "status": "READY",
       "tier": "Supported"
     },
@@ -80,7 +80,7 @@
       "check": "sbom",
       "id": "release:swift:sbom",
       "platform": null,
-      "retrieval_sha256": "fda06a43d0f28f6c0ed8ee7f2c21e8c4d9fb1c1c2001aad85f25e50c168bf566",
+      "retrieval_sha256": "b7f74d6d675587ec373a73a1e64e74fd198853b0b81adabda62f95a999559952",
       "status": "READY",
       "tier": "Supported"
     },
@@ -90,7 +90,7 @@
       "check": "provenance",
       "id": "release:swift:provenance",
       "platform": null,
-      "retrieval_sha256": "fda06a43d0f28f6c0ed8ee7f2c21e8c4d9fb1c1c2001aad85f25e50c168bf566",
+      "retrieval_sha256": "b7f74d6d675587ec373a73a1e64e74fd198853b0b81adabda62f95a999559952",
       "status": "READY",
       "tier": "Supported"
     },
@@ -100,7 +100,7 @@
       "check": "documentation",
       "id": "release:swift:documentation",
       "platform": null,
-      "retrieval_sha256": "fda06a43d0f28f6c0ed8ee7f2c21e8c4d9fb1c1c2001aad85f25e50c168bf566",
+      "retrieval_sha256": "b7f74d6d675587ec373a73a1e64e74fd198853b0b81adabda62f95a999559952",
       "status": "READY",
       "tier": "Supported"
     },
@@ -110,7 +110,7 @@
       "check": "scope",
       "id": "release:swift:scope",
       "platform": null,
-      "retrieval_sha256": "fda06a43d0f28f6c0ed8ee7f2c21e8c4d9fb1c1c2001aad85f25e50c168bf566",
+      "retrieval_sha256": "b7f74d6d675587ec373a73a1e64e74fd198853b0b81adabda62f95a999559952",
       "status": "READY",
       "tier": "Supported"
     },
@@ -120,7 +120,7 @@
       "check": "installation",
       "id": "release:swift:linux-x86_64:installation",
       "platform": "linux-x86_64",
-      "retrieval_sha256": "fda06a43d0f28f6c0ed8ee7f2c21e8c4d9fb1c1c2001aad85f25e50c168bf566",
+      "retrieval_sha256": "b7f74d6d675587ec373a73a1e64e74fd198853b0b81adabda62f95a999559952",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -130,7 +130,7 @@
       "check": "public-api",
       "id": "release:swift:linux-x86_64:public-api",
       "platform": "linux-x86_64",
-      "retrieval_sha256": "fda06a43d0f28f6c0ed8ee7f2c21e8c4d9fb1c1c2001aad85f25e50c168bf566",
+      "retrieval_sha256": "b7f74d6d675587ec373a73a1e64e74fd198853b0b81adabda62f95a999559952",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -140,7 +140,7 @@
       "check": "product-version",
       "id": "release:swift:linux-x86_64:product-version",
       "platform": "linux-x86_64",
-      "retrieval_sha256": "fda06a43d0f28f6c0ed8ee7f2c21e8c4d9fb1c1c2001aad85f25e50c168bf566",
+      "retrieval_sha256": "b7f74d6d675587ec373a73a1e64e74fd198853b0b81adabda62f95a999559952",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -150,7 +150,7 @@
       "check": "canonical-compiler",
       "id": "release:swift:linux-x86_64:canonical-compiler",
       "platform": "linux-x86_64",
-      "retrieval_sha256": "fda06a43d0f28f6c0ed8ee7f2c21e8c4d9fb1c1c2001aad85f25e50c168bf566",
+      "retrieval_sha256": "b7f74d6d675587ec373a73a1e64e74fd198853b0b81adabda62f95a999559952",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -160,7 +160,7 @@
       "check": "native-wasm",
       "id": "release:swift:linux-x86_64:native-wasm",
       "platform": "linux-x86_64",
-      "retrieval_sha256": "fda06a43d0f28f6c0ed8ee7f2c21e8c4d9fb1c1c2001aad85f25e50c168bf566",
+      "retrieval_sha256": "b7f74d6d675587ec373a73a1e64e74fd198853b0b81adabda62f95a999559952",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -170,7 +170,7 @@
       "check": "target-compatibility",
       "id": "release:swift:linux-x86_64:target-compatibility",
       "platform": "linux-x86_64",
-      "retrieval_sha256": "fda06a43d0f28f6c0ed8ee7f2c21e8c4d9fb1c1c2001aad85f25e50c168bf566",
+      "retrieval_sha256": "b7f74d6d675587ec373a73a1e64e74fd198853b0b81adabda62f95a999559952",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -180,7 +180,7 @@
       "check": "kernel-rejection",
       "id": "release:swift:linux-x86_64:kernel-rejection",
       "platform": "linux-x86_64",
-      "retrieval_sha256": "fda06a43d0f28f6c0ed8ee7f2c21e8c4d9fb1c1c2001aad85f25e50c168bf566",
+      "retrieval_sha256": "b7f74d6d675587ec373a73a1e64e74fd198853b0b81adabda62f95a999559952",
       "status": "VERIFYING",
       "tier": "Supported"
     },
@@ -190,7 +190,7 @@
       "check": "isolation",
       "id": "release:swift:linux-x86_64:isolation",
       "platform": "linux-x86_64",
-      "retrieval_sha256": "fda06a43d0f28f6c0ed8ee7f2c21e8c4d9fb1c1c2001aad85f25e50c168bf566",
+      "retrieval_sha256": "b7f74d6d675587ec373a73a1e64e74fd198853b0b81adabda62f95a999559952",
       "status": "VERIFYING",
       "tier": "Supported"
     }
@@ -198,10 +198,10 @@
   "publication_authorized": false,
   "retrieval_files": {
     "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
-    "bindings/interop/Cargo.lock": "dbeaba68feacab6f025dbafbf6d47798441f9b9adb0c111bda46c9af05cf5d9f",
+    "bindings/interop/Cargo.lock": "cd12e6ea1443a6ef8d67573c82caf0531f49d1a480395731fa576499fd9d0213",
     "bindings/interop/Cargo.toml": "5bcb3272f8ef96432fe1fe1b4da4180f59fba4c57815c005c0844f895f976e66",
     "bindings/interop/README.md": "b459c38d6becbd7eca5e99403698e2b0488e18b3e4a03fb50b907dccf44b28c2",
-    "bindings/interop/THIRD_PARTY_NOTICES.txt": "f2d1c861c81244b967209683242c7c7db7b30d7c6e3fb549ecc17c358fb12d05",
+    "bindings/interop/THIRD_PARTY_NOTICES.txt": "73a37175b6514903e38fe459f7399b1eb88865ebbf75b854e4ddcf2bfa0c799d",
     "bindings/interop/fuzz/.gitignore": "98d82ee4130b95c404bd9aa51fd5b75af36694f5a20fbc0d7694c8a19705f5b8",
     "bindings/interop/fuzz/Cargo.toml": "8d3bc5439c8c2372bd6aa10081f9308987acc36d40145c3dc9d73a2d5611328b",
     "bindings/interop/fuzz/corpus/deep-compiler-protocol/canonical.json": "191f8bf96947506f5b3efc21ff2ab2a5128fefc8cd7680911b680c279616cf33",
@@ -224,7 +224,7 @@
     "bindings/interop/include/strling_interop.h": "935456d92b7ab9aed8c46768d9d7ad4912b3e584b2c959d717de89c30fb27b37",
     "bindings/interop/src/lib.rs": "24c8bee85c36a3d80702bbfbe66c46044408667c55ab1ffc1e099da7c0892149",
     "bindings/interop/src/native.rs": "6af89e881c2a01509ad534632ffca0ff33a9659d528d3725d9e606a297a0b443",
-    "bindings/interop/src/product_version.rs": "b468f21de1bb4cba005dde5e58e5e0e728fdf629481993bbfaf8d140bbd8cdab",
+    "bindings/interop/src/product_version.rs": "e7eb0e06950949a9c1476b617814132d4478b23d8dd26a8da3cca847bf1571da",
     "bindings/interop/src/protocol.rs": "9931aba62810fccec0ad464e03916caeb51375e7a8a95721741cb40a05b4921c",
     "bindings/interop/src/wasm.rs": "8f9840c8c73a823e2dc2836972955cfd37ccb6126b64522b39c6921070aef2e0",
     "bindings/interop/tests/native.rs": "aec9e54d905a0bcc6be5f9e60cf264f56444b35f285512db2fdcc2c7abda16cd",
@@ -232,13 +232,13 @@
     "bindings/interop/tests/protocol.rs": "af2544637fd134f8a857639e3a1aa6139d3187f1be6e11c09db5f8da6cdac0ed",
     "bindings/swift/.gitignore": "935042b1b402f9ba6139c0320e909dc1b6c568d5cf4543a44730af31c8ff08e9",
     "bindings/swift/Package.swift": "7d68201bf53c2e15c1ac79efcd3f83080dfdf9a5faf2b1b959bc95fe29c7703c",
-    "bindings/swift/README.md": "7a14ea2fdf223fce970195ce7357b1f63cde3d0edefeba2235deca585ed13536",
+    "bindings/swift/README.md": "7a9725e9a519049261960833503f59a4b9eecbfd75d4b660c83d0323f29a5528",
     "bindings/swift/Sources/CSTRlingNative/include/strling_swift_native.h": "6a20985207bf734de1bf5a2d52200f9c1c61c48d9c70517b3ed2ecc224ba39bb",
     "bindings/swift/Sources/CSTRlingNative/strling_swift_native.c": "4a6c688ab57ee155000935e7a5fc10fe8311d977f33aa383dd64490d2541c799",
     "bindings/swift/Sources/STRling/NativeClient.swift": "919fe686c16cd0f024d7ca522d47539d77bb125bc6973c79f2f5057b8b996d3b",
     "bindings/swift/Sources/STRling/Requests.swift": "b8f293a8d3dc33b458ff21d6f3e661a9594c845c3a62402aa771c7b295169316",
     "bindings/swift/Sources/STRling/StdlibGenerated.swift": "b36f1ac0d815c4aff7c56701ac23b4e0e459bb562bc95965abb3c109c4d11bfb",
-    "bindings/swift/Sources/STRling/Version.swift": "57c44a508ccdb96625985d638a5bdad6dab40c4788534981a250441bfd296010",
+    "bindings/swift/Sources/STRling/Version.swift": "7268826cae39367e0e3a239f6efe7e37bbf7f3ebbf1af554e3092bdd8cbb14bc",
     "bindings/swift/Tests/STRlingAdapterTests/AdapterTests.swift": "346a44c304bc52411fcee37d17229d91001f0c365cff77dac4b1f3a23cfc439b",
     "bindings/swift/docs/api_reference.md": "1847df4e4bb68e5cd6e50cf30167a4043b11eba6bfd9510a521f3be980b6f460",
     "bindings/swift/scripts/compute_test_counts.py": "c89cbfeb93806b91ed223a8f95dfc8f4e02fd316015d21525e317490f37e6e6e",
@@ -250,7 +250,7 @@
     "core/examples/adversarial_emission_probe.rs": "10821d29c955c8a4eee36990798a69e25fcb1048a5ebc770b0a69419a84bb267",
     "core/examples/shared_conformance_projection.rs": "4d60e4596a160ca7d4a49b90d845937548ac5bc3da35652ae90a863e3847acba",
     "core/examples/stdlib_runtime_projection.rs": "839ddc01bfcfa075e55dc6034aeb93e46048f803f448d40697f9acfe6a7c18b7",
-    "core/internal/Cargo.lock": "c2165bb39e6660cdb2f4c56e7fb13f51d459dd05b0910036a8c061b083738d00",
+    "core/internal/Cargo.lock": "896a5d585d51fd326f1326a403615da0f3502e15974852a507fda7fc52c0d768",
     "core/internal/Cargo.toml": "1cadcdc48d0edf00ca0c9bc7824ef7934376d92f240769f641e6aee7855662d9",
     "core/src/capability_evaluation.rs": "9887d74f271ee7b5b2cab5f322a0c86fdad7c0026f51b9344e77d0b953bad509",
     "core/src/capability_pipeline.rs": "bbc365161a8e0a6b46266245119eed6417e2b238b3105e78a884df68b7673a24",
@@ -266,7 +266,7 @@
     "core/src/kernel.rs": "181d14c475bc8757021812ea323c994e067b0e7546483172fe4ed887b2395ed4",
     "core/src/lib.rs": "a875a07b9a3ff266d4e7285282ba37530418c81dad290d151963f59d33e05d5b",
     "core/src/lib_public.rs": "a3da3dea66f6d4e09bc6e44008b7ba132f4791dd923b71ab7c0559a4a8e16949",
-    "core/src/no_match_explanation.rs": "65ec99fc9f71058add6604ec8887afc1a21695110a72d8b3d9072f321f4482c7",
+    "core/src/no_match_explanation.rs": "91a4ca8ed1e3b3502f9ecd3b49622c536e49017ee91a90522e518c08428910be",
     "core/src/normalization.rs": "3d87a151d21ed5b9d43ebc11fbebfaaca0f5e7fec066c7cec23ea1bdcb886f13",
     "core/src/portability_diagnostics.rs": "4ef85127c799df29d5b81c17b06fc3638faa31a95d2e44513f87905db33d583e",
     "core/src/portability_planning.rs": "7b61ee0c8518d3a21e5550431dface31eeeed975e50f6000e459e0ba46d54dc8",
@@ -385,6 +385,14 @@
     "core/tests/target_artifact_orchestration.rs": "369a3e3fff0686ac21b20abf6da6e95c8c3996bda98412e99ab0ae4369880552",
     "core/tests/target_contracts.rs": "1272a0789d8830231f3eda14789987568c04a3f7ca4c22f37a9c917d8d0d30a6",
     "core/tests/target_semantic_profiles.rs": "bcace3a0dd4385b4b89025e0eb38183032b71c5b93142bdf98386235b1e64c39",
+    "core/tools/language-relations/Cargo.lock": "f28b75cb240d05834ec8b6c35767221937238d5500cf931395377d93ab7d9144",
+    "core/tools/language-relations/Cargo.toml": "6650b6b5a51f19a9f5553f2aaa8f530e0a16f56a5c82919979ad7998b141cfb2",
+    "core/tools/language-relations/README.md": "9af0eac72865f4f94a86ab57b089024ee8c18f089ca61344c03235d8aa3d0060",
+    "core/tools/language-relations/fixtures.json": "1fedc4475a8dd630da6d449ecd16d09785f9c56f504e373ef3cfc81721bd710a",
+    "core/tools/language-relations/src/engine.rs": "a7533da504f13a3574eabb6d5a91674e2b78f42b7095faf95e2c9d2583c8d433",
+    "core/tools/language-relations/src/main.rs": "49241b89934f198fa69229b1018f53a2accb4dfd58650a58bc1ade82b150a9c3",
+    "core/tools/language-relations/src/oracle.rs": "803a918599077246d1321841e9442dc135d26f01aad0e0ca1b52a16817cd4532",
+    "core/tools/language-relations/src/tests.rs": "06139be4d658a9dd0692162fa524b0fbb0674bde1f12102490637a90b57ab621",
     "spec/AGENTS.md": "57215cf00e60eab12293a92814ca5ee8b18f5e7f64d910cc418d3c53de67c450",
     "spec/README.md": "16516382ce97088258f88f55d672e226e37b108aa33df39b575de47b98a449e0",
     "spec/VERSIONING.md": "d7bf39071c9fb9155706778b5bbd4efec7331f6a8b2c7a8dfb123ab71ab55d3d",
@@ -652,39 +660,39 @@
   "retrieval_observations": [
     {
       "authority": "synthetic",
-      "request_url": "https://api.github.com/repos/strling-lang/strling/git/ref/tags/swift-v4.0.3",
-      "sha256": "11ba068afd8fc1e8f53efbb3cf924da99b906a02595425799ab816767d3fbd8f",
+      "request_url": "https://api.github.com/repos/strling-lang/strling/git/ref/tags/swift-v4.0.4",
+      "sha256": "6c1641165ae6490e3e1490ab4f7551506e95483df569e3d7cb32a7cb7184c552",
       "size": 108
     },
     {
       "authority": "synthetic",
-      "request_url": "https://api.github.com/repos/strling-lang/strling/git/commits/d01ac3785736ad552c90f00b4ca13c0e2e5c9c62",
-      "sha256": "ba5b51bc6bec4e27e420830c0a3dce217a4585b65a075804ac98c788a30b2395",
+      "request_url": "https://api.github.com/repos/strling-lang/strling/git/commits/67d5f6ad079ce58dabd39ded07097365b1fbcdc5",
+      "sha256": "aa25b27f97e75fa7eec48cf7dc805c3e00a6b6e6680b58254e3246fa09e4de6a",
       "size": 108
     },
     {
       "authority": "synthetic",
-      "request_url": "https://codeload.github.com/strling-lang/strling/tar.gz/d01ac3785736ad552c90f00b4ca13c0e2e5c9c62",
-      "sha256": "fcb78cc0a3713753ab99a6dfae3302f1d1f510dee2cb7c2264f5cc6648dc7b79",
-      "size": 721648
+      "request_url": "https://codeload.github.com/strling-lang/strling/tar.gz/67d5f6ad079ce58dabd39ded07097365b1fbcdc5",
+      "sha256": "8c405de3306be6b6b6b9fc615c2e283ffc5cd841c4e12cbe9da2a30e50d580ad",
+      "size": 740427
     },
     {
       "authority": "synthetic",
       "request_url": "https://evidence.example.test/release-swift.spdx.json",
-      "sha256": "0a97c1a84d8e4f1f24246c679bab2134532512efe67f49964aede7c40e2e60a9",
-      "size": 388930
+      "sha256": "509c3d174e389f4a9f56bfb2940bfd42376e9a47e5c505b43666880626330bf1",
+      "size": 395749
     },
     {
       "authority": "synthetic",
       "request_url": "https://evidence.example.test/release-swift.intoto.json",
-      "sha256": "d56cc90cf08018f545a3e4fd2f503d7656ff35ff22bfa16eaf23dfbdbd728204",
+      "sha256": "c1a931a9e482b080d832d86d87a752007fc88de0270948514380cb6abac69a3a",
       "size": 6796
     },
     {
       "authority": "synthetic",
       "request_url": "https://evidence.example.test/bindings/swift/README.md",
-      "sha256": "7a14ea2fdf223fce970195ce7357b1f63cde3d0edefeba2235deca585ed13536",
-      "size": 3011
+      "sha256": "7a9725e9a519049261960833503f59a4b9eecbfd75d4b660c83d0323f29a5528",
+      "size": 3203
     }
   ]
 }

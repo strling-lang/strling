@@ -5,7 +5,7 @@
             "annotationDate": "1970-01-01T00:00:00Z",
             "annotationType": "OTHER",
             "annotator": "Tool: strling-release-supply-chain",
-            "comment": "{\"id\":\"ruby-bundler\",\"inputs\":[{\"path\":\"bindings/ruby/Gemfile\",\"sha256\":\"b750708d4d49b479724f609517e5f6e743ff6141071f7e183297284f2a79f1b3\"},{\"path\":\"bindings/ruby/strling.gemspec\",\"sha256\":\"0f7d2521ce2e38abce33b6d93f24dfc56443cfcf9e754e836b92320e63c6dc1a\"},{\"path\":\"bindings/ruby/Gemfile.lock\",\"sha256\":\"78259e4706e6e0adddb94b182f8d099b204355e5b04a9a67db8b1686cfa2be6d\"}],\"policy\":{\"ecosystem\":\"bundler\",\"integrity_mode\":\"presence_and_parse\",\"risk_mode\":\"osv_scan\"},\"resolved_components\":[{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"diff-lcs\",\"reported_license\":\"Artistic-1.0-Perl OR GPL-2.0-or-later OR MIT\",\"selected_license\":null,\"version\":\"1.6.2\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"minitest\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"5.26.2\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"rake\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"13.3.1\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"rspec\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"3.13.2\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"rspec-core\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"3.13.6\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"rspec-expectations\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"3.13.5\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"rspec-mocks\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"3.13.7\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"rspec-support\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"3.13.6\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"strling\",\"reported_license\":\"Apache-2.0\",\"selected_license\":null,\"version\":\"0.0.0.dev\"}],\"resolved_without_external\":false,\"risk_evidence_sha256\":\"4cf237a95ebfa6d3e9876d056be4b929cc25d565fbf81a69a167323c7aec33fa\"}"
+            "comment": "{\"id\":\"ruby-bundler\",\"inputs\":[{\"path\":\"bindings/ruby/Gemfile\",\"sha256\":\"b750708d4d49b479724f609517e5f6e743ff6141071f7e183297284f2a79f1b3\"},{\"path\":\"bindings/ruby/strling.gemspec\",\"sha256\":\"a8f6f69919cc9b9fedfb30d2c2fd5f93c0be6c77ed3f4f3cd3471e81fe6f5222\"},{\"path\":\"bindings/ruby/Gemfile.lock\",\"sha256\":\"78259e4706e6e0adddb94b182f8d099b204355e5b04a9a67db8b1686cfa2be6d\"}],\"policy\":{\"ecosystem\":\"bundler\",\"integrity_mode\":\"presence_and_parse\",\"risk_mode\":\"osv_scan\"},\"resolved_components\":[{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"diff-lcs\",\"reported_license\":\"Artistic-1.0-Perl OR GPL-2.0-or-later OR MIT\",\"selected_license\":null,\"version\":\"1.6.2\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"minitest\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"5.26.2\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"rake\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"13.3.1\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"rspec\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"3.13.2\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"rspec-core\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"3.13.6\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"rspec-expectations\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"3.13.5\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"rspec-mocks\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"3.13.7\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"rspec-support\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"3.13.6\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"strling\",\"reported_license\":\"Apache-2.0\",\"selected_license\":null,\"version\":\"0.0.0.dev\"}],\"resolved_without_external\":false,\"risk_evidence_sha256\":\"4cf237a95ebfa6d3e9876d056be4b929cc25d565fbf81a69a167323c7aec33fa\"}"
         }
     ],
     "creationInfo": {
@@ -19,22 +19,22 @@
     "documentDescribes": [
         "SPDXRef-Package"
     ],
-    "documentNamespace": "https://strling.dev/sbom/ruby/bc707b55141de6147a5ff82f84fc4c9869e98cf883e8e517ec4904b435013bb8",
+    "documentNamespace": "https://strling.dev/sbom/ruby/31aba30b5382981d4dbcc9853156bd6bbe62492f44a2997129a76e4f360434c9",
     "files": [
         {
             "SPDXID": "SPDXRef-File-1",
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "96ed64c5946e8be95de897a23046bd153e8de222a67e92908e58ce016661b145"
+                    "checksumValue": "2dcfdccf92e738250fe00386c0a3ed3e7827be4102e3ccc237afb44080e6f7fa"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "b9774cac5ce84f6922c9ffb123621dcc97d6d5f7"
+                    "checksumValue": "827aa99fc66954da9ad87379628994e566e7f7c5"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/ruby/strling-4.0.3.gem!/checksums.yaml.gz",
+            "fileName": "bindings/ruby/strling-4.0.4.gem!/checksums.yaml.gz",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -45,15 +45,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "6640354e28188685870587d62b09260e95aa19d1557e639cd484d7d57d9f9fd2"
+                    "checksumValue": "f8692fde216c4e902d8b2e58f30f6329420e3bbff0e1889c761fcb46b413a353"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "698aaabe4ad2ffdecbf6a49ef549b6a8fcdf059a"
+                    "checksumValue": "77da3acee898ab6822c59b87d674838c50e0d608"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/ruby/strling-4.0.3.gem!/data.tar.gz",
+            "fileName": "bindings/ruby/strling-4.0.4.gem!/data.tar.gz",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -72,7 +72,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/ruby/strling-4.0.3.gem!/data.tar.gz!/LICENSE",
+            "fileName": "bindings/ruby/strling-4.0.4.gem!/data.tar.gz!/LICENSE",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -83,15 +83,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "6c7ec2323124217a48bccc708ebcc1d588597ce42778a2b30e63b465a7202555"
+                    "checksumValue": "ac8dcbf62e170dc208b8df12f464ee94c69f8639a5631b52b6ed1e1c7cb22a36"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "7d11e3caec15a7609353b4e90b69e539bb9e0e1c"
+                    "checksumValue": "be761acebea045afa0d00eebfe2805518c397d4d"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/ruby/strling-4.0.3.gem!/data.tar.gz!/README.md",
+            "fileName": "bindings/ruby/strling-4.0.4.gem!/data.tar.gz!/README.md",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -102,15 +102,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "f41ed821e245c3601e2a7c1f4adac7be53192af5f64e7f519e357c13874dec64"
+                    "checksumValue": "e37ec1cc8aed38a2662d4f69fc4b2a6f20edc9acd071fc20c7cbaa073d1fafa4"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "4a37ae74db25bff59e9f9d05a34892ae3ccb203f"
+                    "checksumValue": "a720f7574ee41499cf4148f7128e66f54c7884ad"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/ruby/strling-4.0.3.gem!/data.tar.gz!/lib/strling.rb",
+            "fileName": "bindings/ruby/strling-4.0.4.gem!/data.tar.gz!/lib/strling.rb",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -129,7 +129,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/ruby/strling-4.0.3.gem!/data.tar.gz!/lib/strling/native_client.rb",
+            "fileName": "bindings/ruby/strling-4.0.4.gem!/data.tar.gz!/lib/strling/native_client.rb",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -148,7 +148,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/ruby/strling-4.0.3.gem!/data.tar.gz!/lib/strling/requests.rb",
+            "fileName": "bindings/ruby/strling-4.0.4.gem!/data.tar.gz!/lib/strling/requests.rb",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -167,7 +167,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/ruby/strling-4.0.3.gem!/data.tar.gz!/lib/strling/stdlib_generated.rb",
+            "fileName": "bindings/ruby/strling-4.0.4.gem!/data.tar.gz!/lib/strling/stdlib_generated.rb",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -178,15 +178,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "336dfd826580c975a7607b5c107dfe47bfd0fff6fe47724bb6c5acab8ec2063b"
+                    "checksumValue": "79db212f3ed0df8d6c0c6218759814a312e3dc0f2935f7586ba5e2940c850bc0"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "dada07f241e8018c51688b1129149c1827aafd31"
+                    "checksumValue": "f6d80c8ecc7a919373b212ab55e891883cb7890c"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/ruby/strling-4.0.3.gem!/metadata.gz",
+            "fileName": "bindings/ruby/strling-4.0.4.gem!/metadata.gz",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -200,7 +200,7 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "bc707b55141de6147a5ff82f84fc4c9869e98cf883e8e517ec4904b435013bb8"
+                    "checksumValue": "31aba30b5382981d4dbcc9853156bd6bbe62492f44a2997129a76e4f360434c9"
                 }
             ],
             "copyrightText": "NOASSERTION",
@@ -217,9 +217,9 @@
             "licenseDeclared": "Apache-2.0",
             "name": "strling",
             "packageVerificationCode": {
-                "packageVerificationCodeValue": "e721a18556681f6c12825069955e645bf189fbd1"
+                "packageVerificationCodeValue": "99fcb4a3736f0f09ecf16b59d519e25203468ed0"
             },
-            "versionInfo": "4.0.3"
+            "versionInfo": "4.0.4"
         },
         {
             "SPDXID": "SPDXRef-Dependency-1-049ad4e0c832",

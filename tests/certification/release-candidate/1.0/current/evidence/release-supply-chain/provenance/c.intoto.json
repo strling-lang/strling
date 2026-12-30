@@ -12,7 +12,7 @@
                     "--artifact-id",
                     "release:c"
                 ],
-                "productVersion": "4.0.3",
+                "productVersion": "4.0.4",
                 "registry": "github-tag:c-vVERSION",
                 "support": {
                     "external_prerequisites": [
@@ -45,14 +45,14 @@
                         "version": "cargo 1.75.0 (1d8b05cdd 2023-11-20)"
                     },
                     {
-                        "executable_sha256": "1b99826121ae6682a634e5efe09bd3e3df58ce58e0b28f849114ab5b89139c26",
+                        "executable_sha256": "d32b775cee11c3940d0ae8ca0cac87a0ff7d0506792b036100172134e8c0337c",
                         "id": "release:c:linux-x86_64:cc",
-                        "version": "gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0 Copyright (C) 2023 Free Software Foundation, Inc. This is free software; see the source for copying conditions. There is NO warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE."
+                        "version": "gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0 Copyright (C) 2023 Free Software Foundation, Inc. This is free software; see the source for copying conditions. There is NO warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE."
                     },
                     {
-                        "executable_sha256": "1c5227af4edd22d8d689def545e18ee458260c0fd579eba2187967f38817e638",
+                        "executable_sha256": "c40e28013813ec452de2b1723b399510c345b0f758d28811a98e0936824479c2",
                         "id": "release:c:linux-x86_64:cmake",
-                        "version": "cmake version 3.28.3 CMake suite maintained and supported by Kitware (kitware.com/cmake)."
+                        "version": "cmake version 3.31.10 CMake suite maintained and supported by Kitware (kitware.com/cmake)."
                     },
                     {
                         "executable_sha256": "d78b8f1d099fbcfb6f2f49ab87223b9b68fb3956642f92d6ec6de812e8afa965",
@@ -60,7 +60,7 @@
                         "version": "GNU Make 4.3 Built for x86_64-pc-linux-gnu Copyright (C) 1988-2020 Free Software Foundation, Inc. License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html> This is free software: you are free to change and redistribute it. There is NO WARRANTY, to the extent permitted by law."
                     },
                     {
-                        "executable_sha256": "e50d468e8b0adfb05733f5b87b3cff34829c4a8c1aea50c865aa8bdfe4bb150f",
+                        "executable_sha256": "665275d9e92ca17f6d04903b20c235ff1071d121c0a920ce1e08b6f234c7091a",
                         "id": "release:c:linux-x86_64:python",
                         "version": "Python 3.12.3"
                     },
@@ -80,19 +80,19 @@
                         "version": "Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35213 for x64 Copyright (C) Microsoft Corporation. All rights reserved. usage: cl [ option... ] filename... [ /link linkoption... ]"
                     },
                     {
-                        "executable_sha256": "9f25f48a9fe355a5818592de3a83497db8441bf16107f57edcf3961ef682e4ce",
+                        "executable_sha256": "fb96bf2136d285b68da7dd8446dbd39d06b6a7543775b71f653b6c6be4925b58",
                         "id": "release:c:windows-x86_64:cmake",
                         "version": "cmake version 3.31.10 CMake suite maintained and supported by Kitware (kitware.com/cmake)."
                     },
                     {
-                        "executable_sha256": "53a931682f2b25e2e0baec25a1cc41599c559f317f20956a71b9ef80734439b2",
+                        "executable_sha256": "cc6dc291113dcbcc7735835acbfc23c52ed037e4e124ff2d7a0aeae6df563a9f",
                         "id": "release:c:windows-x86_64:make",
-                        "version": "GNU Make 4.4.1 Built for x86_64-w64-mingw32 Copyright (C) 1988-2023 Free Software Foundation, Inc. License GPLv3+: GNU GPL version 3 or later <https://gnu.org/licenses/gpl.html> This is free software: you are free to change and redistribute it. There is NO WARRANTY, to the extent permitted by law."
+                        "version": "GNU Make 4.4.1 Built for Windows32 Copyright (C) 1988-2023 Free Software Foundation, Inc. License GPLv3+: GNU GPL version 3 or later <https://gnu.org/licenses/gpl.html> This is free software: you are free to change and redistribute it. There is NO WARRANTY, to the extent permitted by law."
                     },
                     {
-                        "executable_sha256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+                        "executable_sha256": "d94d9d6431f66153e03b24dec580fe55eeca94e83ae0d4542a92b6ab244ccf35",
                         "id": "release:c:windows-x86_64:python",
-                        "version": "Python 3.12.10"
+                        "version": "Python 3.12.16"
                     },
                     {
                         "executable_sha256": "9e7863a6ea57c70e875d25c5818e0f836bd8da60b07f64a578298f0064144626",
@@ -104,9 +104,9 @@
             "resolvedDependencies": [
                 {
                     "digest": {
-                        "gitCommit": "d01ac3785736ad552c90f00b4ca13c0e2e5c9c62"
+                        "gitCommit": "67d5f6ad079ce58dabd39ded07097365b1fbcdc5"
                     },
-                    "uri": "git+https://github.com/strling-lang/strling@d01ac3785736ad552c90f00b4ca13c0e2e5c9c62"
+                    "uri": "git+https://github.com/strling-lang/strling@67d5f6ad079ce58dabd39ded07097365b1fbcdc5"
                 },
                 {
                     "digest": {
@@ -116,7 +116,7 @@
                 },
                 {
                     "digest": {
-                        "sha256": "d34724bfe36c865abbbef0f01389ccbdc3b664ca116ca890731687840eb0bff2"
+                        "sha256": "7961ec14ead8101aa7b79c49c2eb17a9064f47e0ffb8cb8df25a882d1cc0a03f"
                     },
                     "uri": "strling:dependency-root:interop-cargo"
                 }
@@ -128,7 +128,7 @@
             },
             "metadata": {
                 "finishedOn": "1970-01-01T00:00:00Z",
-                "invocationId": "d01ac3785736ad552c90f00b4ca13c0e2e5c9c62:release:c",
+                "invocationId": "67d5f6ad079ce58dabd39ded07097365b1fbcdc5:release:c",
                 "startedOn": "1970-01-01T00:00:00Z"
             }
         }
@@ -143,19 +143,19 @@
         },
         {
             "digest": {
-                "sha256": "1f85176decca53f8e02d74edac0b23b3c95fa803123236f98ebc1ac15f1c1d28"
+                "sha256": "53586e69fa8ea610126499a9c08d3b7c43286b3e52111bb986b85dc345d29899"
             },
             "name": "bindings/c"
         },
         {
             "digest": {
-                "sha256": "d701466360c8ac80ba6056a5e0e24315e2dbdd4a85c899405400fea0beb95258"
+                "sha256": "77fd96e9a44126dc94e79c9828c5f68a57d231e525d6d1248e9c376f9796cc84"
             },
             "name": "bindings/interop"
         },
         {
             "digest": {
-                "sha256": "7a2895234f57e82438eefe3cee07334f979ed1c4f501dbe3297da0399fe10be6"
+                "sha256": "cc660bcca49e2e6c34ce2e4abf23991f38b5313b61a4989670f3842e5a7cdcd1"
             },
             "name": "core"
         },

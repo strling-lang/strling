@@ -5,13 +5,13 @@
             "annotationDate": "1970-01-01T00:00:00Z",
             "annotationType": "OTHER",
             "annotator": "Tool: strling-release-supply-chain",
-            "comment": "{\"id\":\"interop-cargo\",\"inputs\":[{\"path\":\"bindings/interop/Cargo.toml\",\"sha256\":\"5bcb3272f8ef96432fe1fe1b4da4180f59fba4c57815c005c0844f895f976e66\"},{\"path\":\"bindings/interop/Cargo.lock\",\"sha256\":\"dbeaba68feacab6f025dbafbf6d47798441f9b9adb0c111bda46c9af05cf5d9f\"}],\"policy\":{\"ecosystem\":\"cargo\",\"integrity_mode\":\"cargo_lock\",\"risk_mode\":\"cargo_audit\"},\"resolved_components\":[{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"block-buffer\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"0.10.4\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"cfg-if\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.0.4\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"cpufeatures\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"0.2.17\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"crypto-common\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"0.1.7\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"digest\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"0.10.7\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"generic-array\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"0.14.7\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"itoa\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.0.18\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"libc\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"0.2.189\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"memchr\",\"reported_license\":\"Unlicense OR MIT\",\"selected_license\":null,\"version\":\"2.8.3\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"proc-macro2\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.0.107\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"quote\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.0.47\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"serde\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.0.229\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"serde_core\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.0.229\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"serde_derive\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.0.229\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"serde_json\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.0.151\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"sha2\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"0.10.9\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"syn\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"3.0.3\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"typenum\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.20.1\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"unicode-ident\",\"reported_license\":\"(MIT OR Apache-2.0) AND Unicode-3.0\",\"selected_license\":null,\"version\":\"1.0.24\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"version_check\",\"reported_license\":\"MIT/Apache-2.0\",\"selected_license\":null,\"version\":\"0.9.5\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"zmij\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"1.0.23\"}],\"resolved_without_external\":false,\"risk_evidence_sha256\":\"816737bc433f0a137a71e1e19b52b6885fed56161c4940a6e88f03d42a05600d\"}"
+            "comment": "{\"id\":\"interop-cargo\",\"inputs\":[{\"path\":\"bindings/interop/Cargo.toml\",\"sha256\":\"5bcb3272f8ef96432fe1fe1b4da4180f59fba4c57815c005c0844f895f976e66\"},{\"path\":\"bindings/interop/Cargo.lock\",\"sha256\":\"cd12e6ea1443a6ef8d67573c82caf0531f49d1a480395731fa576499fd9d0213\"}],\"policy\":{\"ecosystem\":\"cargo\",\"integrity_mode\":\"cargo_lock\",\"risk_mode\":\"cargo_audit\"},\"resolved_components\":[{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"block-buffer\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"0.10.4\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"cfg-if\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.0.4\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"cpufeatures\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"0.2.17\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"crypto-common\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"0.1.7\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"digest\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"0.10.7\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"generic-array\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"0.14.7\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"itoa\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.0.18\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"libc\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"0.2.189\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"memchr\",\"reported_license\":\"Unlicense OR MIT\",\"selected_license\":null,\"version\":\"2.8.3\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"proc-macro2\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.0.107\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"quote\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.0.47\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"serde\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.0.229\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"serde_core\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.0.229\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"serde_derive\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.0.229\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"serde_json\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.0.157\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"sha2\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"0.10.9\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"syn\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"3.0.3\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"typenum\",\"reported_license\":\"MIT OR Apache-2.0\",\"selected_license\":null,\"version\":\"1.20.1\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"unicode-ident\",\"reported_license\":\"(MIT OR Apache-2.0) AND Unicode-3.0\",\"selected_license\":null,\"version\":\"1.0.24\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"version_check\",\"reported_license\":\"MIT/Apache-2.0\",\"selected_license\":null,\"version\":\"0.9.5\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"zmij\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"1.0.23\"}],\"resolved_without_external\":false,\"risk_evidence_sha256\":\"05c7e68445fbf9dce5457d6b17ba46c62f5547fcc74ec67e97e6685c8143ead7\"}"
         },
         {
             "annotationDate": "1970-01-01T00:00:00Z",
             "annotationType": "OTHER",
             "annotator": "Tool: strling-release-supply-chain",
-            "comment": "{\"id\":\"python-binding\",\"inputs\":[{\"path\":\"bindings/python/pyproject.toml\",\"sha256\":\"e283f4ab5de5fcae09f61f06f96f7bb9b74b10f635472e8cb69c4f7f16054227\"},{\"path\":\"bindings/python/requirements.txt\",\"sha256\":\"ac5bbb1311e17c52b9cb17c379ea3faa071bd5fb8129c24219a275ea46dac0d0\"},{\"path\":\"bindings/python/requirements.lock.txt\",\"sha256\":\"c4b4d2600b622fa36ce63953bb3e65b1cfc502cc0e4b770aa18759b3c147641f\"}],\"policy\":{\"ecosystem\":\"python\",\"integrity_mode\":\"hash_pinned_requirements\",\"risk_mode\":\"osv_scan\"},\"resolved_components\":[{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"auditwheel\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"6.8.2\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"build\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"1.5.0\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"colorama\",\"reported_license\":\"BSD-3-Clause\",\"selected_license\":null,\"version\":\"0.4.6\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"iniconfig\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"2.3.0\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"packaging\",\"reported_license\":\"Apache-2.0 OR BSD-2-Clause\",\"selected_license\":null,\"version\":\"26.3\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"pluggy\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"1.6.0\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"pyelftools\",\"reported_license\":\"Unlicense AND MIT\",\"selected_license\":null,\"version\":\"0.33\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"pygments\",\"reported_license\":\"BSD-2-Clause\",\"selected_license\":null,\"version\":\"2.21.0\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"pyproject-hooks\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"1.2.0\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"pytest\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"9.1.1\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"setuptools\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"84.0.0\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"wheel\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"0.48.0\"}],\"resolved_without_external\":false,\"risk_evidence_sha256\":\"fae8fa8ce1eb1b894790cf232733b6d7a2c02d71691d28b815793aebd32d08b1\"}"
+            "comment": "{\"id\":\"python-binding\",\"inputs\":[{\"path\":\"bindings/python/pyproject.toml\",\"sha256\":\"0de8e0b680d7d7918055b63dd7d611f2696b7573eed46e776abd0b7be4043750\"},{\"path\":\"bindings/python/requirements.txt\",\"sha256\":\"ac5bbb1311e17c52b9cb17c379ea3faa071bd5fb8129c24219a275ea46dac0d0\"},{\"path\":\"bindings/python/requirements.lock.txt\",\"sha256\":\"c4b4d2600b622fa36ce63953bb3e65b1cfc502cc0e4b770aa18759b3c147641f\"}],\"policy\":{\"ecosystem\":\"python\",\"integrity_mode\":\"hash_pinned_requirements\",\"risk_mode\":\"osv_scan\"},\"resolved_components\":[{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"auditwheel\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"6.8.2\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"build\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"1.5.0\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"colorama\",\"reported_license\":\"BSD-3-Clause\",\"selected_license\":null,\"version\":\"0.4.6\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"iniconfig\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"2.3.0\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"packaging\",\"reported_license\":\"Apache-2.0 OR BSD-2-Clause\",\"selected_license\":null,\"version\":\"26.3\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"pluggy\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"1.6.0\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"pyelftools\",\"reported_license\":\"Unlicense AND MIT\",\"selected_license\":null,\"version\":\"0.33\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"pygments\",\"reported_license\":\"BSD-2-Clause\",\"selected_license\":null,\"version\":\"2.21.0\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"pyproject-hooks\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"1.2.0\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"pytest\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"9.1.1\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"setuptools\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"84.0.0\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"wheel\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"0.48.0\"}],\"resolved_without_external\":false,\"risk_evidence_sha256\":\"fae8fa8ce1eb1b894790cf232733b6d7a2c02d71691d28b815793aebd32d08b1\"}"
         }
     ],
     "creationInfo": {
@@ -25,7 +25,7 @@
     "documentDescribes": [
         "SPDXRef-Package"
     ],
-    "documentNamespace": "https://strling.dev/sbom/python/65e73d25339a3a494c5fb8affab7160f126c98a3a3bde6cac3a4d5c9222e2dcc",
+    "documentNamespace": "https://strling.dev/sbom/python/141e16b79acaa80c47cdf8728f44af385f21ca2381cf556fe134820a14640707",
     "files": [
         {
             "SPDXID": "SPDXRef-File-1",
@@ -40,7 +40,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-manylinux_2_34_x86_64.whl!/STRling/__init__.py",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-manylinux_2_34_x86_64.whl!/STRling/__init__.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -51,15 +51,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "f2d1c861c81244b967209683242c7c7db7b30d7c6e3fb549ecc17c358fb12d05"
+                    "checksumValue": "73a37175b6514903e38fe459f7399b1eb88865ebbf75b854e4ddcf2bfa0c799d"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "eb789f5bc5782b02df07f08c824b20d78804999f"
+                    "checksumValue": "0141f2ec9532fb642ce91062da51be8d636a9425"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-manylinux_2_34_x86_64.whl!/STRling/_native/THIRD_PARTY_NOTICES.txt",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-manylinux_2_34_x86_64.whl!/STRling/_native/THIRD_PARTY_NOTICES.txt",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -70,15 +70,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "71a5e5bdd7b10c3a55d6c3d0df5e3c2712524b75882abae808053bbb8667faa3"
+                    "checksumValue": "2281cb1a3b68d357a09d923e6c00bf5fe5598f2ae8ce5c02809f6d339b0d6296"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "e96e71468afaa54597327ac52c7e954a8f1e24f3"
+                    "checksumValue": "bf421fddd9e30e597993387ffb2121fa2ec06e78"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-manylinux_2_34_x86_64.whl!/STRling/_native/kernel-identity.json",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-manylinux_2_34_x86_64.whl!/STRling/_native/kernel-identity.json",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -89,15 +89,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "105b5e1268dcc24abbdd9bf84822be487cf40ad2fbad04319385449c201499c3"
+                    "checksumValue": "9019ac2bc8a924da6886147e86625469e436a026e0fb2b5bfc3d990ec14adacb"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "86a8d0e9e312c7ec7b0c3e070ec88c2acdc3be8a"
+                    "checksumValue": "133e922be3d983a5a7a7df35ed8aad4f4694de7e"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-manylinux_2_34_x86_64.whl!/STRling/_native/libstrling_interop.so",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-manylinux_2_34_x86_64.whl!/STRling/_native/libstrling_interop.so",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -108,15 +108,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "9d27313a11478f93a5722a51508bfc7875b94a9282f371c360124159479b8b38"
+                    "checksumValue": "f1ed743c3b1c06af4eb8542cd7d887558205a4480ced4bf7102f1aa6b74a2f67"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "bb553d983112f323f9096d247a7477d2f689d26e"
+                    "checksumValue": "cb7822570a7ac3419d7946dc1a3e6b06df82c3ca"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-manylinux_2_34_x86_64.whl!/STRling/_product_version.py",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-manylinux_2_34_x86_64.whl!/STRling/_product_version.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -135,7 +135,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-manylinux_2_34_x86_64.whl!/STRling/compiler.py",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-manylinux_2_34_x86_64.whl!/STRling/compiler.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -154,7 +154,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-manylinux_2_34_x86_64.whl!/STRling/interop.py",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-manylinux_2_34_x86_64.whl!/STRling/interop.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -173,7 +173,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-manylinux_2_34_x86_64.whl!/STRling/simply/__init__.py",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-manylinux_2_34_x86_64.whl!/STRling/simply/__init__.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -192,7 +192,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-manylinux_2_34_x86_64.whl!/STRling/simply/constructors.py",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-manylinux_2_34_x86_64.whl!/STRling/simply/constructors.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -211,7 +211,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-manylinux_2_34_x86_64.whl!/STRling/simply/lookarounds.py",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-manylinux_2_34_x86_64.whl!/STRling/simply/lookarounds.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -230,7 +230,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-manylinux_2_34_x86_64.whl!/STRling/simply/pattern.py",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-manylinux_2_34_x86_64.whl!/STRling/simply/pattern.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -249,7 +249,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-manylinux_2_34_x86_64.whl!/STRling/simply/preview.py",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-manylinux_2_34_x86_64.whl!/STRling/simply/preview.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -268,7 +268,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-manylinux_2_34_x86_64.whl!/STRling/simply/sets.py",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-manylinux_2_34_x86_64.whl!/STRling/simply/sets.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -287,7 +287,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-manylinux_2_34_x86_64.whl!/STRling/simply/static.py",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-manylinux_2_34_x86_64.whl!/STRling/simply/static.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -306,7 +306,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-manylinux_2_34_x86_64.whl!/STRling/simply/stdlib_generated.py",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-manylinux_2_34_x86_64.whl!/STRling/simply/stdlib_generated.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -317,15 +317,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "a41a0f450c7c1e80eed689fca09854175df3241eebd307e51d4478cd61da8fa2"
+                    "checksumValue": "de7686c7746c46a7c58fbf8663cde465d1c47ff28cef8e08ff16f882237e2931"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "d8ea65daced35f9980972efc5b179a16dbb02e85"
+                    "checksumValue": "147b41c1deb819b834941a73e4324ac53f7df060"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-manylinux_2_34_x86_64.whl!/strling-4.0.3.dist-info/METADATA",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-manylinux_2_34_x86_64.whl!/strling-4.0.4.dist-info/METADATA",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -336,15 +336,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "93fdc27791a5b468d4318a3589ca7be2811bd85b887dddd631c0abc731c6d170"
+                    "checksumValue": "1888caa494313cb8151e4e803e76cd2539f3e4fa6d95db3124b6107991581e41"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "52373510572d653c7b00706a1142d71d60f51eb4"
+                    "checksumValue": "38efddebdba5df0e5938697409af10144c72922e"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-manylinux_2_34_x86_64.whl!/strling-4.0.3.dist-info/RECORD",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-manylinux_2_34_x86_64.whl!/strling-4.0.4.dist-info/RECORD",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -363,7 +363,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-manylinux_2_34_x86_64.whl!/strling-4.0.3.dist-info/WHEEL",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-manylinux_2_34_x86_64.whl!/strling-4.0.4.dist-info/WHEEL",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -382,7 +382,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-manylinux_2_34_x86_64.whl!/strling-4.0.3.dist-info/licenses/LICENSE",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-manylinux_2_34_x86_64.whl!/strling-4.0.4.dist-info/licenses/LICENSE",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -401,7 +401,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-manylinux_2_34_x86_64.whl!/strling-4.0.3.dist-info/top_level.txt",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-manylinux_2_34_x86_64.whl!/strling-4.0.4.dist-info/top_level.txt",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -420,7 +420,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-win_amd64.whl!/STRling/__init__.py",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-win_amd64.whl!/STRling/__init__.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -431,15 +431,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "f2d1c861c81244b967209683242c7c7db7b30d7c6e3fb549ecc17c358fb12d05"
+                    "checksumValue": "73a37175b6514903e38fe459f7399b1eb88865ebbf75b854e4ddcf2bfa0c799d"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "eb789f5bc5782b02df07f08c824b20d78804999f"
+                    "checksumValue": "0141f2ec9532fb642ce91062da51be8d636a9425"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-win_amd64.whl!/STRling/_native/THIRD_PARTY_NOTICES.txt",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-win_amd64.whl!/STRling/_native/THIRD_PARTY_NOTICES.txt",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -450,15 +450,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "7337c640662b5ed362329613e74428f22ffb849f7e0408c1b81a07819a3c973c"
+                    "checksumValue": "8ce9beb5f7ab2a0cff151d212ecfb095c957063ebcbc7c3f13bc1ae47285c70d"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "b5e2bfda190551d6cf09266f8a91ce6c30423aae"
+                    "checksumValue": "dcd1e7c1a905f50489cb4984f25e053d8a8b5718"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-win_amd64.whl!/STRling/_native/kernel-identity.json",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-win_amd64.whl!/STRling/_native/kernel-identity.json",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -469,15 +469,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "b41e8a65635a0055c65a9f733a019e7c3f3e66ba7e24f3ecae3be413a3cc9ae2"
+                    "checksumValue": "001c122b518538ae3a46a3833cd6ccb4355e50948c106031c4e64ab6666195ad"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "4b2b2fa4770afc414fb08413771e06c19aa8ae75"
+                    "checksumValue": "fccb86558486fca1483fcdf70c0b10d3ad467813"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-win_amd64.whl!/STRling/_native/strling_interop.dll",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-win_amd64.whl!/STRling/_native/strling_interop.dll",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -488,15 +488,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "9d27313a11478f93a5722a51508bfc7875b94a9282f371c360124159479b8b38"
+                    "checksumValue": "f1ed743c3b1c06af4eb8542cd7d887558205a4480ced4bf7102f1aa6b74a2f67"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "bb553d983112f323f9096d247a7477d2f689d26e"
+                    "checksumValue": "cb7822570a7ac3419d7946dc1a3e6b06df82c3ca"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-win_amd64.whl!/STRling/_product_version.py",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-win_amd64.whl!/STRling/_product_version.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -515,7 +515,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-win_amd64.whl!/STRling/compiler.py",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-win_amd64.whl!/STRling/compiler.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -534,7 +534,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-win_amd64.whl!/STRling/interop.py",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-win_amd64.whl!/STRling/interop.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -553,7 +553,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-win_amd64.whl!/STRling/simply/__init__.py",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-win_amd64.whl!/STRling/simply/__init__.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -572,7 +572,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-win_amd64.whl!/STRling/simply/constructors.py",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-win_amd64.whl!/STRling/simply/constructors.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -591,7 +591,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-win_amd64.whl!/STRling/simply/lookarounds.py",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-win_amd64.whl!/STRling/simply/lookarounds.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -610,7 +610,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-win_amd64.whl!/STRling/simply/pattern.py",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-win_amd64.whl!/STRling/simply/pattern.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -629,7 +629,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-win_amd64.whl!/STRling/simply/preview.py",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-win_amd64.whl!/STRling/simply/preview.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -648,7 +648,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-win_amd64.whl!/STRling/simply/sets.py",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-win_amd64.whl!/STRling/simply/sets.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -667,7 +667,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-win_amd64.whl!/STRling/simply/static.py",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-win_amd64.whl!/STRling/simply/static.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -686,7 +686,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-win_amd64.whl!/STRling/simply/stdlib_generated.py",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-win_amd64.whl!/STRling/simply/stdlib_generated.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -697,15 +697,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "a70e07513d1bd6c27457d13bacea0de6a271ac3ee96081fb5c714aeeccab510d"
+                    "checksumValue": "cc7ed69da35e5382072174b3d91ba4627b93b96a68c273517d7b7b4528ea2a4e"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "e0feb8a5c2c0419e59be234fdbd6746ce39a9706"
+                    "checksumValue": "65d5781e396b1e6c3473b66de065ec707ae94d40"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-win_amd64.whl!/strling-4.0.3.dist-info/METADATA",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-win_amd64.whl!/strling-4.0.4.dist-info/METADATA",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -716,15 +716,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "8253184b86a58f6bf3e79b1dd1e70a3ff6927da60f99b9e0c1e720dd8630f080"
+                    "checksumValue": "cb4db76d1a3be47b6382f46489b79fd80650fd15d8e47b44a989e87d20439b28"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "c179ea87b0a80420fec9c60601a2deb9f9492cde"
+                    "checksumValue": "25894076bed9f4b68a446f09ed804fd3d5b0eda4"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-win_amd64.whl!/strling-4.0.3.dist-info/RECORD",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-win_amd64.whl!/strling-4.0.4.dist-info/RECORD",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -743,7 +743,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-win_amd64.whl!/strling-4.0.3.dist-info/WHEEL",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-win_amd64.whl!/strling-4.0.4.dist-info/WHEEL",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -762,7 +762,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-win_amd64.whl!/strling-4.0.3.dist-info/licenses/LICENSE",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-win_amd64.whl!/strling-4.0.4.dist-info/licenses/LICENSE",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -781,7 +781,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3-cp312-none-win_amd64.whl!/strling-4.0.3.dist-info/top_level.txt",
+            "fileName": "bindings/python/dist/strling-4.0.4-cp312-none-win_amd64.whl!/strling-4.0.4.dist-info/top_level.txt",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -800,7 +800,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/LICENSE",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/LICENSE",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -819,7 +819,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/MANIFEST.in",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/MANIFEST.in",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -830,15 +830,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "a4ad76ac2a534b0762824348a55faea296ec03b736f0d9beffda00dc0cb52ee8"
+                    "checksumValue": "33a027b2959210981bb428136708f87eb737d364d02d1fe797c7b8712a86e615"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "37f6eebfab8053c866d923c0fac2cf1a92d1cffa"
+                    "checksumValue": "0762e89bafaa2ae6e8438cc87e7ce5ea40914435"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/PKG-INFO",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/PKG-INFO",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -849,15 +849,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "a4792109aea0d4887e10971465a63e59e7799776e3aa6d5b340a9ba5a72a9b7a"
+                    "checksumValue": "f70aaab462984a4d207bf063187812bf92fa10fc51a96501c27066d06010fb00"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "5d382ebda1470c308f1b723b14fe66d3ff368c0b"
+                    "checksumValue": "41277b20cc838c256afd1ae47acf246068f7c25c"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/README.md",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/README.md",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -868,15 +868,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "dbeaba68feacab6f025dbafbf6d47798441f9b9adb0c111bda46c9af05cf5d9f"
+                    "checksumValue": "cd12e6ea1443a6ef8d67573c82caf0531f49d1a480395731fa576499fd9d0213"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "61bff14f83ae3cfb26fafa29ae50d6bad3286126"
+                    "checksumValue": "c75da3255eb3272a9bb35d3a0609cf180e14dfa2"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/bindings/interop/Cargo.lock",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/bindings/interop/Cargo.lock",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -895,7 +895,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/bindings/interop/Cargo.toml",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/bindings/interop/Cargo.toml",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -914,7 +914,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/bindings/interop/fuzz/Cargo.toml",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/bindings/interop/fuzz/Cargo.toml",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -933,7 +933,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/bindings/interop/fuzz/fuzz_targets/common.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/bindings/interop/fuzz/fuzz_targets/common.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -952,7 +952,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/bindings/interop/fuzz/fuzz_targets/deep_compiler_protocol.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/bindings/interop/fuzz/fuzz_targets/deep_compiler_protocol.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -971,7 +971,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/bindings/interop/fuzz/fuzz_targets/deep_legacy_regex.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/bindings/interop/fuzz/fuzz_targets/deep_legacy_regex.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -990,7 +990,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/bindings/interop/fuzz/fuzz_targets/deep_normalization_analysis.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/bindings/interop/fuzz/fuzz_targets/deep_normalization_analysis.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1009,7 +1009,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/bindings/interop/fuzz/fuzz_targets/deep_semantic_dsl.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/bindings/interop/fuzz/fuzz_targets/deep_semantic_dsl.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1028,7 +1028,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/bindings/interop/fuzz/fuzz_targets/deep_target_serialization.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/bindings/interop/fuzz/fuzz_targets/deep_target_serialization.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1047,7 +1047,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/bindings/interop/fuzz/fuzz_targets/fuzz_arbitrary_bytes.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/bindings/interop/fuzz/fuzz_targets/fuzz_arbitrary_bytes.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1066,7 +1066,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/bindings/interop/fuzz/fuzz_targets/fuzz_length_boundaries.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/bindings/interop/fuzz/fuzz_targets/fuzz_length_boundaries.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1085,7 +1085,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/bindings/interop/fuzz/fuzz_targets/fuzz_ownership_sequences.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/bindings/interop/fuzz/fuzz_targets/fuzz_ownership_sequences.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1104,7 +1104,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/bindings/interop/fuzz/fuzz_targets/fuzz_simply_graphs.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/bindings/interop/fuzz/fuzz_targets/fuzz_simply_graphs.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1123,7 +1123,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/bindings/interop/fuzz/fuzz_targets/fuzz_structured_envelope.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/bindings/interop/fuzz/fuzz_targets/fuzz_structured_envelope.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1142,7 +1142,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/bindings/interop/fuzz/fuzz_targets/fuzz_target_profiles.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/bindings/interop/fuzz/fuzz_targets/fuzz_target_profiles.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1161,7 +1161,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/bindings/interop/src/lib.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/bindings/interop/src/lib.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1180,7 +1180,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/bindings/interop/src/native.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/bindings/interop/src/native.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1191,15 +1191,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "b468f21de1bb4cba005dde5e58e5e0e728fdf629481993bbfaf8d140bbd8cdab"
+                    "checksumValue": "e7eb0e06950949a9c1476b617814132d4478b23d8dd26a8da3cca847bf1571da"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "0193d10b2e0acbf5ef07686aa8afd67d431379f6"
+                    "checksumValue": "b8bb88006092720b33b38d5fd60ebd13526de57c"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/bindings/interop/src/product_version.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/bindings/interop/src/product_version.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1218,7 +1218,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/bindings/interop/src/protocol.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/bindings/interop/src/protocol.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1237,7 +1237,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/bindings/interop/src/wasm.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/bindings/interop/src/wasm.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1248,15 +1248,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "c2165bb39e6660cdb2f4c56e7fb13f51d459dd05b0910036a8c061b083738d00"
+                    "checksumValue": "896a5d585d51fd326f1326a403615da0f3502e15974852a507fda7fc52c0d768"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "7c96b35757a959332f88480d8769d5eb3513ae84"
+                    "checksumValue": "dc19dd12afa041a78c16c796de211980d084caf4"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/internal/Cargo.lock",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/internal/Cargo.lock",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1275,7 +1275,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/internal/Cargo.toml",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/internal/Cargo.toml",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1294,7 +1294,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/capability_evaluation.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/capability_evaluation.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1313,7 +1313,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/capability_pipeline.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/capability_pipeline.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1332,7 +1332,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/compiler_pipeline.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/compiler_pipeline.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1351,7 +1351,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/conformance/mod.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/conformance/mod.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1370,7 +1370,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/diagnostic/mod.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/diagnostic/mod.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1389,7 +1389,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/diagnostic_generation.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/diagnostic_generation.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1408,7 +1408,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/diagnostic_generation/quality.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/diagnostic_generation/quality.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1427,7 +1427,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/ecmascript_lowering.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/ecmascript_lowering.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1446,7 +1446,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/ecmascript_serialization.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/ecmascript_serialization.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1465,7 +1465,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/editor_intelligence.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/editor_intelligence.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1484,7 +1484,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/explanation.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/explanation.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1503,7 +1503,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/kernel.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/kernel.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1522,7 +1522,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/lib.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/lib.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1541,7 +1541,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/lib_public.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/lib_public.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1552,15 +1552,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "65ec99fc9f71058add6604ec8887afc1a21695110a72d8b3d9072f321f4482c7"
+                    "checksumValue": "91a4ca8ed1e3b3502f9ecd3b49622c536e49017ee91a90522e518c08428910be"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "28ddfc60cd108eaf705ccf3b8f32c88f61499794"
+                    "checksumValue": "9b9397bcf3a31c9552aa5623c15c3864ce2822a3"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/no_match_explanation.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/no_match_explanation.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1579,7 +1579,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/normalization.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/normalization.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1598,7 +1598,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/portability_diagnostics.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/portability_diagnostics.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1617,7 +1617,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/portability_planning.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/portability_planning.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1636,7 +1636,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/portability_planning/equivalence.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/portability_planning/equivalence.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1655,7 +1655,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/portability_planning/validation.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/portability_planning/validation.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1674,7 +1674,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/post_lowering_requirements.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/post_lowering_requirements.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1693,7 +1693,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/protocol/analysis.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/protocol/analysis.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1712,7 +1712,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/protocol/exchange.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/protocol/exchange.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1731,7 +1731,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/protocol/mod.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/protocol/mod.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1750,7 +1750,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/protocol/request.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/protocol/request.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1769,7 +1769,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/protocol/result.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/protocol/result.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1788,7 +1788,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/python_re_lowering.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/python_re_lowering.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1807,7 +1807,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/python_re_serialization.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/python_re_serialization.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1826,7 +1826,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/regex_frontend.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/regex_frontend.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1845,7 +1845,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/safety_analysis.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/safety_analysis.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1864,7 +1864,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/safety_analysis/repetition.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/safety_analysis/repetition.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1883,7 +1883,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/semantic/mod.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/semantic/mod.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1902,7 +1902,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/semantic_analysis.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/semantic_analysis.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1921,7 +1921,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/semantic_analysis/capture.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/semantic_analysis/capture.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1940,7 +1940,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/semantic_analysis/consumption.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/semantic_analysis/consumption.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1959,7 +1959,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/semantic_compatibility.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/semantic_compatibility.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1978,7 +1978,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/semantic_conversion.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/semantic_conversion.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -1997,7 +1997,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/semantic_frontend.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/semantic_frontend.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2016,7 +2016,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/semantic_rewrite.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/semantic_rewrite.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2035,7 +2035,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/simply.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/simply.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2054,7 +2054,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/source/mod.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/source/mod.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2073,7 +2073,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/stdlib.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/stdlib.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2092,7 +2092,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/structural_analysis.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/structural_analysis.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2111,7 +2111,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/target/mod.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/target/mod.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2130,7 +2130,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/target/profile.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/target/profile.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2149,7 +2149,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/target_lowering.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/target_lowering.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2168,7 +2168,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/target_serialization.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/target_serialization.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2187,7 +2187,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/core/src/validation/mod.rs",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/core/src/validation/mod.rs",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2206,7 +2206,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/spec/interop/1.0/abi.json",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/spec/interop/1.0/abi.json",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2225,7 +2225,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/spec/portability/equivalence/1.0/atomic-literal-elision.cases.json",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/spec/portability/equivalence/1.0/atomic-literal-elision.cases.json",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2244,7 +2244,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/spec/portability/equivalence/1.0/exact-once-repetition-elision.cases.json",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/spec/portability/equivalence/1.0/exact-once-repetition-elision.cases.json",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2263,7 +2263,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/spec/portability/equivalence/1.0/registry.json",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/spec/portability/equivalence/1.0/registry.json",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2282,7 +2282,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/spec/portability/equivalence/1.0/registry.schema.json",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/spec/portability/equivalence/1.0/registry.schema.json",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2301,7 +2301,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/spec/stdlib/registry/1.0/canonical-semantics.json",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/spec/stdlib/registry/1.0/canonical-semantics.json",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2320,7 +2320,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/spec/targets/profiles/ecmascript-2024.json",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/spec/targets/profiles/ecmascript-2024.json",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2339,7 +2339,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/spec/targets/profiles/pcre2-10.42.json",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/spec/targets/profiles/pcre2-10.42.json",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2358,7 +2358,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/spec/targets/profiles/pcre2-10.43.json",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/spec/targets/profiles/pcre2-10.43.json",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2377,7 +2377,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/spec/targets/profiles/python-re-3.11-bytes.json",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/spec/targets/profiles/python-re-3.11-bytes.json",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2396,7 +2396,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/spec/targets/profiles/python-re-3.11.json",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/spec/targets/profiles/python-re-3.11.json",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2415,7 +2415,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/tests/conformance/ecmascript-runtime-certification.json",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/tests/conformance/ecmascript-runtime-certification.json",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2434,7 +2434,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/tests/conformance/pcre2-runtime-certification.json",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/tests/conformance/pcre2-runtime-certification.json",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2453,7 +2453,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/tests/conformance/python-re-runtime-certification.json",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/tests/conformance/python-re-runtime-certification.json",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2472,7 +2472,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/tooling/native_release_build.py",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/tooling/native_release_build.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2491,7 +2491,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/_native_source/tooling/release_notices.py",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/_native_source/tooling/release_notices.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2502,15 +2502,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "e283f4ab5de5fcae09f61f06f96f7bb9b74b10f635472e8cb69c4f7f16054227"
+                    "checksumValue": "0de8e0b680d7d7918055b63dd7d611f2696b7573eed46e776abd0b7be4043750"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "3b6c776d7abf631b75cc992c3274faf29b527a83"
+                    "checksumValue": "261110e577ee63ff93915e3ac600dcdf7501e846"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/pyproject.toml",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/pyproject.toml",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2529,7 +2529,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/scripts/assemble_native.py",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/scripts/assemble_native.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2548,7 +2548,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/setup.cfg",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/setup.cfg",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2567,7 +2567,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/setup.py",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/setup.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2578,15 +2578,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "a4ad76ac2a534b0762824348a55faea296ec03b736f0d9beffda00dc0cb52ee8"
+                    "checksumValue": "33a027b2959210981bb428136708f87eb737d364d02d1fe797c7b8712a86e615"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "37f6eebfab8053c866d923c0fac2cf1a92d1cffa"
+                    "checksumValue": "0762e89bafaa2ae6e8438cc87e7ce5ea40914435"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/src/STRling.egg-info/PKG-INFO",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/src/STRling.egg-info/PKG-INFO",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2605,7 +2605,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/src/STRling.egg-info/SOURCES.txt",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/src/STRling.egg-info/SOURCES.txt",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2624,7 +2624,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/src/STRling.egg-info/dependency_links.txt",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/src/STRling.egg-info/dependency_links.txt",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2643,7 +2643,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/src/STRling.egg-info/not-zip-safe",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/src/STRling.egg-info/not-zip-safe",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2662,7 +2662,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/src/STRling.egg-info/top_level.txt",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/src/STRling.egg-info/top_level.txt",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2681,7 +2681,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/src/STRling/__init__.py",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/src/STRling/__init__.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2692,15 +2692,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "9d27313a11478f93a5722a51508bfc7875b94a9282f371c360124159479b8b38"
+                    "checksumValue": "f1ed743c3b1c06af4eb8542cd7d887558205a4480ced4bf7102f1aa6b74a2f67"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "bb553d983112f323f9096d247a7477d2f689d26e"
+                    "checksumValue": "cb7822570a7ac3419d7946dc1a3e6b06df82c3ca"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/src/STRling/_product_version.py",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/src/STRling/_product_version.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2719,7 +2719,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/src/STRling/compiler.py",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/src/STRling/compiler.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2738,7 +2738,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/src/STRling/interop.py",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/src/STRling/interop.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2757,7 +2757,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/src/STRling/simply/__init__.py",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/src/STRling/simply/__init__.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2776,7 +2776,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/src/STRling/simply/constructors.py",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/src/STRling/simply/constructors.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2795,7 +2795,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/src/STRling/simply/lookarounds.py",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/src/STRling/simply/lookarounds.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2814,7 +2814,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/src/STRling/simply/pattern.py",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/src/STRling/simply/pattern.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2833,7 +2833,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/src/STRling/simply/preview.py",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/src/STRling/simply/preview.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2852,7 +2852,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/src/STRling/simply/sets.py",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/src/STRling/simply/sets.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2871,7 +2871,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/src/STRling/simply/static.py",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/src/STRling/simply/static.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2890,7 +2890,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/src/STRling/simply/stdlib_generated.py",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/src/STRling/simply/stdlib_generated.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2909,7 +2909,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/tests/test_compiler.py",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/tests/test_compiler.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2928,7 +2928,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/tests/test_interop.py",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/tests/test_interop.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2947,7 +2947,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/tests/test_package.py",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/tests/test_package.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2966,7 +2966,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/python/dist/strling-4.0.3.tar.gz!/strling-4.0.3/tests/test_simply.py",
+            "fileName": "bindings/python/dist/strling-4.0.4.tar.gz!/strling-4.0.4/tests/test_simply.py",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -2980,7 +2980,7 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "65e73d25339a3a494c5fb8affab7160f126c98a3a3bde6cac3a4d5c9222e2dcc"
+                    "checksumValue": "141e16b79acaa80c47cdf8728f44af385f21ca2381cf556fe134820a14640707"
                 }
             ],
             "copyrightText": "NOASSERTION",
@@ -2997,9 +2997,9 @@
             "licenseDeclared": "Apache-2.0",
             "name": "STRling",
             "packageVerificationCode": {
-                "packageVerificationCodeValue": "dd53c63eb4ac6fd7a76bc81acba938831c19ab4e"
+                "packageVerificationCodeValue": "d74faffd5b7badc7abd8df93de8e036df6ab0b84"
             },
-            "versionInfo": "4.0.3"
+            "versionInfo": "4.0.4"
         },
         {
             "SPDXID": "SPDXRef-Dependency-1-b0caa67097f1",
@@ -3352,7 +3352,7 @@
             "versionInfo": "1.0.229"
         },
         {
-            "SPDXID": "SPDXRef-Dependency-15-c3bc0325c7ac",
+            "SPDXID": "SPDXRef-Dependency-15-629f366c55e3",
             "annotations": [
                 {
                     "annotationDate": "1970-01-01T00:00:00Z",
@@ -3366,7 +3366,7 @@
             "externalRefs": [
                 {
                     "referenceCategory": "OTHER",
-                    "referenceLocator": "{\"dependency_root\":\"interop-cargo\",\"ecosystem\":\"cargo\",\"name\":\"serde_json\",\"version\":\"1.0.151\"}",
+                    "referenceLocator": "{\"dependency_root\":\"interop-cargo\",\"ecosystem\":\"cargo\",\"name\":\"serde_json\",\"version\":\"1.0.157\"}",
                     "referenceType": "strling-dependency-coordinate"
                 }
             ],
@@ -3374,7 +3374,7 @@
             "licenseConcluded": "MIT OR Apache-2.0",
             "licenseDeclared": "MIT OR Apache-2.0",
             "name": "serde_json",
-            "versionInfo": "1.0.151"
+            "versionInfo": "1.0.157"
         },
         {
             "SPDXID": "SPDXRef-Dependency-16-2e7fb4d699eb",
@@ -4679,7 +4679,7 @@
             "spdxElementId": "SPDXRef-Package"
         },
         {
-            "relatedSpdxElement": "SPDXRef-Dependency-15-c3bc0325c7ac",
+            "relatedSpdxElement": "SPDXRef-Dependency-15-629f366c55e3",
             "relationshipType": "DEPENDS_ON",
             "spdxElementId": "SPDXRef-Package"
         },

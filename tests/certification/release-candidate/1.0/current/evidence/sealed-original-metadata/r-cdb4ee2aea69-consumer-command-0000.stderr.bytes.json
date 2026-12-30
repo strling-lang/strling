@@ -1,0 +1,10 @@
+{
+  "schema_version": "strling-evidence-byte-archive-v1",
+  "document_kind": "supplemental-evidence-bytes",
+  "source": "67d5f6ad079ce58dabd39ded07097365b1fbcdc5",
+  "original_name": "cdb4ee2aea69-consumer-command-0000.stderr",
+  "bytes": 667,
+  "sha256": "2f50cf812747b1022decc701b9eac95710914df35a7d1fc669dfc1ad836c000f",
+  "encoding": "gzip+base64",
+  "payload": "H4sIAAAAAAACA52Su26DQBBFe75iOttIPGJbLtI6qRLFUqR8wLI7wMbLLtqHLVLk2zOLwSJNijSged05dyAFqZ1nSkndQOpMsBxT6Bk/swZh5byNlRXkeZ6kKQQX+2igQTFPMi+NjkUlK5fcOo7ATddLhfYRVg3nsP6ogvYBHnb5Li+zQxjD7fd2n5f7fLuZCqtkgeMNFL7riwki6y1eJF4zYXjoUPtxcdb4y4EHURY2IwDL7FCU5evp+JJNLijUeJ1VipGSaN/joxo8ZhMqMC2AdvTM4v0CtbGg2NcAyjBB43GoRdXTO12eLuYoFpLjqF4FqWL/XWhR8+h8LMl6VqBjzn2caahwXEfZ2pqO+rveRGOU5fdr8xb5OcqwyhkVfGT2rSNJcC1ZEGCqT+Tejb7EoFknOdxOJP8HUkvN1C+IPxXOiD1tB4vcWMKpF06W/84InqTwdHp7hvX0nTbJD0iudxGbAgAA"
+}

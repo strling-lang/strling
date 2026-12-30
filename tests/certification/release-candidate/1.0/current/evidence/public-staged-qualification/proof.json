@@ -1,306 +1,11 @@
 {
-  "source": "d01ac3785736ad552c90f00b4ca13c0e2e5c9c62",
+  "source": "67d5f6ad079ce58dabd39ded07097365b1fbcdc5",
   "status": "passed-current-source-staged-qualification",
+  "public_release_verified": false,
+  "publication_authorized": false,
   "artifact_routes": 17,
   "supported_consumer_scopes": 15,
   "public_obligations": 256,
-  "consumers": [
-    {
-      "artifact_id": "release:c",
-      "scope": "windows-x86_64",
-      "receipt_fingerprint": "37c14a8eb99db3f4987201a6d6badcd72e6dd0c438509e7e9e822c6a60262a56",
-      "seconds": 162.73400000017136
-    },
-    {
-      "artifact_id": "release:cpp",
-      "scope": "windows-x86_64",
-      "receipt_fingerprint": "085517b4c83592cafc295e4e08ab5286320721c1a419d37910288ef017fa4627",
-      "seconds": 25.95299999997951
-    },
-    {
-      "artifact_id": "release:csharp",
-      "scope": "windows-x86_64",
-      "receipt_fingerprint": "51fd9212d39a9e7a1acb03096e196f4b9b2840bd24919ff7dd76f310b26e3458",
-      "seconds": 13.766000000061467
-    },
-    {
-      "artifact_id": "release:fsharp",
-      "scope": "windows-x86_64",
-      "receipt_fingerprint": "436a69e0781ccd936ea5120a70a8f434d87d56702f0143fb5290da99bacd02f9",
-      "seconds": 37.03099999995902
-    },
-    {
-      "artifact_id": "release:java",
-      "scope": "windows-x86_64",
-      "receipt_fingerprint": "ed2fda2db94b829688e8fa5204888e7c60c0177670f5dabcd5a6c10da25457c5",
-      "seconds": 5.530999999959022
-    },
-    {
-      "artifact_id": "release:kotlin",
-      "scope": "windows-x86_64",
-      "receipt_fingerprint": "136e720620d986fff959b2d4d4502badde5d95b8c7b1f1ee93c261887cf26e59",
-      "seconds": 58.375
-    },
-    {
-      "artifact_id": "release:python",
-      "scope": "windows-x86_64",
-      "receipt_fingerprint": "c45bf03ae827be80d233337ffcbcbd42a63fc0b766ed9e6d32a02c28c8b66716",
-      "seconds": 8.359999999869615
-    },
-    {
-      "artifact_id": "release:rust",
-      "scope": "windows-x86_64",
-      "receipt_fingerprint": "441648829c7a6d00e96440ba6522641ae42b78a47a794130bf186f281852cbf3",
-      "seconds": 67.09400000004098
-    },
-    {
-      "artifact_id": "release:c",
-      "scope": "linux-x86_64",
-      "receipt_fingerprint": "050b83714ccfde5f3ba4f580bcaaba6bf2a73ab2ec6553b889713496929467f8",
-      "seconds": 223.54726889403537
-    },
-    {
-      "artifact_id": "release:cpp",
-      "scope": "linux-x86_64",
-      "receipt_fingerprint": "dd4192535304f46576fb63d46a0ba6175e52165197cb9eb0d6feb65a3a432e3e",
-      "seconds": 37.738468220923096
-    },
-    {
-      "artifact_id": "release:dart",
-      "scope": "linux-x86_64",
-      "receipt_fingerprint": "8105ac7bc3a1692e123a4f91757da1c8b1b80499b383b652877187b2ceecc16f",
-      "seconds": 34.09949400299229
-    },
-    {
-      "artifact_id": "release:go",
-      "scope": "linux-x86_64",
-      "receipt_fingerprint": "f0dd966be66a9425122c738bb83fe9291b2a9585e74b469f25fc66252a77b726",
-      "seconds": 76.06510965607595
-    },
-    {
-      "artifact_id": "release:python",
-      "scope": "linux-x86_64",
-      "receipt_fingerprint": "559d2bc5f34f8b8bae97696aa6363b73211a063399ecb87b260e90c4c3108cc4",
-      "seconds": 69.53716539603192
-    },
-    {
-      "artifact_id": "release:rust",
-      "scope": "linux-x86_64",
-      "receipt_fingerprint": "1ac05a7a5425d27b02be0e934738caa60130f1a462b98f949ca2ed7087db9ab3",
-      "seconds": 71.53817818895914
-    },
-    {
-      "artifact_id": "release:swift",
-      "scope": "linux-x86_64",
-      "receipt_fingerprint": "0e6fb3ee016bf56bd2d023859344892f320c22876fab6f2e40936454d27afc4f",
-      "seconds": 82.10701938706916
-    }
-  ],
-  "evidence_files": [
-    {
-      "path": "artifacts/qualification.json",
-      "bytes": 3212,
-      "sha256": "b7803411572ebed96f3042fca3f635cfa18e7a2b3b7ccfcc8e3b2f262db61f5f"
-    },
-    {
-      "path": "artifacts/release-c.json",
-      "bytes": 66574,
-      "sha256": "2bd03ab76c6882f8b73edf8abe50ab2c7d2226ca3535cf46a7f3ad4fb4a76916"
-    },
-    {
-      "path": "artifacts/release-cpp.json",
-      "bytes": 17129,
-      "sha256": "7829548635a96073bcb56971002243d6d745ddf954f26a6f2495753ed8a18462"
-    },
-    {
-      "path": "artifacts/release-csharp.json",
-      "bytes": 8265,
-      "sha256": "76cea5d382f19e00fbd0a4e13bad57a35f11ddbec39a7e97c9425304ac8120d1"
-    },
-    {
-      "path": "artifacts/release-dart.json",
-      "bytes": 8819,
-      "sha256": "a64357d8daa61c75c1aabbd2fb2fd5d7c9e7be38d608fb8acff095246090396d"
-    },
-    {
-      "path": "artifacts/release-fsharp.json",
-      "bytes": 8312,
-      "sha256": "caa3d184f13a2e9b45f55e4b2786dafac9935ad48708ea9565af76d699a257bb"
-    },
-    {
-      "path": "artifacts/release-go.json",
-      "bytes": 62972,
-      "sha256": "9bb7c67eb51951020178c325bb56fe8101aa1e43634066916f9da46385622b58"
-    },
-    {
-      "path": "artifacts/release-java.json",
-      "bytes": 10487,
-      "sha256": "5796146e08dd26098461b6388733ed271b170b5a23cc5103e6e8eea6f63f0f63"
-    },
-    {
-      "path": "artifacts/release-kotlin.json",
-      "bytes": 9153,
-      "sha256": "66def51c1fd3a7bc89725752ddbc82d9d7b863907f25085a7daddad2e30a9dc8"
-    },
-    {
-      "path": "artifacts/release-lua.json",
-      "bytes": 5142,
-      "sha256": "fe447be6d6d5fdc651580b83b7dd82e588f4b87a51b1e4f30c904732a334c77f"
-    },
-    {
-      "path": "artifacts/release-perl.json",
-      "bytes": 5053,
-      "sha256": "a649d53a0498321729e59e54b48d43576797937d5551a5bc2aa4ded6f0c72a7f"
-    },
-    {
-      "path": "artifacts/release-php.json",
-      "bytes": 60700,
-      "sha256": "33518ce7c5faa892672b48efd2ff49a3ddca52f633cbfe0e388cfba0d5e51515"
-    },
-    {
-      "path": "artifacts/release-python.json",
-      "bytes": 11784,
-      "sha256": "fe53642ee7436e3588ba57f7a8571e9be52fed0e3aa6d50540f0d617218c257b"
-    },
-    {
-      "path": "artifacts/release-r.json",
-      "bytes": 60778,
-      "sha256": "6a93a824687cb39688785ca72690baf287e24ca7ca9dda209ee6f7f0fc8bbce6"
-    },
-    {
-      "path": "artifacts/release-ruby.json",
-      "bytes": 5101,
-      "sha256": "caca495debdc6d0d1cc6497ee08456cbe0577a5adcc9b55b70e971a68f26772c"
-    },
-    {
-      "path": "artifacts/release-rust.json",
-      "bytes": 10851,
-      "sha256": "60393137122a0d3046290b0af00c3114b81decd9483c0feff601663291f1b968"
-    },
-    {
-      "path": "artifacts/release-swift.json",
-      "bytes": 63467,
-      "sha256": "4d3ed2104f646e6cbd76735c06610aa9dc16e623d8e06b10d83577d34d9df493"
-    },
-    {
-      "path": "artifacts/release-typescript.json",
-      "bytes": 5368,
-      "sha256": "ca133939c84066bccc0b92bdc1184be06945d069a446567d9fd39d4a4f09fb70"
-    },
-    {
-      "path": "consumers/windows-x86_64/summary.json",
-      "bytes": 384,
-      "sha256": "0599103343785844154d9ed6288db3519ac6272ca9c84c4127def8c1ad8b42cc"
-    },
-    {
-      "path": "consumers/windows-x86_64/c.json",
-      "bytes": 6239,
-      "sha256": "30c1ac52a3284a57fe0b47861e80b933f1530f874f15ebd6b662fe579c05def8"
-    },
-    {
-      "path": "consumers/windows-x86_64/cpp.json",
-      "bytes": 5845,
-      "sha256": "a526394bc7d06c47c0f9f763934f8eaaf9975739e0644c40acd4c763ce9432a7"
-    },
-    {
-      "path": "consumers/windows-x86_64/csharp.json",
-      "bytes": 4327,
-      "sha256": "53a3627f6049266e97bc8ab8eea3549126373efea545187e1525155a4a9bc9dc"
-    },
-    {
-      "path": "consumers/windows-x86_64/fsharp.json",
-      "bytes": 4243,
-      "sha256": "0821648f68e980da5e14f753662b546a1e476b78761a45d58d4b372f383daf61"
-    },
-    {
-      "path": "consumers/windows-x86_64/java.json",
-      "bytes": 4993,
-      "sha256": "368c598068277319ec6dc032b350aeba52cc8fc29bdef7742fbe58570605dd01"
-    },
-    {
-      "path": "consumers/windows-x86_64/kotlin.json",
-      "bytes": 6290,
-      "sha256": "5e0560708bb2275bb9984fe2b812e595b857246f1edb8891cf1574b560cb0b2b"
-    },
-    {
-      "path": "consumers/windows-x86_64/python.json",
-      "bytes": 4392,
-      "sha256": "a5939b23d5b794298b618ba8372de0a7dba3c5163b26c20a1ce50ff2c92cf332"
-    },
-    {
-      "path": "consumers/windows-x86_64/rust.json",
-      "bytes": 5069,
-      "sha256": "25487334cc6807ee96e399f89ed3f84c45c97f17040b63e2b98c9f5cc7135987"
-    },
-    {
-      "path": "consumers/linux-x86_64/summary.json",
-      "bytes": 394,
-      "sha256": "b9d9fe74b80cbfaa9200c3aa1d02b7dea174650f6feaabb9efb1d3969fe9baf0"
-    },
-    {
-      "path": "consumers/linux-x86_64/c.json",
-      "bytes": 5693,
-      "sha256": "43346dde5c589dbb450dc5fddeade3858a66d6ead02edd5b4f0eb5c555620d2d"
-    },
-    {
-      "path": "consumers/linux-x86_64/cpp.json",
-      "bytes": 5243,
-      "sha256": "b7558c465490c1f466a5452bbcef9ff9872880e116faa0f1bc03446cd6e1006c"
-    },
-    {
-      "path": "consumers/linux-x86_64/dart.json",
-      "bytes": 3877,
-      "sha256": "bce3952b4eabdca0f902cc5b8fc3d552a6a42b7186e622bb49c3bbaef7c3a007"
-    },
-    {
-      "path": "consumers/linux-x86_64/go.json",
-      "bytes": 4649,
-      "sha256": "258ff0d8a63ceaee69a4aabd587273c831c74b8b44b27a5aa0a6cf664244c8ff"
-    },
-    {
-      "path": "consumers/linux-x86_64/python.json",
-      "bytes": 3990,
-      "sha256": "4df9ddc27597cb57e0c1015631efd134058afacbd98690cb45a74ba2a1d127fa"
-    },
-    {
-      "path": "consumers/linux-x86_64/rust.json",
-      "bytes": 4635,
-      "sha256": "ac43f5b99c8962455896cb56246c28b017c3f4256d35e1a3007938348fd3bd1f"
-    },
-    {
-      "path": "consumers/linux-x86_64/swift.json",
-      "bytes": 3913,
-      "sha256": "3f77b319a18217e320fb1dac51b400eaa15369ec70913a3fffde20db7057fd85"
-    },
-    {
-      "path": "prerequisites/jvm/receipt.json",
-      "bytes": 1103,
-      "sha256": "9b547278333e7491caba862f2c62340790b9612f24454d50214367d89eb8c503"
-    },
-    {
-      "path": "prerequisites/kotlin/receipt.json",
-      "bytes": 325,
-      "sha256": "9e6bf078e31bfbe73caa6f5f8274d934910497ca895fe5f6867fbd0769f0f368"
-    },
-    {
-      "path": "prerequisites/kotlin/preparation-output.json",
-      "bytes": 1029,
-      "sha256": "3238d63ec93d153ada5e361d38cc50aca2982e0c2aab364f2d392b9e959d5802"
-    },
-    {
-      "path": "prerequisites/dart/receipt.json",
-      "bytes": 876,
-      "sha256": "3574bf867a56fd2ec8fe545bad37f63f430aed68d87b8c0ac5025d8422d65e6f"
-    },
-    {
-      "path": "prerequisites/dart/preparation-output.json",
-      "bytes": 597,
-      "sha256": "68e0b46670dbc0fc008bb9270aa891282e81b2fccda60b5069f39f5b283266fa"
-    }
-  ],
-  "authority": "engineering-only",
-  "public_release_verified": false,
-  "publication_authorized": false,
   "coverage": [
     {
       "id": "release:c:coordinate",
@@ -308,9 +13,9 @@
       "check": "coordinate",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-c.json",
       "status": "READY",
-      "evidence": "artifacts/release-c.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:c:metadata",
@@ -318,9 +23,9 @@
       "check": "metadata",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-c.json",
       "status": "READY",
-      "evidence": "artifacts/release-c.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:c:artifact",
@@ -328,9 +33,9 @@
       "check": "artifact",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-c.json",
       "status": "READY",
-      "evidence": "artifacts/release-c.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:c:source",
@@ -338,9 +43,9 @@
       "check": "source",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-c.json",
       "status": "READY",
-      "evidence": "artifacts/release-c.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:c:sbom",
@@ -348,9 +53,9 @@
       "check": "sbom",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-c.json",
       "status": "READY",
-      "evidence": "artifacts/release-c.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:c:provenance",
@@ -358,9 +63,9 @@
       "check": "provenance",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-c.json",
       "status": "READY",
-      "evidence": "artifacts/release-c.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:c:documentation",
@@ -368,9 +73,9 @@
       "check": "documentation",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-c.json",
       "status": "READY",
-      "evidence": "artifacts/release-c.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:c:scope",
@@ -378,9 +83,9 @@
       "check": "scope",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-c.json",
       "status": "READY",
-      "evidence": "artifacts/release-c.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:c:windows-x86_64:installation",
@@ -388,10 +93,10 @@
       "check": "installation",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/c.json",
       "status": "READY",
-      "receipt_fingerprint": "37c14a8eb99db3f4987201a6d6badcd72e6dd0c438509e7e9e822c6a60262a56",
-      "evidence": "consumers/windows-x86_64/c.json"
+      "authority": "staged",
+      "receipt_fingerprint": "7724549aa1c50040e03284fea5a20f97b2cf83af37b1d62271c68e8fba7c65a3"
     },
     {
       "id": "release:c:windows-x86_64:public-api",
@@ -399,10 +104,10 @@
       "check": "public-api",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/c.json",
       "status": "READY",
-      "receipt_fingerprint": "37c14a8eb99db3f4987201a6d6badcd72e6dd0c438509e7e9e822c6a60262a56",
-      "evidence": "consumers/windows-x86_64/c.json"
+      "authority": "staged",
+      "receipt_fingerprint": "7724549aa1c50040e03284fea5a20f97b2cf83af37b1d62271c68e8fba7c65a3"
     },
     {
       "id": "release:c:windows-x86_64:product-version",
@@ -410,10 +115,10 @@
       "check": "product-version",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/c.json",
       "status": "READY",
-      "receipt_fingerprint": "37c14a8eb99db3f4987201a6d6badcd72e6dd0c438509e7e9e822c6a60262a56",
-      "evidence": "consumers/windows-x86_64/c.json"
+      "authority": "staged",
+      "receipt_fingerprint": "7724549aa1c50040e03284fea5a20f97b2cf83af37b1d62271c68e8fba7c65a3"
     },
     {
       "id": "release:c:windows-x86_64:canonical-compiler",
@@ -421,10 +126,10 @@
       "check": "canonical-compiler",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/c.json",
       "status": "READY",
-      "receipt_fingerprint": "37c14a8eb99db3f4987201a6d6badcd72e6dd0c438509e7e9e822c6a60262a56",
-      "evidence": "consumers/windows-x86_64/c.json"
+      "authority": "staged",
+      "receipt_fingerprint": "7724549aa1c50040e03284fea5a20f97b2cf83af37b1d62271c68e8fba7c65a3"
     },
     {
       "id": "release:c:windows-x86_64:native-wasm",
@@ -432,10 +137,10 @@
       "check": "native-wasm",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/c.json",
       "status": "READY",
-      "receipt_fingerprint": "37c14a8eb99db3f4987201a6d6badcd72e6dd0c438509e7e9e822c6a60262a56",
-      "evidence": "consumers/windows-x86_64/c.json"
+      "authority": "staged",
+      "receipt_fingerprint": "7724549aa1c50040e03284fea5a20f97b2cf83af37b1d62271c68e8fba7c65a3"
     },
     {
       "id": "release:c:windows-x86_64:target-compatibility",
@@ -443,10 +148,10 @@
       "check": "target-compatibility",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/c.json",
       "status": "READY",
-      "receipt_fingerprint": "37c14a8eb99db3f4987201a6d6badcd72e6dd0c438509e7e9e822c6a60262a56",
-      "evidence": "consumers/windows-x86_64/c.json"
+      "authority": "staged",
+      "receipt_fingerprint": "7724549aa1c50040e03284fea5a20f97b2cf83af37b1d62271c68e8fba7c65a3"
     },
     {
       "id": "release:c:windows-x86_64:kernel-rejection",
@@ -454,10 +159,10 @@
       "check": "kernel-rejection",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/c.json",
       "status": "READY",
-      "receipt_fingerprint": "37c14a8eb99db3f4987201a6d6badcd72e6dd0c438509e7e9e822c6a60262a56",
-      "evidence": "consumers/windows-x86_64/c.json"
+      "authority": "staged",
+      "receipt_fingerprint": "7724549aa1c50040e03284fea5a20f97b2cf83af37b1d62271c68e8fba7c65a3"
     },
     {
       "id": "release:c:windows-x86_64:isolation",
@@ -465,10 +170,10 @@
       "check": "isolation",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/c.json",
       "status": "READY",
-      "receipt_fingerprint": "37c14a8eb99db3f4987201a6d6badcd72e6dd0c438509e7e9e822c6a60262a56",
-      "evidence": "consumers/windows-x86_64/c.json"
+      "authority": "staged",
+      "receipt_fingerprint": "7724549aa1c50040e03284fea5a20f97b2cf83af37b1d62271c68e8fba7c65a3"
     },
     {
       "id": "release:c:linux-x86_64:installation",
@@ -476,10 +181,10 @@
       "check": "installation",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/c.json",
       "status": "READY",
-      "receipt_fingerprint": "050b83714ccfde5f3ba4f580bcaaba6bf2a73ab2ec6553b889713496929467f8",
-      "evidence": "consumers/linux-x86_64/c.json"
+      "authority": "staged",
+      "receipt_fingerprint": "796f2151fea2a1c7e4bfc5bbf24df10b441faa39354af5e6185a2ac6301d436b"
     },
     {
       "id": "release:c:linux-x86_64:public-api",
@@ -487,10 +192,10 @@
       "check": "public-api",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/c.json",
       "status": "READY",
-      "receipt_fingerprint": "050b83714ccfde5f3ba4f580bcaaba6bf2a73ab2ec6553b889713496929467f8",
-      "evidence": "consumers/linux-x86_64/c.json"
+      "authority": "staged",
+      "receipt_fingerprint": "796f2151fea2a1c7e4bfc5bbf24df10b441faa39354af5e6185a2ac6301d436b"
     },
     {
       "id": "release:c:linux-x86_64:product-version",
@@ -498,10 +203,10 @@
       "check": "product-version",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/c.json",
       "status": "READY",
-      "receipt_fingerprint": "050b83714ccfde5f3ba4f580bcaaba6bf2a73ab2ec6553b889713496929467f8",
-      "evidence": "consumers/linux-x86_64/c.json"
+      "authority": "staged",
+      "receipt_fingerprint": "796f2151fea2a1c7e4bfc5bbf24df10b441faa39354af5e6185a2ac6301d436b"
     },
     {
       "id": "release:c:linux-x86_64:canonical-compiler",
@@ -509,10 +214,10 @@
       "check": "canonical-compiler",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/c.json",
       "status": "READY",
-      "receipt_fingerprint": "050b83714ccfde5f3ba4f580bcaaba6bf2a73ab2ec6553b889713496929467f8",
-      "evidence": "consumers/linux-x86_64/c.json"
+      "authority": "staged",
+      "receipt_fingerprint": "796f2151fea2a1c7e4bfc5bbf24df10b441faa39354af5e6185a2ac6301d436b"
     },
     {
       "id": "release:c:linux-x86_64:native-wasm",
@@ -520,10 +225,10 @@
       "check": "native-wasm",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/c.json",
       "status": "READY",
-      "receipt_fingerprint": "050b83714ccfde5f3ba4f580bcaaba6bf2a73ab2ec6553b889713496929467f8",
-      "evidence": "consumers/linux-x86_64/c.json"
+      "authority": "staged",
+      "receipt_fingerprint": "796f2151fea2a1c7e4bfc5bbf24df10b441faa39354af5e6185a2ac6301d436b"
     },
     {
       "id": "release:c:linux-x86_64:target-compatibility",
@@ -531,10 +236,10 @@
       "check": "target-compatibility",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/c.json",
       "status": "READY",
-      "receipt_fingerprint": "050b83714ccfde5f3ba4f580bcaaba6bf2a73ab2ec6553b889713496929467f8",
-      "evidence": "consumers/linux-x86_64/c.json"
+      "authority": "staged",
+      "receipt_fingerprint": "796f2151fea2a1c7e4bfc5bbf24df10b441faa39354af5e6185a2ac6301d436b"
     },
     {
       "id": "release:c:linux-x86_64:kernel-rejection",
@@ -542,10 +247,10 @@
       "check": "kernel-rejection",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/c.json",
       "status": "READY",
-      "receipt_fingerprint": "050b83714ccfde5f3ba4f580bcaaba6bf2a73ab2ec6553b889713496929467f8",
-      "evidence": "consumers/linux-x86_64/c.json"
+      "authority": "staged",
+      "receipt_fingerprint": "796f2151fea2a1c7e4bfc5bbf24df10b441faa39354af5e6185a2ac6301d436b"
     },
     {
       "id": "release:c:linux-x86_64:isolation",
@@ -553,10 +258,10 @@
       "check": "isolation",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/c.json",
       "status": "READY",
-      "receipt_fingerprint": "050b83714ccfde5f3ba4f580bcaaba6bf2a73ab2ec6553b889713496929467f8",
-      "evidence": "consumers/linux-x86_64/c.json"
+      "authority": "staged",
+      "receipt_fingerprint": "796f2151fea2a1c7e4bfc5bbf24df10b441faa39354af5e6185a2ac6301d436b"
     },
     {
       "id": "release:cpp:coordinate",
@@ -564,9 +269,9 @@
       "check": "coordinate",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-cpp.json",
       "status": "READY",
-      "evidence": "artifacts/release-cpp.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:cpp:metadata",
@@ -574,9 +279,9 @@
       "check": "metadata",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-cpp.json",
       "status": "READY",
-      "evidence": "artifacts/release-cpp.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:cpp:artifact",
@@ -584,9 +289,9 @@
       "check": "artifact",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-cpp.json",
       "status": "READY",
-      "evidence": "artifacts/release-cpp.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:cpp:source",
@@ -594,9 +299,9 @@
       "check": "source",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-cpp.json",
       "status": "READY",
-      "evidence": "artifacts/release-cpp.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:cpp:sbom",
@@ -604,9 +309,9 @@
       "check": "sbom",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-cpp.json",
       "status": "READY",
-      "evidence": "artifacts/release-cpp.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:cpp:provenance",
@@ -614,9 +319,9 @@
       "check": "provenance",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-cpp.json",
       "status": "READY",
-      "evidence": "artifacts/release-cpp.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:cpp:documentation",
@@ -624,9 +329,9 @@
       "check": "documentation",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-cpp.json",
       "status": "READY",
-      "evidence": "artifacts/release-cpp.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:cpp:scope",
@@ -634,9 +339,9 @@
       "check": "scope",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-cpp.json",
       "status": "READY",
-      "evidence": "artifacts/release-cpp.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:cpp:windows-x86_64:installation",
@@ -644,10 +349,10 @@
       "check": "installation",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/cpp.json",
       "status": "READY",
-      "receipt_fingerprint": "085517b4c83592cafc295e4e08ab5286320721c1a419d37910288ef017fa4627",
-      "evidence": "consumers/windows-x86_64/cpp.json"
+      "authority": "staged",
+      "receipt_fingerprint": "7f83d7bce9f007c5c28ef481c9bb38ee613c168a5fe4daa106a648408930bda0"
     },
     {
       "id": "release:cpp:windows-x86_64:public-api",
@@ -655,10 +360,10 @@
       "check": "public-api",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/cpp.json",
       "status": "READY",
-      "receipt_fingerprint": "085517b4c83592cafc295e4e08ab5286320721c1a419d37910288ef017fa4627",
-      "evidence": "consumers/windows-x86_64/cpp.json"
+      "authority": "staged",
+      "receipt_fingerprint": "7f83d7bce9f007c5c28ef481c9bb38ee613c168a5fe4daa106a648408930bda0"
     },
     {
       "id": "release:cpp:windows-x86_64:product-version",
@@ -666,10 +371,10 @@
       "check": "product-version",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/cpp.json",
       "status": "READY",
-      "receipt_fingerprint": "085517b4c83592cafc295e4e08ab5286320721c1a419d37910288ef017fa4627",
-      "evidence": "consumers/windows-x86_64/cpp.json"
+      "authority": "staged",
+      "receipt_fingerprint": "7f83d7bce9f007c5c28ef481c9bb38ee613c168a5fe4daa106a648408930bda0"
     },
     {
       "id": "release:cpp:windows-x86_64:canonical-compiler",
@@ -677,10 +382,10 @@
       "check": "canonical-compiler",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/cpp.json",
       "status": "READY",
-      "receipt_fingerprint": "085517b4c83592cafc295e4e08ab5286320721c1a419d37910288ef017fa4627",
-      "evidence": "consumers/windows-x86_64/cpp.json"
+      "authority": "staged",
+      "receipt_fingerprint": "7f83d7bce9f007c5c28ef481c9bb38ee613c168a5fe4daa106a648408930bda0"
     },
     {
       "id": "release:cpp:windows-x86_64:native-wasm",
@@ -688,10 +393,10 @@
       "check": "native-wasm",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/cpp.json",
       "status": "READY",
-      "receipt_fingerprint": "085517b4c83592cafc295e4e08ab5286320721c1a419d37910288ef017fa4627",
-      "evidence": "consumers/windows-x86_64/cpp.json"
+      "authority": "staged",
+      "receipt_fingerprint": "7f83d7bce9f007c5c28ef481c9bb38ee613c168a5fe4daa106a648408930bda0"
     },
     {
       "id": "release:cpp:windows-x86_64:target-compatibility",
@@ -699,10 +404,10 @@
       "check": "target-compatibility",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/cpp.json",
       "status": "READY",
-      "receipt_fingerprint": "085517b4c83592cafc295e4e08ab5286320721c1a419d37910288ef017fa4627",
-      "evidence": "consumers/windows-x86_64/cpp.json"
+      "authority": "staged",
+      "receipt_fingerprint": "7f83d7bce9f007c5c28ef481c9bb38ee613c168a5fe4daa106a648408930bda0"
     },
     {
       "id": "release:cpp:windows-x86_64:kernel-rejection",
@@ -710,10 +415,10 @@
       "check": "kernel-rejection",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/cpp.json",
       "status": "READY",
-      "receipt_fingerprint": "085517b4c83592cafc295e4e08ab5286320721c1a419d37910288ef017fa4627",
-      "evidence": "consumers/windows-x86_64/cpp.json"
+      "authority": "staged",
+      "receipt_fingerprint": "7f83d7bce9f007c5c28ef481c9bb38ee613c168a5fe4daa106a648408930bda0"
     },
     {
       "id": "release:cpp:windows-x86_64:isolation",
@@ -721,10 +426,10 @@
       "check": "isolation",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/cpp.json",
       "status": "READY",
-      "receipt_fingerprint": "085517b4c83592cafc295e4e08ab5286320721c1a419d37910288ef017fa4627",
-      "evidence": "consumers/windows-x86_64/cpp.json"
+      "authority": "staged",
+      "receipt_fingerprint": "7f83d7bce9f007c5c28ef481c9bb38ee613c168a5fe4daa106a648408930bda0"
     },
     {
       "id": "release:cpp:linux-x86_64:installation",
@@ -732,10 +437,10 @@
       "check": "installation",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/cpp.json",
       "status": "READY",
-      "receipt_fingerprint": "dd4192535304f46576fb63d46a0ba6175e52165197cb9eb0d6feb65a3a432e3e",
-      "evidence": "consumers/linux-x86_64/cpp.json"
+      "authority": "staged",
+      "receipt_fingerprint": "03086e96681e78472efc441500db27eb564c5013ee9546b05ee1c5bc996c765e"
     },
     {
       "id": "release:cpp:linux-x86_64:public-api",
@@ -743,10 +448,10 @@
       "check": "public-api",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/cpp.json",
       "status": "READY",
-      "receipt_fingerprint": "dd4192535304f46576fb63d46a0ba6175e52165197cb9eb0d6feb65a3a432e3e",
-      "evidence": "consumers/linux-x86_64/cpp.json"
+      "authority": "staged",
+      "receipt_fingerprint": "03086e96681e78472efc441500db27eb564c5013ee9546b05ee1c5bc996c765e"
     },
     {
       "id": "release:cpp:linux-x86_64:product-version",
@@ -754,10 +459,10 @@
       "check": "product-version",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/cpp.json",
       "status": "READY",
-      "receipt_fingerprint": "dd4192535304f46576fb63d46a0ba6175e52165197cb9eb0d6feb65a3a432e3e",
-      "evidence": "consumers/linux-x86_64/cpp.json"
+      "authority": "staged",
+      "receipt_fingerprint": "03086e96681e78472efc441500db27eb564c5013ee9546b05ee1c5bc996c765e"
     },
     {
       "id": "release:cpp:linux-x86_64:canonical-compiler",
@@ -765,10 +470,10 @@
       "check": "canonical-compiler",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/cpp.json",
       "status": "READY",
-      "receipt_fingerprint": "dd4192535304f46576fb63d46a0ba6175e52165197cb9eb0d6feb65a3a432e3e",
-      "evidence": "consumers/linux-x86_64/cpp.json"
+      "authority": "staged",
+      "receipt_fingerprint": "03086e96681e78472efc441500db27eb564c5013ee9546b05ee1c5bc996c765e"
     },
     {
       "id": "release:cpp:linux-x86_64:native-wasm",
@@ -776,10 +481,10 @@
       "check": "native-wasm",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/cpp.json",
       "status": "READY",
-      "receipt_fingerprint": "dd4192535304f46576fb63d46a0ba6175e52165197cb9eb0d6feb65a3a432e3e",
-      "evidence": "consumers/linux-x86_64/cpp.json"
+      "authority": "staged",
+      "receipt_fingerprint": "03086e96681e78472efc441500db27eb564c5013ee9546b05ee1c5bc996c765e"
     },
     {
       "id": "release:cpp:linux-x86_64:target-compatibility",
@@ -787,10 +492,10 @@
       "check": "target-compatibility",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/cpp.json",
       "status": "READY",
-      "receipt_fingerprint": "dd4192535304f46576fb63d46a0ba6175e52165197cb9eb0d6feb65a3a432e3e",
-      "evidence": "consumers/linux-x86_64/cpp.json"
+      "authority": "staged",
+      "receipt_fingerprint": "03086e96681e78472efc441500db27eb564c5013ee9546b05ee1c5bc996c765e"
     },
     {
       "id": "release:cpp:linux-x86_64:kernel-rejection",
@@ -798,10 +503,10 @@
       "check": "kernel-rejection",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/cpp.json",
       "status": "READY",
-      "receipt_fingerprint": "dd4192535304f46576fb63d46a0ba6175e52165197cb9eb0d6feb65a3a432e3e",
-      "evidence": "consumers/linux-x86_64/cpp.json"
+      "authority": "staged",
+      "receipt_fingerprint": "03086e96681e78472efc441500db27eb564c5013ee9546b05ee1c5bc996c765e"
     },
     {
       "id": "release:cpp:linux-x86_64:isolation",
@@ -809,10 +514,10 @@
       "check": "isolation",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/cpp.json",
       "status": "READY",
-      "receipt_fingerprint": "dd4192535304f46576fb63d46a0ba6175e52165197cb9eb0d6feb65a3a432e3e",
-      "evidence": "consumers/linux-x86_64/cpp.json"
+      "authority": "staged",
+      "receipt_fingerprint": "03086e96681e78472efc441500db27eb564c5013ee9546b05ee1c5bc996c765e"
     },
     {
       "id": "release:csharp:coordinate",
@@ -820,9 +525,9 @@
       "check": "coordinate",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-csharp.json",
       "status": "READY",
-      "evidence": "artifacts/release-csharp.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:csharp:metadata",
@@ -830,9 +535,9 @@
       "check": "metadata",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-csharp.json",
       "status": "READY",
-      "evidence": "artifacts/release-csharp.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:csharp:artifact",
@@ -840,9 +545,9 @@
       "check": "artifact",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-csharp.json",
       "status": "READY",
-      "evidence": "artifacts/release-csharp.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:csharp:source",
@@ -850,9 +555,9 @@
       "check": "source",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-csharp.json",
       "status": "READY",
-      "evidence": "artifacts/release-csharp.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:csharp:sbom",
@@ -860,9 +565,9 @@
       "check": "sbom",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-csharp.json",
       "status": "READY",
-      "evidence": "artifacts/release-csharp.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:csharp:provenance",
@@ -870,9 +575,9 @@
       "check": "provenance",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-csharp.json",
       "status": "READY",
-      "evidence": "artifacts/release-csharp.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:csharp:documentation",
@@ -880,9 +585,9 @@
       "check": "documentation",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-csharp.json",
       "status": "READY",
-      "evidence": "artifacts/release-csharp.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:csharp:scope",
@@ -890,9 +595,9 @@
       "check": "scope",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-csharp.json",
       "status": "READY",
-      "evidence": "artifacts/release-csharp.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:csharp:windows-x86_64:installation",
@@ -900,10 +605,10 @@
       "check": "installation",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/csharp.json",
       "status": "READY",
-      "receipt_fingerprint": "51fd9212d39a9e7a1acb03096e196f4b9b2840bd24919ff7dd76f310b26e3458",
-      "evidence": "consumers/windows-x86_64/csharp.json"
+      "authority": "staged",
+      "receipt_fingerprint": "0116f6a3c1b9effa64b3b339f040698d5b5f185cc0eeab71289cccecc4a0c8a7"
     },
     {
       "id": "release:csharp:windows-x86_64:public-api",
@@ -911,10 +616,10 @@
       "check": "public-api",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/csharp.json",
       "status": "READY",
-      "receipt_fingerprint": "51fd9212d39a9e7a1acb03096e196f4b9b2840bd24919ff7dd76f310b26e3458",
-      "evidence": "consumers/windows-x86_64/csharp.json"
+      "authority": "staged",
+      "receipt_fingerprint": "0116f6a3c1b9effa64b3b339f040698d5b5f185cc0eeab71289cccecc4a0c8a7"
     },
     {
       "id": "release:csharp:windows-x86_64:product-version",
@@ -922,10 +627,10 @@
       "check": "product-version",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/csharp.json",
       "status": "READY",
-      "receipt_fingerprint": "51fd9212d39a9e7a1acb03096e196f4b9b2840bd24919ff7dd76f310b26e3458",
-      "evidence": "consumers/windows-x86_64/csharp.json"
+      "authority": "staged",
+      "receipt_fingerprint": "0116f6a3c1b9effa64b3b339f040698d5b5f185cc0eeab71289cccecc4a0c8a7"
     },
     {
       "id": "release:csharp:windows-x86_64:canonical-compiler",
@@ -933,10 +638,10 @@
       "check": "canonical-compiler",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/csharp.json",
       "status": "READY",
-      "receipt_fingerprint": "51fd9212d39a9e7a1acb03096e196f4b9b2840bd24919ff7dd76f310b26e3458",
-      "evidence": "consumers/windows-x86_64/csharp.json"
+      "authority": "staged",
+      "receipt_fingerprint": "0116f6a3c1b9effa64b3b339f040698d5b5f185cc0eeab71289cccecc4a0c8a7"
     },
     {
       "id": "release:csharp:windows-x86_64:native-wasm",
@@ -944,10 +649,10 @@
       "check": "native-wasm",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/csharp.json",
       "status": "READY",
-      "receipt_fingerprint": "51fd9212d39a9e7a1acb03096e196f4b9b2840bd24919ff7dd76f310b26e3458",
-      "evidence": "consumers/windows-x86_64/csharp.json"
+      "authority": "staged",
+      "receipt_fingerprint": "0116f6a3c1b9effa64b3b339f040698d5b5f185cc0eeab71289cccecc4a0c8a7"
     },
     {
       "id": "release:csharp:windows-x86_64:target-compatibility",
@@ -955,10 +660,10 @@
       "check": "target-compatibility",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/csharp.json",
       "status": "READY",
-      "receipt_fingerprint": "51fd9212d39a9e7a1acb03096e196f4b9b2840bd24919ff7dd76f310b26e3458",
-      "evidence": "consumers/windows-x86_64/csharp.json"
+      "authority": "staged",
+      "receipt_fingerprint": "0116f6a3c1b9effa64b3b339f040698d5b5f185cc0eeab71289cccecc4a0c8a7"
     },
     {
       "id": "release:csharp:windows-x86_64:kernel-rejection",
@@ -966,10 +671,10 @@
       "check": "kernel-rejection",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/csharp.json",
       "status": "READY",
-      "receipt_fingerprint": "51fd9212d39a9e7a1acb03096e196f4b9b2840bd24919ff7dd76f310b26e3458",
-      "evidence": "consumers/windows-x86_64/csharp.json"
+      "authority": "staged",
+      "receipt_fingerprint": "0116f6a3c1b9effa64b3b339f040698d5b5f185cc0eeab71289cccecc4a0c8a7"
     },
     {
       "id": "release:csharp:windows-x86_64:isolation",
@@ -977,10 +682,10 @@
       "check": "isolation",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/csharp.json",
       "status": "READY",
-      "receipt_fingerprint": "51fd9212d39a9e7a1acb03096e196f4b9b2840bd24919ff7dd76f310b26e3458",
-      "evidence": "consumers/windows-x86_64/csharp.json"
+      "authority": "staged",
+      "receipt_fingerprint": "0116f6a3c1b9effa64b3b339f040698d5b5f185cc0eeab71289cccecc4a0c8a7"
     },
     {
       "id": "release:dart:coordinate",
@@ -988,9 +693,9 @@
       "check": "coordinate",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-dart.json",
       "status": "READY",
-      "evidence": "artifacts/release-dart.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:dart:metadata",
@@ -998,9 +703,9 @@
       "check": "metadata",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-dart.json",
       "status": "READY",
-      "evidence": "artifacts/release-dart.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:dart:artifact",
@@ -1008,9 +713,9 @@
       "check": "artifact",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-dart.json",
       "status": "READY",
-      "evidence": "artifacts/release-dart.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:dart:source",
@@ -1018,9 +723,9 @@
       "check": "source",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-dart.json",
       "status": "READY",
-      "evidence": "artifacts/release-dart.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:dart:sbom",
@@ -1028,9 +733,9 @@
       "check": "sbom",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-dart.json",
       "status": "READY",
-      "evidence": "artifacts/release-dart.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:dart:provenance",
@@ -1038,9 +743,9 @@
       "check": "provenance",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-dart.json",
       "status": "READY",
-      "evidence": "artifacts/release-dart.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:dart:documentation",
@@ -1048,9 +753,9 @@
       "check": "documentation",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-dart.json",
       "status": "READY",
-      "evidence": "artifacts/release-dart.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:dart:scope",
@@ -1058,9 +763,9 @@
       "check": "scope",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-dart.json",
       "status": "READY",
-      "evidence": "artifacts/release-dart.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:dart:linux-x86_64:installation",
@@ -1068,10 +773,10 @@
       "check": "installation",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/dart.json",
       "status": "READY",
-      "receipt_fingerprint": "8105ac7bc3a1692e123a4f91757da1c8b1b80499b383b652877187b2ceecc16f",
-      "evidence": "consumers/linux-x86_64/dart.json"
+      "authority": "staged",
+      "receipt_fingerprint": "ccf76db35a8957e81723cb9bc3b93718d40056f29c210af6ab579456c7bcbf09"
     },
     {
       "id": "release:dart:linux-x86_64:public-api",
@@ -1079,10 +784,10 @@
       "check": "public-api",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/dart.json",
       "status": "READY",
-      "receipt_fingerprint": "8105ac7bc3a1692e123a4f91757da1c8b1b80499b383b652877187b2ceecc16f",
-      "evidence": "consumers/linux-x86_64/dart.json"
+      "authority": "staged",
+      "receipt_fingerprint": "ccf76db35a8957e81723cb9bc3b93718d40056f29c210af6ab579456c7bcbf09"
     },
     {
       "id": "release:dart:linux-x86_64:product-version",
@@ -1090,10 +795,10 @@
       "check": "product-version",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/dart.json",
       "status": "READY",
-      "receipt_fingerprint": "8105ac7bc3a1692e123a4f91757da1c8b1b80499b383b652877187b2ceecc16f",
-      "evidence": "consumers/linux-x86_64/dart.json"
+      "authority": "staged",
+      "receipt_fingerprint": "ccf76db35a8957e81723cb9bc3b93718d40056f29c210af6ab579456c7bcbf09"
     },
     {
       "id": "release:dart:linux-x86_64:canonical-compiler",
@@ -1101,10 +806,10 @@
       "check": "canonical-compiler",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/dart.json",
       "status": "READY",
-      "receipt_fingerprint": "8105ac7bc3a1692e123a4f91757da1c8b1b80499b383b652877187b2ceecc16f",
-      "evidence": "consumers/linux-x86_64/dart.json"
+      "authority": "staged",
+      "receipt_fingerprint": "ccf76db35a8957e81723cb9bc3b93718d40056f29c210af6ab579456c7bcbf09"
     },
     {
       "id": "release:dart:linux-x86_64:native-wasm",
@@ -1112,10 +817,10 @@
       "check": "native-wasm",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/dart.json",
       "status": "READY",
-      "receipt_fingerprint": "8105ac7bc3a1692e123a4f91757da1c8b1b80499b383b652877187b2ceecc16f",
-      "evidence": "consumers/linux-x86_64/dart.json"
+      "authority": "staged",
+      "receipt_fingerprint": "ccf76db35a8957e81723cb9bc3b93718d40056f29c210af6ab579456c7bcbf09"
     },
     {
       "id": "release:dart:linux-x86_64:target-compatibility",
@@ -1123,10 +828,10 @@
       "check": "target-compatibility",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/dart.json",
       "status": "READY",
-      "receipt_fingerprint": "8105ac7bc3a1692e123a4f91757da1c8b1b80499b383b652877187b2ceecc16f",
-      "evidence": "consumers/linux-x86_64/dart.json"
+      "authority": "staged",
+      "receipt_fingerprint": "ccf76db35a8957e81723cb9bc3b93718d40056f29c210af6ab579456c7bcbf09"
     },
     {
       "id": "release:dart:linux-x86_64:kernel-rejection",
@@ -1134,10 +839,10 @@
       "check": "kernel-rejection",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/dart.json",
       "status": "READY",
-      "receipt_fingerprint": "8105ac7bc3a1692e123a4f91757da1c8b1b80499b383b652877187b2ceecc16f",
-      "evidence": "consumers/linux-x86_64/dart.json"
+      "authority": "staged",
+      "receipt_fingerprint": "ccf76db35a8957e81723cb9bc3b93718d40056f29c210af6ab579456c7bcbf09"
     },
     {
       "id": "release:dart:linux-x86_64:isolation",
@@ -1145,10 +850,10 @@
       "check": "isolation",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/dart.json",
       "status": "READY",
-      "receipt_fingerprint": "8105ac7bc3a1692e123a4f91757da1c8b1b80499b383b652877187b2ceecc16f",
-      "evidence": "consumers/linux-x86_64/dart.json"
+      "authority": "staged",
+      "receipt_fingerprint": "ccf76db35a8957e81723cb9bc3b93718d40056f29c210af6ab579456c7bcbf09"
     },
     {
       "id": "release:fsharp:coordinate",
@@ -1156,9 +861,9 @@
       "check": "coordinate",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-fsharp.json",
       "status": "READY",
-      "evidence": "artifacts/release-fsharp.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:fsharp:metadata",
@@ -1166,9 +871,9 @@
       "check": "metadata",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-fsharp.json",
       "status": "READY",
-      "evidence": "artifacts/release-fsharp.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:fsharp:artifact",
@@ -1176,9 +881,9 @@
       "check": "artifact",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-fsharp.json",
       "status": "READY",
-      "evidence": "artifacts/release-fsharp.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:fsharp:source",
@@ -1186,9 +891,9 @@
       "check": "source",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-fsharp.json",
       "status": "READY",
-      "evidence": "artifacts/release-fsharp.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:fsharp:sbom",
@@ -1196,9 +901,9 @@
       "check": "sbom",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-fsharp.json",
       "status": "READY",
-      "evidence": "artifacts/release-fsharp.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:fsharp:provenance",
@@ -1206,9 +911,9 @@
       "check": "provenance",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-fsharp.json",
       "status": "READY",
-      "evidence": "artifacts/release-fsharp.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:fsharp:documentation",
@@ -1216,9 +921,9 @@
       "check": "documentation",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-fsharp.json",
       "status": "READY",
-      "evidence": "artifacts/release-fsharp.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:fsharp:scope",
@@ -1226,9 +931,9 @@
       "check": "scope",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-fsharp.json",
       "status": "READY",
-      "evidence": "artifacts/release-fsharp.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:fsharp:windows-x86_64:installation",
@@ -1236,10 +941,10 @@
       "check": "installation",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/fsharp.json",
       "status": "READY",
-      "receipt_fingerprint": "436a69e0781ccd936ea5120a70a8f434d87d56702f0143fb5290da99bacd02f9",
-      "evidence": "consumers/windows-x86_64/fsharp.json"
+      "authority": "staged",
+      "receipt_fingerprint": "621d766bfff3914b13be040e736caa3bd7b4a6be6c0377e0ca83f57863a7399c"
     },
     {
       "id": "release:fsharp:windows-x86_64:public-api",
@@ -1247,10 +952,10 @@
       "check": "public-api",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/fsharp.json",
       "status": "READY",
-      "receipt_fingerprint": "436a69e0781ccd936ea5120a70a8f434d87d56702f0143fb5290da99bacd02f9",
-      "evidence": "consumers/windows-x86_64/fsharp.json"
+      "authority": "staged",
+      "receipt_fingerprint": "621d766bfff3914b13be040e736caa3bd7b4a6be6c0377e0ca83f57863a7399c"
     },
     {
       "id": "release:fsharp:windows-x86_64:product-version",
@@ -1258,10 +963,10 @@
       "check": "product-version",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/fsharp.json",
       "status": "READY",
-      "receipt_fingerprint": "436a69e0781ccd936ea5120a70a8f434d87d56702f0143fb5290da99bacd02f9",
-      "evidence": "consumers/windows-x86_64/fsharp.json"
+      "authority": "staged",
+      "receipt_fingerprint": "621d766bfff3914b13be040e736caa3bd7b4a6be6c0377e0ca83f57863a7399c"
     },
     {
       "id": "release:fsharp:windows-x86_64:canonical-compiler",
@@ -1269,10 +974,10 @@
       "check": "canonical-compiler",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/fsharp.json",
       "status": "READY",
-      "receipt_fingerprint": "436a69e0781ccd936ea5120a70a8f434d87d56702f0143fb5290da99bacd02f9",
-      "evidence": "consumers/windows-x86_64/fsharp.json"
+      "authority": "staged",
+      "receipt_fingerprint": "621d766bfff3914b13be040e736caa3bd7b4a6be6c0377e0ca83f57863a7399c"
     },
     {
       "id": "release:fsharp:windows-x86_64:native-wasm",
@@ -1280,10 +985,10 @@
       "check": "native-wasm",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/fsharp.json",
       "status": "READY",
-      "receipt_fingerprint": "436a69e0781ccd936ea5120a70a8f434d87d56702f0143fb5290da99bacd02f9",
-      "evidence": "consumers/windows-x86_64/fsharp.json"
+      "authority": "staged",
+      "receipt_fingerprint": "621d766bfff3914b13be040e736caa3bd7b4a6be6c0377e0ca83f57863a7399c"
     },
     {
       "id": "release:fsharp:windows-x86_64:target-compatibility",
@@ -1291,10 +996,10 @@
       "check": "target-compatibility",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/fsharp.json",
       "status": "READY",
-      "receipt_fingerprint": "436a69e0781ccd936ea5120a70a8f434d87d56702f0143fb5290da99bacd02f9",
-      "evidence": "consumers/windows-x86_64/fsharp.json"
+      "authority": "staged",
+      "receipt_fingerprint": "621d766bfff3914b13be040e736caa3bd7b4a6be6c0377e0ca83f57863a7399c"
     },
     {
       "id": "release:fsharp:windows-x86_64:kernel-rejection",
@@ -1302,10 +1007,10 @@
       "check": "kernel-rejection",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/fsharp.json",
       "status": "READY",
-      "receipt_fingerprint": "436a69e0781ccd936ea5120a70a8f434d87d56702f0143fb5290da99bacd02f9",
-      "evidence": "consumers/windows-x86_64/fsharp.json"
+      "authority": "staged",
+      "receipt_fingerprint": "621d766bfff3914b13be040e736caa3bd7b4a6be6c0377e0ca83f57863a7399c"
     },
     {
       "id": "release:fsharp:windows-x86_64:isolation",
@@ -1313,10 +1018,10 @@
       "check": "isolation",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/fsharp.json",
       "status": "READY",
-      "receipt_fingerprint": "436a69e0781ccd936ea5120a70a8f434d87d56702f0143fb5290da99bacd02f9",
-      "evidence": "consumers/windows-x86_64/fsharp.json"
+      "authority": "staged",
+      "receipt_fingerprint": "621d766bfff3914b13be040e736caa3bd7b4a6be6c0377e0ca83f57863a7399c"
     },
     {
       "id": "release:go:coordinate",
@@ -1324,9 +1029,9 @@
       "check": "coordinate",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-go.json",
       "status": "READY",
-      "evidence": "artifacts/release-go.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:go:metadata",
@@ -1334,9 +1039,9 @@
       "check": "metadata",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-go.json",
       "status": "READY",
-      "evidence": "artifacts/release-go.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:go:artifact",
@@ -1344,9 +1049,9 @@
       "check": "artifact",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-go.json",
       "status": "READY",
-      "evidence": "artifacts/release-go.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:go:source",
@@ -1354,9 +1059,9 @@
       "check": "source",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-go.json",
       "status": "READY",
-      "evidence": "artifacts/release-go.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:go:sbom",
@@ -1364,9 +1069,9 @@
       "check": "sbom",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-go.json",
       "status": "READY",
-      "evidence": "artifacts/release-go.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:go:provenance",
@@ -1374,9 +1079,9 @@
       "check": "provenance",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-go.json",
       "status": "READY",
-      "evidence": "artifacts/release-go.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:go:documentation",
@@ -1384,9 +1089,9 @@
       "check": "documentation",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-go.json",
       "status": "READY",
-      "evidence": "artifacts/release-go.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:go:scope",
@@ -1394,9 +1099,9 @@
       "check": "scope",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-go.json",
       "status": "READY",
-      "evidence": "artifacts/release-go.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:go:linux-x86_64:installation",
@@ -1404,10 +1109,10 @@
       "check": "installation",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/go.json",
       "status": "READY",
-      "receipt_fingerprint": "f0dd966be66a9425122c738bb83fe9291b2a9585e74b469f25fc66252a77b726",
-      "evidence": "consumers/linux-x86_64/go.json"
+      "authority": "staged",
+      "receipt_fingerprint": "72670080b9b926e9205f06410ae236f68f2b228ccfa485f1befd9043336590a7"
     },
     {
       "id": "release:go:linux-x86_64:public-api",
@@ -1415,10 +1120,10 @@
       "check": "public-api",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/go.json",
       "status": "READY",
-      "receipt_fingerprint": "f0dd966be66a9425122c738bb83fe9291b2a9585e74b469f25fc66252a77b726",
-      "evidence": "consumers/linux-x86_64/go.json"
+      "authority": "staged",
+      "receipt_fingerprint": "72670080b9b926e9205f06410ae236f68f2b228ccfa485f1befd9043336590a7"
     },
     {
       "id": "release:go:linux-x86_64:product-version",
@@ -1426,10 +1131,10 @@
       "check": "product-version",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/go.json",
       "status": "READY",
-      "receipt_fingerprint": "f0dd966be66a9425122c738bb83fe9291b2a9585e74b469f25fc66252a77b726",
-      "evidence": "consumers/linux-x86_64/go.json"
+      "authority": "staged",
+      "receipt_fingerprint": "72670080b9b926e9205f06410ae236f68f2b228ccfa485f1befd9043336590a7"
     },
     {
       "id": "release:go:linux-x86_64:canonical-compiler",
@@ -1437,10 +1142,10 @@
       "check": "canonical-compiler",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/go.json",
       "status": "READY",
-      "receipt_fingerprint": "f0dd966be66a9425122c738bb83fe9291b2a9585e74b469f25fc66252a77b726",
-      "evidence": "consumers/linux-x86_64/go.json"
+      "authority": "staged",
+      "receipt_fingerprint": "72670080b9b926e9205f06410ae236f68f2b228ccfa485f1befd9043336590a7"
     },
     {
       "id": "release:go:linux-x86_64:native-wasm",
@@ -1448,10 +1153,10 @@
       "check": "native-wasm",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/go.json",
       "status": "READY",
-      "receipt_fingerprint": "f0dd966be66a9425122c738bb83fe9291b2a9585e74b469f25fc66252a77b726",
-      "evidence": "consumers/linux-x86_64/go.json"
+      "authority": "staged",
+      "receipt_fingerprint": "72670080b9b926e9205f06410ae236f68f2b228ccfa485f1befd9043336590a7"
     },
     {
       "id": "release:go:linux-x86_64:target-compatibility",
@@ -1459,10 +1164,10 @@
       "check": "target-compatibility",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/go.json",
       "status": "READY",
-      "receipt_fingerprint": "f0dd966be66a9425122c738bb83fe9291b2a9585e74b469f25fc66252a77b726",
-      "evidence": "consumers/linux-x86_64/go.json"
+      "authority": "staged",
+      "receipt_fingerprint": "72670080b9b926e9205f06410ae236f68f2b228ccfa485f1befd9043336590a7"
     },
     {
       "id": "release:go:linux-x86_64:kernel-rejection",
@@ -1470,10 +1175,10 @@
       "check": "kernel-rejection",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/go.json",
       "status": "READY",
-      "receipt_fingerprint": "f0dd966be66a9425122c738bb83fe9291b2a9585e74b469f25fc66252a77b726",
-      "evidence": "consumers/linux-x86_64/go.json"
+      "authority": "staged",
+      "receipt_fingerprint": "72670080b9b926e9205f06410ae236f68f2b228ccfa485f1befd9043336590a7"
     },
     {
       "id": "release:go:linux-x86_64:isolation",
@@ -1481,10 +1186,10 @@
       "check": "isolation",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/go.json",
       "status": "READY",
-      "receipt_fingerprint": "f0dd966be66a9425122c738bb83fe9291b2a9585e74b469f25fc66252a77b726",
-      "evidence": "consumers/linux-x86_64/go.json"
+      "authority": "staged",
+      "receipt_fingerprint": "72670080b9b926e9205f06410ae236f68f2b228ccfa485f1befd9043336590a7"
     },
     {
       "id": "release:java:coordinate",
@@ -1492,9 +1197,9 @@
       "check": "coordinate",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-java.json",
       "status": "READY",
-      "evidence": "artifacts/release-java.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:java:metadata",
@@ -1502,9 +1207,9 @@
       "check": "metadata",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-java.json",
       "status": "READY",
-      "evidence": "artifacts/release-java.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:java:artifact",
@@ -1512,9 +1217,9 @@
       "check": "artifact",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-java.json",
       "status": "READY",
-      "evidence": "artifacts/release-java.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:java:source",
@@ -1522,9 +1227,9 @@
       "check": "source",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-java.json",
       "status": "READY",
-      "evidence": "artifacts/release-java.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:java:sbom",
@@ -1532,9 +1237,9 @@
       "check": "sbom",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-java.json",
       "status": "READY",
-      "evidence": "artifacts/release-java.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:java:provenance",
@@ -1542,9 +1247,9 @@
       "check": "provenance",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-java.json",
       "status": "READY",
-      "evidence": "artifacts/release-java.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:java:documentation",
@@ -1552,9 +1257,9 @@
       "check": "documentation",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-java.json",
       "status": "READY",
-      "evidence": "artifacts/release-java.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:java:scope",
@@ -1562,9 +1267,9 @@
       "check": "scope",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-java.json",
       "status": "READY",
-      "evidence": "artifacts/release-java.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:java:windows-x86_64:installation",
@@ -1572,10 +1277,10 @@
       "check": "installation",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/java.json",
       "status": "READY",
-      "receipt_fingerprint": "ed2fda2db94b829688e8fa5204888e7c60c0177670f5dabcd5a6c10da25457c5",
-      "evidence": "consumers/windows-x86_64/java.json"
+      "authority": "staged",
+      "receipt_fingerprint": "2b940036db40a97d5210a93bf9060af63bd7352a1da0a51f4d96474e2f337246"
     },
     {
       "id": "release:java:windows-x86_64:public-api",
@@ -1583,10 +1288,10 @@
       "check": "public-api",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/java.json",
       "status": "READY",
-      "receipt_fingerprint": "ed2fda2db94b829688e8fa5204888e7c60c0177670f5dabcd5a6c10da25457c5",
-      "evidence": "consumers/windows-x86_64/java.json"
+      "authority": "staged",
+      "receipt_fingerprint": "2b940036db40a97d5210a93bf9060af63bd7352a1da0a51f4d96474e2f337246"
     },
     {
       "id": "release:java:windows-x86_64:product-version",
@@ -1594,10 +1299,10 @@
       "check": "product-version",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/java.json",
       "status": "READY",
-      "receipt_fingerprint": "ed2fda2db94b829688e8fa5204888e7c60c0177670f5dabcd5a6c10da25457c5",
-      "evidence": "consumers/windows-x86_64/java.json"
+      "authority": "staged",
+      "receipt_fingerprint": "2b940036db40a97d5210a93bf9060af63bd7352a1da0a51f4d96474e2f337246"
     },
     {
       "id": "release:java:windows-x86_64:canonical-compiler",
@@ -1605,10 +1310,10 @@
       "check": "canonical-compiler",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/java.json",
       "status": "READY",
-      "receipt_fingerprint": "ed2fda2db94b829688e8fa5204888e7c60c0177670f5dabcd5a6c10da25457c5",
-      "evidence": "consumers/windows-x86_64/java.json"
+      "authority": "staged",
+      "receipt_fingerprint": "2b940036db40a97d5210a93bf9060af63bd7352a1da0a51f4d96474e2f337246"
     },
     {
       "id": "release:java:windows-x86_64:native-wasm",
@@ -1616,10 +1321,10 @@
       "check": "native-wasm",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/java.json",
       "status": "READY",
-      "receipt_fingerprint": "ed2fda2db94b829688e8fa5204888e7c60c0177670f5dabcd5a6c10da25457c5",
-      "evidence": "consumers/windows-x86_64/java.json"
+      "authority": "staged",
+      "receipt_fingerprint": "2b940036db40a97d5210a93bf9060af63bd7352a1da0a51f4d96474e2f337246"
     },
     {
       "id": "release:java:windows-x86_64:target-compatibility",
@@ -1627,10 +1332,10 @@
       "check": "target-compatibility",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/java.json",
       "status": "READY",
-      "receipt_fingerprint": "ed2fda2db94b829688e8fa5204888e7c60c0177670f5dabcd5a6c10da25457c5",
-      "evidence": "consumers/windows-x86_64/java.json"
+      "authority": "staged",
+      "receipt_fingerprint": "2b940036db40a97d5210a93bf9060af63bd7352a1da0a51f4d96474e2f337246"
     },
     {
       "id": "release:java:windows-x86_64:kernel-rejection",
@@ -1638,10 +1343,10 @@
       "check": "kernel-rejection",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/java.json",
       "status": "READY",
-      "receipt_fingerprint": "ed2fda2db94b829688e8fa5204888e7c60c0177670f5dabcd5a6c10da25457c5",
-      "evidence": "consumers/windows-x86_64/java.json"
+      "authority": "staged",
+      "receipt_fingerprint": "2b940036db40a97d5210a93bf9060af63bd7352a1da0a51f4d96474e2f337246"
     },
     {
       "id": "release:java:windows-x86_64:isolation",
@@ -1649,10 +1354,10 @@
       "check": "isolation",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/java.json",
       "status": "READY",
-      "receipt_fingerprint": "ed2fda2db94b829688e8fa5204888e7c60c0177670f5dabcd5a6c10da25457c5",
-      "evidence": "consumers/windows-x86_64/java.json"
+      "authority": "staged",
+      "receipt_fingerprint": "2b940036db40a97d5210a93bf9060af63bd7352a1da0a51f4d96474e2f337246"
     },
     {
       "id": "release:kotlin:coordinate",
@@ -1660,9 +1365,9 @@
       "check": "coordinate",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-kotlin.json",
       "status": "READY",
-      "evidence": "artifacts/release-kotlin.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:kotlin:metadata",
@@ -1670,9 +1375,9 @@
       "check": "metadata",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-kotlin.json",
       "status": "READY",
-      "evidence": "artifacts/release-kotlin.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:kotlin:artifact",
@@ -1680,9 +1385,9 @@
       "check": "artifact",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-kotlin.json",
       "status": "READY",
-      "evidence": "artifacts/release-kotlin.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:kotlin:source",
@@ -1690,9 +1395,9 @@
       "check": "source",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-kotlin.json",
       "status": "READY",
-      "evidence": "artifacts/release-kotlin.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:kotlin:sbom",
@@ -1700,9 +1405,9 @@
       "check": "sbom",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-kotlin.json",
       "status": "READY",
-      "evidence": "artifacts/release-kotlin.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:kotlin:provenance",
@@ -1710,9 +1415,9 @@
       "check": "provenance",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-kotlin.json",
       "status": "READY",
-      "evidence": "artifacts/release-kotlin.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:kotlin:documentation",
@@ -1720,9 +1425,9 @@
       "check": "documentation",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-kotlin.json",
       "status": "READY",
-      "evidence": "artifacts/release-kotlin.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:kotlin:scope",
@@ -1730,9 +1435,9 @@
       "check": "scope",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-kotlin.json",
       "status": "READY",
-      "evidence": "artifacts/release-kotlin.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:kotlin:windows-x86_64:installation",
@@ -1740,10 +1445,10 @@
       "check": "installation",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/kotlin.json",
       "status": "READY",
-      "receipt_fingerprint": "136e720620d986fff959b2d4d4502badde5d95b8c7b1f1ee93c261887cf26e59",
-      "evidence": "consumers/windows-x86_64/kotlin.json"
+      "authority": "staged",
+      "receipt_fingerprint": "5ca8cea38b0e32b8ac5b5afe791d97765be0738d05e1d823b2bbc3d782707654"
     },
     {
       "id": "release:kotlin:windows-x86_64:public-api",
@@ -1751,10 +1456,10 @@
       "check": "public-api",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/kotlin.json",
       "status": "READY",
-      "receipt_fingerprint": "136e720620d986fff959b2d4d4502badde5d95b8c7b1f1ee93c261887cf26e59",
-      "evidence": "consumers/windows-x86_64/kotlin.json"
+      "authority": "staged",
+      "receipt_fingerprint": "5ca8cea38b0e32b8ac5b5afe791d97765be0738d05e1d823b2bbc3d782707654"
     },
     {
       "id": "release:kotlin:windows-x86_64:product-version",
@@ -1762,10 +1467,10 @@
       "check": "product-version",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/kotlin.json",
       "status": "READY",
-      "receipt_fingerprint": "136e720620d986fff959b2d4d4502badde5d95b8c7b1f1ee93c261887cf26e59",
-      "evidence": "consumers/windows-x86_64/kotlin.json"
+      "authority": "staged",
+      "receipt_fingerprint": "5ca8cea38b0e32b8ac5b5afe791d97765be0738d05e1d823b2bbc3d782707654"
     },
     {
       "id": "release:kotlin:windows-x86_64:canonical-compiler",
@@ -1773,10 +1478,10 @@
       "check": "canonical-compiler",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/kotlin.json",
       "status": "READY",
-      "receipt_fingerprint": "136e720620d986fff959b2d4d4502badde5d95b8c7b1f1ee93c261887cf26e59",
-      "evidence": "consumers/windows-x86_64/kotlin.json"
+      "authority": "staged",
+      "receipt_fingerprint": "5ca8cea38b0e32b8ac5b5afe791d97765be0738d05e1d823b2bbc3d782707654"
     },
     {
       "id": "release:kotlin:windows-x86_64:native-wasm",
@@ -1784,10 +1489,10 @@
       "check": "native-wasm",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/kotlin.json",
       "status": "READY",
-      "receipt_fingerprint": "136e720620d986fff959b2d4d4502badde5d95b8c7b1f1ee93c261887cf26e59",
-      "evidence": "consumers/windows-x86_64/kotlin.json"
+      "authority": "staged",
+      "receipt_fingerprint": "5ca8cea38b0e32b8ac5b5afe791d97765be0738d05e1d823b2bbc3d782707654"
     },
     {
       "id": "release:kotlin:windows-x86_64:target-compatibility",
@@ -1795,10 +1500,10 @@
       "check": "target-compatibility",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/kotlin.json",
       "status": "READY",
-      "receipt_fingerprint": "136e720620d986fff959b2d4d4502badde5d95b8c7b1f1ee93c261887cf26e59",
-      "evidence": "consumers/windows-x86_64/kotlin.json"
+      "authority": "staged",
+      "receipt_fingerprint": "5ca8cea38b0e32b8ac5b5afe791d97765be0738d05e1d823b2bbc3d782707654"
     },
     {
       "id": "release:kotlin:windows-x86_64:kernel-rejection",
@@ -1806,10 +1511,10 @@
       "check": "kernel-rejection",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/kotlin.json",
       "status": "READY",
-      "receipt_fingerprint": "136e720620d986fff959b2d4d4502badde5d95b8c7b1f1ee93c261887cf26e59",
-      "evidence": "consumers/windows-x86_64/kotlin.json"
+      "authority": "staged",
+      "receipt_fingerprint": "5ca8cea38b0e32b8ac5b5afe791d97765be0738d05e1d823b2bbc3d782707654"
     },
     {
       "id": "release:kotlin:windows-x86_64:isolation",
@@ -1817,10 +1522,10 @@
       "check": "isolation",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/kotlin.json",
       "status": "READY",
-      "receipt_fingerprint": "136e720620d986fff959b2d4d4502badde5d95b8c7b1f1ee93c261887cf26e59",
-      "evidence": "consumers/windows-x86_64/kotlin.json"
+      "authority": "staged",
+      "receipt_fingerprint": "5ca8cea38b0e32b8ac5b5afe791d97765be0738d05e1d823b2bbc3d782707654"
     },
     {
       "id": "release:lua:coordinate",
@@ -1828,9 +1533,9 @@
       "check": "coordinate",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-lua.json",
       "status": "READY",
-      "evidence": "artifacts/release-lua.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:lua:metadata",
@@ -1838,9 +1543,9 @@
       "check": "metadata",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-lua.json",
       "status": "READY",
-      "evidence": "artifacts/release-lua.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:lua:artifact",
@@ -1848,9 +1553,9 @@
       "check": "artifact",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-lua.json",
       "status": "READY",
-      "evidence": "artifacts/release-lua.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:lua:source",
@@ -1858,9 +1563,9 @@
       "check": "source",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-lua.json",
       "status": "READY",
-      "evidence": "artifacts/release-lua.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:lua:sbom",
@@ -1868,9 +1573,9 @@
       "check": "sbom",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-lua.json",
       "status": "READY",
-      "evidence": "artifacts/release-lua.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:lua:provenance",
@@ -1878,9 +1583,9 @@
       "check": "provenance",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-lua.json",
       "status": "READY",
-      "evidence": "artifacts/release-lua.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:lua:documentation",
@@ -1888,9 +1593,9 @@
       "check": "documentation",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-lua.json",
       "status": "READY",
-      "evidence": "artifacts/release-lua.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:lua:scope",
@@ -1898,9 +1603,9 @@
       "check": "scope",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-lua.json",
       "status": "READY",
-      "evidence": "artifacts/release-lua.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:perl:coordinate",
@@ -1908,9 +1613,9 @@
       "check": "coordinate",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-perl.json",
       "status": "READY",
-      "evidence": "artifacts/release-perl.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:perl:metadata",
@@ -1918,9 +1623,9 @@
       "check": "metadata",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-perl.json",
       "status": "READY",
-      "evidence": "artifacts/release-perl.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:perl:artifact",
@@ -1928,9 +1633,9 @@
       "check": "artifact",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-perl.json",
       "status": "READY",
-      "evidence": "artifacts/release-perl.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:perl:source",
@@ -1938,9 +1643,9 @@
       "check": "source",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-perl.json",
       "status": "READY",
-      "evidence": "artifacts/release-perl.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:perl:sbom",
@@ -1948,9 +1653,9 @@
       "check": "sbom",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-perl.json",
       "status": "READY",
-      "evidence": "artifacts/release-perl.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:perl:provenance",
@@ -1958,9 +1663,9 @@
       "check": "provenance",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-perl.json",
       "status": "READY",
-      "evidence": "artifacts/release-perl.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:perl:documentation",
@@ -1968,9 +1673,9 @@
       "check": "documentation",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-perl.json",
       "status": "READY",
-      "evidence": "artifacts/release-perl.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:perl:scope",
@@ -1978,9 +1683,9 @@
       "check": "scope",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-perl.json",
       "status": "READY",
-      "evidence": "artifacts/release-perl.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:php:coordinate",
@@ -1988,9 +1693,9 @@
       "check": "coordinate",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-php.json",
       "status": "READY",
-      "evidence": "artifacts/release-php.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:php:metadata",
@@ -1998,9 +1703,9 @@
       "check": "metadata",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-php.json",
       "status": "READY",
-      "evidence": "artifacts/release-php.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:php:artifact",
@@ -2008,9 +1713,9 @@
       "check": "artifact",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-php.json",
       "status": "READY",
-      "evidence": "artifacts/release-php.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:php:source",
@@ -2018,9 +1723,9 @@
       "check": "source",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-php.json",
       "status": "READY",
-      "evidence": "artifacts/release-php.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:php:sbom",
@@ -2028,9 +1733,9 @@
       "check": "sbom",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-php.json",
       "status": "READY",
-      "evidence": "artifacts/release-php.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:php:provenance",
@@ -2038,9 +1743,9 @@
       "check": "provenance",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-php.json",
       "status": "READY",
-      "evidence": "artifacts/release-php.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:php:documentation",
@@ -2048,9 +1753,9 @@
       "check": "documentation",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-php.json",
       "status": "READY",
-      "evidence": "artifacts/release-php.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:php:scope",
@@ -2058,9 +1763,9 @@
       "check": "scope",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-php.json",
       "status": "READY",
-      "evidence": "artifacts/release-php.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:python:coordinate",
@@ -2068,9 +1773,9 @@
       "check": "coordinate",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-python.json",
       "status": "READY",
-      "evidence": "artifacts/release-python.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:python:metadata",
@@ -2078,9 +1783,9 @@
       "check": "metadata",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-python.json",
       "status": "READY",
-      "evidence": "artifacts/release-python.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:python:artifact",
@@ -2088,9 +1793,9 @@
       "check": "artifact",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-python.json",
       "status": "READY",
-      "evidence": "artifacts/release-python.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:python:source",
@@ -2098,9 +1803,9 @@
       "check": "source",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-python.json",
       "status": "READY",
-      "evidence": "artifacts/release-python.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:python:sbom",
@@ -2108,9 +1813,9 @@
       "check": "sbom",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-python.json",
       "status": "READY",
-      "evidence": "artifacts/release-python.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:python:provenance",
@@ -2118,9 +1823,9 @@
       "check": "provenance",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-python.json",
       "status": "READY",
-      "evidence": "artifacts/release-python.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:python:documentation",
@@ -2128,9 +1833,9 @@
       "check": "documentation",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-python.json",
       "status": "READY",
-      "evidence": "artifacts/release-python.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:python:scope",
@@ -2138,9 +1843,9 @@
       "check": "scope",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-python.json",
       "status": "READY",
-      "evidence": "artifacts/release-python.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:python:windows-x86_64:installation",
@@ -2148,10 +1853,10 @@
       "check": "installation",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/python.json",
       "status": "READY",
-      "receipt_fingerprint": "c45bf03ae827be80d233337ffcbcbd42a63fc0b766ed9e6d32a02c28c8b66716",
-      "evidence": "consumers/windows-x86_64/python.json"
+      "authority": "staged",
+      "receipt_fingerprint": "97bf2345473df2234451d796207a3234979095a990a69816071eedad77475cf5"
     },
     {
       "id": "release:python:windows-x86_64:public-api",
@@ -2159,10 +1864,10 @@
       "check": "public-api",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/python.json",
       "status": "READY",
-      "receipt_fingerprint": "c45bf03ae827be80d233337ffcbcbd42a63fc0b766ed9e6d32a02c28c8b66716",
-      "evidence": "consumers/windows-x86_64/python.json"
+      "authority": "staged",
+      "receipt_fingerprint": "97bf2345473df2234451d796207a3234979095a990a69816071eedad77475cf5"
     },
     {
       "id": "release:python:windows-x86_64:product-version",
@@ -2170,10 +1875,10 @@
       "check": "product-version",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/python.json",
       "status": "READY",
-      "receipt_fingerprint": "c45bf03ae827be80d233337ffcbcbd42a63fc0b766ed9e6d32a02c28c8b66716",
-      "evidence": "consumers/windows-x86_64/python.json"
+      "authority": "staged",
+      "receipt_fingerprint": "97bf2345473df2234451d796207a3234979095a990a69816071eedad77475cf5"
     },
     {
       "id": "release:python:windows-x86_64:canonical-compiler",
@@ -2181,10 +1886,10 @@
       "check": "canonical-compiler",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/python.json",
       "status": "READY",
-      "receipt_fingerprint": "c45bf03ae827be80d233337ffcbcbd42a63fc0b766ed9e6d32a02c28c8b66716",
-      "evidence": "consumers/windows-x86_64/python.json"
+      "authority": "staged",
+      "receipt_fingerprint": "97bf2345473df2234451d796207a3234979095a990a69816071eedad77475cf5"
     },
     {
       "id": "release:python:windows-x86_64:native-wasm",
@@ -2192,10 +1897,10 @@
       "check": "native-wasm",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/python.json",
       "status": "READY",
-      "receipt_fingerprint": "c45bf03ae827be80d233337ffcbcbd42a63fc0b766ed9e6d32a02c28c8b66716",
-      "evidence": "consumers/windows-x86_64/python.json"
+      "authority": "staged",
+      "receipt_fingerprint": "97bf2345473df2234451d796207a3234979095a990a69816071eedad77475cf5"
     },
     {
       "id": "release:python:windows-x86_64:target-compatibility",
@@ -2203,10 +1908,10 @@
       "check": "target-compatibility",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/python.json",
       "status": "READY",
-      "receipt_fingerprint": "c45bf03ae827be80d233337ffcbcbd42a63fc0b766ed9e6d32a02c28c8b66716",
-      "evidence": "consumers/windows-x86_64/python.json"
+      "authority": "staged",
+      "receipt_fingerprint": "97bf2345473df2234451d796207a3234979095a990a69816071eedad77475cf5"
     },
     {
       "id": "release:python:windows-x86_64:kernel-rejection",
@@ -2214,10 +1919,10 @@
       "check": "kernel-rejection",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/python.json",
       "status": "READY",
-      "receipt_fingerprint": "c45bf03ae827be80d233337ffcbcbd42a63fc0b766ed9e6d32a02c28c8b66716",
-      "evidence": "consumers/windows-x86_64/python.json"
+      "authority": "staged",
+      "receipt_fingerprint": "97bf2345473df2234451d796207a3234979095a990a69816071eedad77475cf5"
     },
     {
       "id": "release:python:windows-x86_64:isolation",
@@ -2225,10 +1930,10 @@
       "check": "isolation",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/python.json",
       "status": "READY",
-      "receipt_fingerprint": "c45bf03ae827be80d233337ffcbcbd42a63fc0b766ed9e6d32a02c28c8b66716",
-      "evidence": "consumers/windows-x86_64/python.json"
+      "authority": "staged",
+      "receipt_fingerprint": "97bf2345473df2234451d796207a3234979095a990a69816071eedad77475cf5"
     },
     {
       "id": "release:python:linux-x86_64:installation",
@@ -2236,10 +1941,10 @@
       "check": "installation",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/python.json",
       "status": "READY",
-      "receipt_fingerprint": "559d2bc5f34f8b8bae97696aa6363b73211a063399ecb87b260e90c4c3108cc4",
-      "evidence": "consumers/linux-x86_64/python.json"
+      "authority": "staged",
+      "receipt_fingerprint": "932e10f5806baff931376aeb3b0989df9621afb73394295ca0dcd96f1c305fa5"
     },
     {
       "id": "release:python:linux-x86_64:public-api",
@@ -2247,10 +1952,10 @@
       "check": "public-api",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/python.json",
       "status": "READY",
-      "receipt_fingerprint": "559d2bc5f34f8b8bae97696aa6363b73211a063399ecb87b260e90c4c3108cc4",
-      "evidence": "consumers/linux-x86_64/python.json"
+      "authority": "staged",
+      "receipt_fingerprint": "932e10f5806baff931376aeb3b0989df9621afb73394295ca0dcd96f1c305fa5"
     },
     {
       "id": "release:python:linux-x86_64:product-version",
@@ -2258,10 +1963,10 @@
       "check": "product-version",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/python.json",
       "status": "READY",
-      "receipt_fingerprint": "559d2bc5f34f8b8bae97696aa6363b73211a063399ecb87b260e90c4c3108cc4",
-      "evidence": "consumers/linux-x86_64/python.json"
+      "authority": "staged",
+      "receipt_fingerprint": "932e10f5806baff931376aeb3b0989df9621afb73394295ca0dcd96f1c305fa5"
     },
     {
       "id": "release:python:linux-x86_64:canonical-compiler",
@@ -2269,10 +1974,10 @@
       "check": "canonical-compiler",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/python.json",
       "status": "READY",
-      "receipt_fingerprint": "559d2bc5f34f8b8bae97696aa6363b73211a063399ecb87b260e90c4c3108cc4",
-      "evidence": "consumers/linux-x86_64/python.json"
+      "authority": "staged",
+      "receipt_fingerprint": "932e10f5806baff931376aeb3b0989df9621afb73394295ca0dcd96f1c305fa5"
     },
     {
       "id": "release:python:linux-x86_64:native-wasm",
@@ -2280,10 +1985,10 @@
       "check": "native-wasm",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/python.json",
       "status": "READY",
-      "receipt_fingerprint": "559d2bc5f34f8b8bae97696aa6363b73211a063399ecb87b260e90c4c3108cc4",
-      "evidence": "consumers/linux-x86_64/python.json"
+      "authority": "staged",
+      "receipt_fingerprint": "932e10f5806baff931376aeb3b0989df9621afb73394295ca0dcd96f1c305fa5"
     },
     {
       "id": "release:python:linux-x86_64:target-compatibility",
@@ -2291,10 +1996,10 @@
       "check": "target-compatibility",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/python.json",
       "status": "READY",
-      "receipt_fingerprint": "559d2bc5f34f8b8bae97696aa6363b73211a063399ecb87b260e90c4c3108cc4",
-      "evidence": "consumers/linux-x86_64/python.json"
+      "authority": "staged",
+      "receipt_fingerprint": "932e10f5806baff931376aeb3b0989df9621afb73394295ca0dcd96f1c305fa5"
     },
     {
       "id": "release:python:linux-x86_64:kernel-rejection",
@@ -2302,10 +2007,10 @@
       "check": "kernel-rejection",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/python.json",
       "status": "READY",
-      "receipt_fingerprint": "559d2bc5f34f8b8bae97696aa6363b73211a063399ecb87b260e90c4c3108cc4",
-      "evidence": "consumers/linux-x86_64/python.json"
+      "authority": "staged",
+      "receipt_fingerprint": "932e10f5806baff931376aeb3b0989df9621afb73394295ca0dcd96f1c305fa5"
     },
     {
       "id": "release:python:linux-x86_64:isolation",
@@ -2313,10 +2018,10 @@
       "check": "isolation",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/python.json",
       "status": "READY",
-      "receipt_fingerprint": "559d2bc5f34f8b8bae97696aa6363b73211a063399ecb87b260e90c4c3108cc4",
-      "evidence": "consumers/linux-x86_64/python.json"
+      "authority": "staged",
+      "receipt_fingerprint": "932e10f5806baff931376aeb3b0989df9621afb73394295ca0dcd96f1c305fa5"
     },
     {
       "id": "release:r:coordinate",
@@ -2324,9 +2029,9 @@
       "check": "coordinate",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-r.json",
       "status": "READY",
-      "evidence": "artifacts/release-r.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:r:metadata",
@@ -2334,9 +2039,9 @@
       "check": "metadata",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-r.json",
       "status": "READY",
-      "evidence": "artifacts/release-r.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:r:artifact",
@@ -2344,9 +2049,9 @@
       "check": "artifact",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-r.json",
       "status": "READY",
-      "evidence": "artifacts/release-r.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:r:source",
@@ -2354,9 +2059,9 @@
       "check": "source",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-r.json",
       "status": "READY",
-      "evidence": "artifacts/release-r.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:r:sbom",
@@ -2364,9 +2069,9 @@
       "check": "sbom",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-r.json",
       "status": "READY",
-      "evidence": "artifacts/release-r.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:r:provenance",
@@ -2374,9 +2079,9 @@
       "check": "provenance",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-r.json",
       "status": "READY",
-      "evidence": "artifacts/release-r.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:r:documentation",
@@ -2384,9 +2089,9 @@
       "check": "documentation",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-r.json",
       "status": "READY",
-      "evidence": "artifacts/release-r.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:r:scope",
@@ -2394,9 +2099,9 @@
       "check": "scope",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-r.json",
       "status": "READY",
-      "evidence": "artifacts/release-r.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:ruby:coordinate",
@@ -2404,9 +2109,9 @@
       "check": "coordinate",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-ruby.json",
       "status": "READY",
-      "evidence": "artifacts/release-ruby.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:ruby:metadata",
@@ -2414,9 +2119,9 @@
       "check": "metadata",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-ruby.json",
       "status": "READY",
-      "evidence": "artifacts/release-ruby.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:ruby:artifact",
@@ -2424,9 +2129,9 @@
       "check": "artifact",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-ruby.json",
       "status": "READY",
-      "evidence": "artifacts/release-ruby.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:ruby:source",
@@ -2434,9 +2139,9 @@
       "check": "source",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-ruby.json",
       "status": "READY",
-      "evidence": "artifacts/release-ruby.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:ruby:sbom",
@@ -2444,9 +2149,9 @@
       "check": "sbom",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-ruby.json",
       "status": "READY",
-      "evidence": "artifacts/release-ruby.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:ruby:provenance",
@@ -2454,9 +2159,9 @@
       "check": "provenance",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-ruby.json",
       "status": "READY",
-      "evidence": "artifacts/release-ruby.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:ruby:documentation",
@@ -2464,9 +2169,9 @@
       "check": "documentation",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-ruby.json",
       "status": "READY",
-      "evidence": "artifacts/release-ruby.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:ruby:scope",
@@ -2474,9 +2179,9 @@
       "check": "scope",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-ruby.json",
       "status": "READY",
-      "evidence": "artifacts/release-ruby.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:rust:coordinate",
@@ -2484,9 +2189,9 @@
       "check": "coordinate",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-rust.json",
       "status": "READY",
-      "evidence": "artifacts/release-rust.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:rust:metadata",
@@ -2494,9 +2199,9 @@
       "check": "metadata",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-rust.json",
       "status": "READY",
-      "evidence": "artifacts/release-rust.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:rust:artifact",
@@ -2504,9 +2209,9 @@
       "check": "artifact",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-rust.json",
       "status": "READY",
-      "evidence": "artifacts/release-rust.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:rust:source",
@@ -2514,9 +2219,9 @@
       "check": "source",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-rust.json",
       "status": "READY",
-      "evidence": "artifacts/release-rust.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:rust:sbom",
@@ -2524,9 +2229,9 @@
       "check": "sbom",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-rust.json",
       "status": "READY",
-      "evidence": "artifacts/release-rust.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:rust:provenance",
@@ -2534,9 +2239,9 @@
       "check": "provenance",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-rust.json",
       "status": "READY",
-      "evidence": "artifacts/release-rust.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:rust:documentation",
@@ -2544,9 +2249,9 @@
       "check": "documentation",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-rust.json",
       "status": "READY",
-      "evidence": "artifacts/release-rust.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:rust:scope",
@@ -2554,9 +2259,9 @@
       "check": "scope",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-rust.json",
       "status": "READY",
-      "evidence": "artifacts/release-rust.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:rust:windows-x86_64:installation",
@@ -2564,10 +2269,10 @@
       "check": "installation",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/rust.json",
       "status": "READY",
-      "receipt_fingerprint": "441648829c7a6d00e96440ba6522641ae42b78a47a794130bf186f281852cbf3",
-      "evidence": "consumers/windows-x86_64/rust.json"
+      "authority": "staged",
+      "receipt_fingerprint": "01f1ba5834126c0c12c77cf76c5bdebe264d3c9031c75f898589371b6fb026cd"
     },
     {
       "id": "release:rust:windows-x86_64:public-api",
@@ -2575,10 +2280,10 @@
       "check": "public-api",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/rust.json",
       "status": "READY",
-      "receipt_fingerprint": "441648829c7a6d00e96440ba6522641ae42b78a47a794130bf186f281852cbf3",
-      "evidence": "consumers/windows-x86_64/rust.json"
+      "authority": "staged",
+      "receipt_fingerprint": "01f1ba5834126c0c12c77cf76c5bdebe264d3c9031c75f898589371b6fb026cd"
     },
     {
       "id": "release:rust:windows-x86_64:product-version",
@@ -2586,10 +2291,10 @@
       "check": "product-version",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/rust.json",
       "status": "READY",
-      "receipt_fingerprint": "441648829c7a6d00e96440ba6522641ae42b78a47a794130bf186f281852cbf3",
-      "evidence": "consumers/windows-x86_64/rust.json"
+      "authority": "staged",
+      "receipt_fingerprint": "01f1ba5834126c0c12c77cf76c5bdebe264d3c9031c75f898589371b6fb026cd"
     },
     {
       "id": "release:rust:windows-x86_64:canonical-compiler",
@@ -2597,10 +2302,10 @@
       "check": "canonical-compiler",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/rust.json",
       "status": "READY",
-      "receipt_fingerprint": "441648829c7a6d00e96440ba6522641ae42b78a47a794130bf186f281852cbf3",
-      "evidence": "consumers/windows-x86_64/rust.json"
+      "authority": "staged",
+      "receipt_fingerprint": "01f1ba5834126c0c12c77cf76c5bdebe264d3c9031c75f898589371b6fb026cd"
     },
     {
       "id": "release:rust:windows-x86_64:native-wasm",
@@ -2608,10 +2313,10 @@
       "check": "native-wasm",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/rust.json",
       "status": "READY",
-      "receipt_fingerprint": "441648829c7a6d00e96440ba6522641ae42b78a47a794130bf186f281852cbf3",
-      "evidence": "consumers/windows-x86_64/rust.json"
+      "authority": "staged",
+      "receipt_fingerprint": "01f1ba5834126c0c12c77cf76c5bdebe264d3c9031c75f898589371b6fb026cd"
     },
     {
       "id": "release:rust:windows-x86_64:target-compatibility",
@@ -2619,10 +2324,10 @@
       "check": "target-compatibility",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/rust.json",
       "status": "READY",
-      "receipt_fingerprint": "441648829c7a6d00e96440ba6522641ae42b78a47a794130bf186f281852cbf3",
-      "evidence": "consumers/windows-x86_64/rust.json"
+      "authority": "staged",
+      "receipt_fingerprint": "01f1ba5834126c0c12c77cf76c5bdebe264d3c9031c75f898589371b6fb026cd"
     },
     {
       "id": "release:rust:windows-x86_64:kernel-rejection",
@@ -2630,10 +2335,10 @@
       "check": "kernel-rejection",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/rust.json",
       "status": "READY",
-      "receipt_fingerprint": "441648829c7a6d00e96440ba6522641ae42b78a47a794130bf186f281852cbf3",
-      "evidence": "consumers/windows-x86_64/rust.json"
+      "authority": "staged",
+      "receipt_fingerprint": "01f1ba5834126c0c12c77cf76c5bdebe264d3c9031c75f898589371b6fb026cd"
     },
     {
       "id": "release:rust:windows-x86_64:isolation",
@@ -2641,10 +2346,10 @@
       "check": "isolation",
       "platform": "windows-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "windows-x86_64/rust.json",
       "status": "READY",
-      "receipt_fingerprint": "441648829c7a6d00e96440ba6522641ae42b78a47a794130bf186f281852cbf3",
-      "evidence": "consumers/windows-x86_64/rust.json"
+      "authority": "staged",
+      "receipt_fingerprint": "01f1ba5834126c0c12c77cf76c5bdebe264d3c9031c75f898589371b6fb026cd"
     },
     {
       "id": "release:rust:linux-x86_64:installation",
@@ -2652,10 +2357,10 @@
       "check": "installation",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/rust.json",
       "status": "READY",
-      "receipt_fingerprint": "1ac05a7a5425d27b02be0e934738caa60130f1a462b98f949ca2ed7087db9ab3",
-      "evidence": "consumers/linux-x86_64/rust.json"
+      "authority": "staged",
+      "receipt_fingerprint": "381dbd740b9165bfcf72d8d468e2788b8d72b732d313fec55b6a06f3685b86e0"
     },
     {
       "id": "release:rust:linux-x86_64:public-api",
@@ -2663,10 +2368,10 @@
       "check": "public-api",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/rust.json",
       "status": "READY",
-      "receipt_fingerprint": "1ac05a7a5425d27b02be0e934738caa60130f1a462b98f949ca2ed7087db9ab3",
-      "evidence": "consumers/linux-x86_64/rust.json"
+      "authority": "staged",
+      "receipt_fingerprint": "381dbd740b9165bfcf72d8d468e2788b8d72b732d313fec55b6a06f3685b86e0"
     },
     {
       "id": "release:rust:linux-x86_64:product-version",
@@ -2674,10 +2379,10 @@
       "check": "product-version",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/rust.json",
       "status": "READY",
-      "receipt_fingerprint": "1ac05a7a5425d27b02be0e934738caa60130f1a462b98f949ca2ed7087db9ab3",
-      "evidence": "consumers/linux-x86_64/rust.json"
+      "authority": "staged",
+      "receipt_fingerprint": "381dbd740b9165bfcf72d8d468e2788b8d72b732d313fec55b6a06f3685b86e0"
     },
     {
       "id": "release:rust:linux-x86_64:canonical-compiler",
@@ -2685,10 +2390,10 @@
       "check": "canonical-compiler",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/rust.json",
       "status": "READY",
-      "receipt_fingerprint": "1ac05a7a5425d27b02be0e934738caa60130f1a462b98f949ca2ed7087db9ab3",
-      "evidence": "consumers/linux-x86_64/rust.json"
+      "authority": "staged",
+      "receipt_fingerprint": "381dbd740b9165bfcf72d8d468e2788b8d72b732d313fec55b6a06f3685b86e0"
     },
     {
       "id": "release:rust:linux-x86_64:native-wasm",
@@ -2696,10 +2401,10 @@
       "check": "native-wasm",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/rust.json",
       "status": "READY",
-      "receipt_fingerprint": "1ac05a7a5425d27b02be0e934738caa60130f1a462b98f949ca2ed7087db9ab3",
-      "evidence": "consumers/linux-x86_64/rust.json"
+      "authority": "staged",
+      "receipt_fingerprint": "381dbd740b9165bfcf72d8d468e2788b8d72b732d313fec55b6a06f3685b86e0"
     },
     {
       "id": "release:rust:linux-x86_64:target-compatibility",
@@ -2707,10 +2412,10 @@
       "check": "target-compatibility",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/rust.json",
       "status": "READY",
-      "receipt_fingerprint": "1ac05a7a5425d27b02be0e934738caa60130f1a462b98f949ca2ed7087db9ab3",
-      "evidence": "consumers/linux-x86_64/rust.json"
+      "authority": "staged",
+      "receipt_fingerprint": "381dbd740b9165bfcf72d8d468e2788b8d72b732d313fec55b6a06f3685b86e0"
     },
     {
       "id": "release:rust:linux-x86_64:kernel-rejection",
@@ -2718,10 +2423,10 @@
       "check": "kernel-rejection",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/rust.json",
       "status": "READY",
-      "receipt_fingerprint": "1ac05a7a5425d27b02be0e934738caa60130f1a462b98f949ca2ed7087db9ab3",
-      "evidence": "consumers/linux-x86_64/rust.json"
+      "authority": "staged",
+      "receipt_fingerprint": "381dbd740b9165bfcf72d8d468e2788b8d72b732d313fec55b6a06f3685b86e0"
     },
     {
       "id": "release:rust:linux-x86_64:isolation",
@@ -2729,10 +2434,10 @@
       "check": "isolation",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/rust.json",
       "status": "READY",
-      "receipt_fingerprint": "1ac05a7a5425d27b02be0e934738caa60130f1a462b98f949ca2ed7087db9ab3",
-      "evidence": "consumers/linux-x86_64/rust.json"
+      "authority": "staged",
+      "receipt_fingerprint": "381dbd740b9165bfcf72d8d468e2788b8d72b732d313fec55b6a06f3685b86e0"
     },
     {
       "id": "release:swift:coordinate",
@@ -2740,9 +2445,9 @@
       "check": "coordinate",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-swift.json",
       "status": "READY",
-      "evidence": "artifacts/release-swift.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:swift:metadata",
@@ -2750,9 +2455,9 @@
       "check": "metadata",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-swift.json",
       "status": "READY",
-      "evidence": "artifacts/release-swift.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:swift:artifact",
@@ -2760,9 +2465,9 @@
       "check": "artifact",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-swift.json",
       "status": "READY",
-      "evidence": "artifacts/release-swift.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:swift:source",
@@ -2770,9 +2475,9 @@
       "check": "source",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-swift.json",
       "status": "READY",
-      "evidence": "artifacts/release-swift.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:swift:sbom",
@@ -2780,9 +2485,9 @@
       "check": "sbom",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-swift.json",
       "status": "READY",
-      "evidence": "artifacts/release-swift.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:swift:provenance",
@@ -2790,9 +2495,9 @@
       "check": "provenance",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-swift.json",
       "status": "READY",
-      "evidence": "artifacts/release-swift.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:swift:documentation",
@@ -2800,9 +2505,9 @@
       "check": "documentation",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-swift.json",
       "status": "READY",
-      "evidence": "artifacts/release-swift.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:swift:scope",
@@ -2810,9 +2515,9 @@
       "check": "scope",
       "platform": null,
       "tier": "Supported",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-swift.json",
       "status": "READY",
-      "evidence": "artifacts/release-swift.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:swift:linux-x86_64:installation",
@@ -2820,10 +2525,10 @@
       "check": "installation",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/swift.json",
       "status": "READY",
-      "receipt_fingerprint": "0e6fb3ee016bf56bd2d023859344892f320c22876fab6f2e40936454d27afc4f",
-      "evidence": "consumers/linux-x86_64/swift.json"
+      "authority": "staged",
+      "receipt_fingerprint": "40befa5d3ac4e976f2a6141e917abf2e9e9617e2caad7d29ef68b0afa1c4eaa5"
     },
     {
       "id": "release:swift:linux-x86_64:public-api",
@@ -2831,10 +2536,10 @@
       "check": "public-api",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/swift.json",
       "status": "READY",
-      "receipt_fingerprint": "0e6fb3ee016bf56bd2d023859344892f320c22876fab6f2e40936454d27afc4f",
-      "evidence": "consumers/linux-x86_64/swift.json"
+      "authority": "staged",
+      "receipt_fingerprint": "40befa5d3ac4e976f2a6141e917abf2e9e9617e2caad7d29ef68b0afa1c4eaa5"
     },
     {
       "id": "release:swift:linux-x86_64:product-version",
@@ -2842,10 +2547,10 @@
       "check": "product-version",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/swift.json",
       "status": "READY",
-      "receipt_fingerprint": "0e6fb3ee016bf56bd2d023859344892f320c22876fab6f2e40936454d27afc4f",
-      "evidence": "consumers/linux-x86_64/swift.json"
+      "authority": "staged",
+      "receipt_fingerprint": "40befa5d3ac4e976f2a6141e917abf2e9e9617e2caad7d29ef68b0afa1c4eaa5"
     },
     {
       "id": "release:swift:linux-x86_64:canonical-compiler",
@@ -2853,10 +2558,10 @@
       "check": "canonical-compiler",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/swift.json",
       "status": "READY",
-      "receipt_fingerprint": "0e6fb3ee016bf56bd2d023859344892f320c22876fab6f2e40936454d27afc4f",
-      "evidence": "consumers/linux-x86_64/swift.json"
+      "authority": "staged",
+      "receipt_fingerprint": "40befa5d3ac4e976f2a6141e917abf2e9e9617e2caad7d29ef68b0afa1c4eaa5"
     },
     {
       "id": "release:swift:linux-x86_64:native-wasm",
@@ -2864,10 +2569,10 @@
       "check": "native-wasm",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/swift.json",
       "status": "READY",
-      "receipt_fingerprint": "0e6fb3ee016bf56bd2d023859344892f320c22876fab6f2e40936454d27afc4f",
-      "evidence": "consumers/linux-x86_64/swift.json"
+      "authority": "staged",
+      "receipt_fingerprint": "40befa5d3ac4e976f2a6141e917abf2e9e9617e2caad7d29ef68b0afa1c4eaa5"
     },
     {
       "id": "release:swift:linux-x86_64:target-compatibility",
@@ -2875,10 +2580,10 @@
       "check": "target-compatibility",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/swift.json",
       "status": "READY",
-      "receipt_fingerprint": "0e6fb3ee016bf56bd2d023859344892f320c22876fab6f2e40936454d27afc4f",
-      "evidence": "consumers/linux-x86_64/swift.json"
+      "authority": "staged",
+      "receipt_fingerprint": "40befa5d3ac4e976f2a6141e917abf2e9e9617e2caad7d29ef68b0afa1c4eaa5"
     },
     {
       "id": "release:swift:linux-x86_64:kernel-rejection",
@@ -2886,10 +2591,10 @@
       "check": "kernel-rejection",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/swift.json",
       "status": "READY",
-      "receipt_fingerprint": "0e6fb3ee016bf56bd2d023859344892f320c22876fab6f2e40936454d27afc4f",
-      "evidence": "consumers/linux-x86_64/swift.json"
+      "authority": "staged",
+      "receipt_fingerprint": "40befa5d3ac4e976f2a6141e917abf2e9e9617e2caad7d29ef68b0afa1c4eaa5"
     },
     {
       "id": "release:swift:linux-x86_64:isolation",
@@ -2897,10 +2602,10 @@
       "check": "isolation",
       "platform": "linux-x86_64",
       "tier": "Supported",
-      "authority": "staged",
+      "evidence": "linux-x86_64/swift.json",
       "status": "READY",
-      "receipt_fingerprint": "0e6fb3ee016bf56bd2d023859344892f320c22876fab6f2e40936454d27afc4f",
-      "evidence": "consumers/linux-x86_64/swift.json"
+      "authority": "staged",
+      "receipt_fingerprint": "40befa5d3ac4e976f2a6141e917abf2e9e9617e2caad7d29ef68b0afa1c4eaa5"
     },
     {
       "id": "release:typescript:coordinate",
@@ -2908,9 +2613,9 @@
       "check": "coordinate",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-typescript.json",
       "status": "READY",
-      "evidence": "artifacts/release-typescript.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:typescript:metadata",
@@ -2918,9 +2623,9 @@
       "check": "metadata",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-typescript.json",
       "status": "READY",
-      "evidence": "artifacts/release-typescript.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:typescript:artifact",
@@ -2928,9 +2633,9 @@
       "check": "artifact",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-typescript.json",
       "status": "READY",
-      "evidence": "artifacts/release-typescript.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:typescript:source",
@@ -2938,9 +2643,9 @@
       "check": "source",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-typescript.json",
       "status": "READY",
-      "evidence": "artifacts/release-typescript.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:typescript:sbom",
@@ -2948,9 +2653,9 @@
       "check": "sbom",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-typescript.json",
       "status": "READY",
-      "evidence": "artifacts/release-typescript.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:typescript:provenance",
@@ -2958,9 +2663,9 @@
       "check": "provenance",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-typescript.json",
       "status": "READY",
-      "evidence": "artifacts/release-typescript.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:typescript:documentation",
@@ -2968,9 +2673,9 @@
       "check": "documentation",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-typescript.json",
       "status": "READY",
-      "evidence": "artifacts/release-typescript.json"
+      "authority": "synthetic"
     },
     {
       "id": "release:typescript:scope",
@@ -2978,14 +2683,176 @@
       "check": "scope",
       "platform": null,
       "tier": "Preview",
-      "authority": "synthetic",
+      "evidence": "artifacts/release-typescript.json",
       "status": "READY",
-      "evidence": "artifacts/release-typescript.json"
+      "authority": "synthetic"
     }
   ],
-  "transport_projection": {
-    "original_proof_sha256": "cfa44490325eda64f4a107d1b6c6dd7b3e30b56900f6fb85cdbe83f1f238f036",
-    "diagnostic_bytes_preserved": true,
-    "normalization_applied": false
-  }
+  "evidence_files": [
+    {
+      "path": "artifacts/qualification.json",
+      "bytes": 3229,
+      "sha256": "63d60da3d966e1731b6fcad2189f78411a60ca868e19f248f1ce20f86afbc6d5"
+    },
+    {
+      "path": "artifacts/release-c.json",
+      "bytes": 67514,
+      "sha256": "0f2ce5488c4c54a0c194c1a4ca79c317bec65655d05c67468b46bdde68c3d8ac"
+    },
+    {
+      "path": "windows-x86_64/c.json",
+      "bytes": 6187,
+      "sha256": "0ddb491b6fd598d0655592c602616b05a7695c654e0985e32c5f31ea0b8d6b26"
+    },
+    {
+      "path": "linux-x86_64/c.json",
+      "bytes": 5756,
+      "sha256": "6efff1b86291bb86aa85ffb813cca97b5633baef2003fd1f7a9164fa1e8bc667"
+    },
+    {
+      "path": "artifacts/release-cpp.json",
+      "bytes": 17130,
+      "sha256": "b591516f87b6244d88468191dfacace036f5af66d30a9a28a67396122fa836ec"
+    },
+    {
+      "path": "windows-x86_64/cpp.json",
+      "bytes": 5724,
+      "sha256": "8d1f4c952bdf4b70bde01293b3bfdde705f07416b14dc77e17d24f16dd750f97"
+    },
+    {
+      "path": "linux-x86_64/cpp.json",
+      "bytes": 5264,
+      "sha256": "ccd7a3a43a1dffbb3423523423954e530340457239318d72a3e3cdeddf1a086b"
+    },
+    {
+      "path": "artifacts/release-csharp.json",
+      "bytes": 8266,
+      "sha256": "61c5a13460ea9b9ce94c0b629f7b6f72915756dd9c65d04ff834a66786bec9e0"
+    },
+    {
+      "path": "windows-x86_64/csharp.json",
+      "bytes": 4264,
+      "sha256": "0e687f695cadc9a7df4dc6d098cb9f3bb04377d624e0e43b546c9897af6ca6d2"
+    },
+    {
+      "path": "artifacts/release-dart.json",
+      "bytes": 8821,
+      "sha256": "309cfd36c24c6b5d6889b61d5b254e0407b1b5499d8b00afe90d3a763889b67c"
+    },
+    {
+      "path": "linux-x86_64/dart.json",
+      "bytes": 3896,
+      "sha256": "cc083261c9a9c25b31d95326f9043be221b1b11d5d4cd928c30e05a5420c0c9c"
+    },
+    {
+      "path": "artifacts/release-fsharp.json",
+      "bytes": 8314,
+      "sha256": "d5902f5cf817236e1934a1c73eece332b58836afee9b8bb840c9804a0d98b165"
+    },
+    {
+      "path": "windows-x86_64/fsharp.json",
+      "bytes": 4181,
+      "sha256": "639c297b59f0965741737644211f95f1f470669b2d615215890a74a53d1b7d7c"
+    },
+    {
+      "path": "artifacts/release-go.json",
+      "bytes": 63911,
+      "sha256": "a8c02af619973ef40d3251b1bbaa36ba3e27fe23dc97470303f0222ba4178d57"
+    },
+    {
+      "path": "linux-x86_64/go.json",
+      "bytes": 4628,
+      "sha256": "059a6c565e13fbd49741358fe01d65077be15554c5211c80a3217bf316158df2"
+    },
+    {
+      "path": "artifacts/release-java.json",
+      "bytes": 10488,
+      "sha256": "cb285598a2010a4ac9e3f69af4a1ea1785457958f5d523844072fd5e912dca0d"
+    },
+    {
+      "path": "windows-x86_64/java.json",
+      "bytes": 4971,
+      "sha256": "9331d00400731351adfc8fde1119d64dd50953ec940b6bfc1f1eef7661b724e3"
+    },
+    {
+      "path": "artifacts/release-kotlin.json",
+      "bytes": 9155,
+      "sha256": "7fb1e5e79c0e20e722f9c4290c576235584128c93e528cf11dda11785b465ecd"
+    },
+    {
+      "path": "windows-x86_64/kotlin.json",
+      "bytes": 6280,
+      "sha256": "1c321520c9355700026e679cd795d7d6263ed084efe6da9b28fe8f44582c03d5"
+    },
+    {
+      "path": "artifacts/release-lua.json",
+      "bytes": 5143,
+      "sha256": "33cd93992acf87064cd77a1a1f47006c723e6e39bbeddfcd9f37da190be2b854"
+    },
+    {
+      "path": "artifacts/release-perl.json",
+      "bytes": 5054,
+      "sha256": "eecfe7512b2c2731e395ec80c36f89ba62285813dcc5d59745e06823b4258c70"
+    },
+    {
+      "path": "artifacts/release-php.json",
+      "bytes": 61640,
+      "sha256": "3e2cbe4f6fdff8fa78cc52d4615b9a7d8cd3c56c43aa69a3fb29e61352af3d69"
+    },
+    {
+      "path": "artifacts/release-python.json",
+      "bytes": 11785,
+      "sha256": "0d2ff93d9f5a68356b145a206f229dc306cd8cdb3879749bd7779fb474e08356"
+    },
+    {
+      "path": "windows-x86_64/python.json",
+      "bytes": 4329,
+      "sha256": "c9ed08d95448921eba4460b546481baec7d8ed67e4f4440a9dd3df3aab6abfc4"
+    },
+    {
+      "path": "linux-x86_64/python.json",
+      "bytes": 3969,
+      "sha256": "7ec72e078bd4e9fd2de695556c16b5e4a7b3173f6b60a8cfac5187d0bf514460"
+    },
+    {
+      "path": "artifacts/release-r.json",
+      "bytes": 61718,
+      "sha256": "3368cd90f2e3df2ccd72e034517fca98fa933dc308331f63b53f96a5bfcfe0b6"
+    },
+    {
+      "path": "artifacts/release-ruby.json",
+      "bytes": 5101,
+      "sha256": "7c9b9ef5e1d801c87a9ade7c2e13900082150dbd6acb1c00a2ec46d7e069feff"
+    },
+    {
+      "path": "artifacts/release-rust.json",
+      "bytes": 10851,
+      "sha256": "8a214734f6f50e95da2ef4e18ae640ed3f7c7f55dbfdb348990b17f5d159da19"
+    },
+    {
+      "path": "windows-x86_64/rust.json",
+      "bytes": 5047,
+      "sha256": "987690193cee926acc813941882ac674a439f36d9644998c596e64a1046ee43c"
+    },
+    {
+      "path": "linux-x86_64/rust.json",
+      "bytes": 4655,
+      "sha256": "cb6eabcaf56f194e0d9e78b834dac206cdd97dc4a854813bf5880f51b58bc207"
+    },
+    {
+      "path": "artifacts/release-swift.json",
+      "bytes": 64407,
+      "sha256": "54f5d9e3de78bc568d03c4dd70a4fc01da4d7d891034d94e4a59c443551d1b18"
+    },
+    {
+      "path": "linux-x86_64/swift.json",
+      "bytes": 3850,
+      "sha256": "1b14a9dfcb303c6ba2c992ad87608ad2a8e8e37d3ef8e1bc40ee70ea673f5b88"
+    },
+    {
+      "path": "artifacts/release-typescript.json",
+      "bytes": 5368,
+      "sha256": "bbf4eb75f752a49be9550e1a19038f0df26af15e87de395bb614b80ad12385ee"
+    }
+  ]
 }

@@ -5,7 +5,7 @@
             "annotationDate": "1970-01-01T00:00:00Z",
             "annotationType": "OTHER",
             "annotator": "Tool: strling-release-supply-chain",
-            "comment": "{\"id\":\"fsharp-nuget\",\"inputs\":[{\"path\":\"bindings/fsharp/src/STRling.FSharp/STRling.FSharp.fsproj\",\"sha256\":\"45255687a4ac231574fc9adbefc4bdfba96fd95204289d3c79ad5932553dede1\"},{\"path\":\"bindings/fsharp/test/STRling.FSharp.Tests/STRling.FSharp.Tests.fsproj\",\"sha256\":\"11c2a12882322f2ec7e1b5ac483cadbe8e11c912c32fa9f078b2ebd67f0e92b4\"}],\"policy\":{\"ecosystem\":\"nuget\",\"integrity_mode\":\"inventory_only\",\"risk_mode\":\"osv_scan\"},\"resolved_components\":[{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"FSharp.Core\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"9.0.300\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"STRling\",\"reported_license\":\"Apache-2.0\",\"selected_license\":null,\"version\":\"4.0.3\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"Microsoft.NET.Test.Sdk\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"17.12.0\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"xunit\",\"reported_license\":\"Apache-2.0\",\"selected_license\":null,\"version\":\"2.9.2\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"xunit.runner.visualstudio\",\"reported_license\":\"Apache-2.0\",\"selected_license\":null,\"version\":\"2.8.2\"}],\"resolved_without_external\":false,\"risk_evidence_sha256\":\"d3359e83a96eb0ad59aa0b9df5964566df3a8078f139abaf69b44d94a1c4ae81\"}"
+            "comment": "{\"id\":\"fsharp-nuget\",\"inputs\":[{\"path\":\"bindings/fsharp/src/STRling.FSharp/STRling.FSharp.fsproj\",\"sha256\":\"e6692630f4a606471d30c532c671d754bdba3a936a3b5437bd84b0812d7d0bfe\"},{\"path\":\"bindings/fsharp/test/STRling.FSharp.Tests/STRling.FSharp.Tests.fsproj\",\"sha256\":\"11c2a12882322f2ec7e1b5ac483cadbe8e11c912c32fa9f078b2ebd67f0e92b4\"}],\"policy\":{\"ecosystem\":\"nuget\",\"integrity_mode\":\"inventory_only\",\"risk_mode\":\"osv_scan\"},\"resolved_components\":[{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"FSharp.Core\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"9.0.300\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"STRling\",\"reported_license\":\"Apache-2.0\",\"selected_license\":null,\"version\":\"4.0.4\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"Microsoft.NET.Test.Sdk\",\"reported_license\":\"MIT\",\"selected_license\":null,\"version\":\"17.12.0\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"xunit\",\"reported_license\":\"Apache-2.0\",\"selected_license\":null,\"version\":\"2.9.2\"},{\"classification\":\"permitted\",\"disposition_id\":null,\"distribution_scope\":\"distributed-runtime\",\"name\":\"xunit.runner.visualstudio\",\"reported_license\":\"Apache-2.0\",\"selected_license\":null,\"version\":\"2.8.2\"}],\"resolved_without_external\":false,\"risk_evidence_sha256\":\"500fcefe7918c1a09b496f39d65b4793405268a3fe445e6d8f2bd772fec09246\"}"
         }
     ],
     "creationInfo": {
@@ -19,22 +19,22 @@
     "documentDescribes": [
         "SPDXRef-Package"
     ],
-    "documentNamespace": "https://strling.dev/sbom/f#/8664ad2f74721e5221cd56fbbfd9543af202e748a67351839bae7eab0051ee61",
+    "documentNamespace": "https://strling.dev/sbom/f#/f0fec47b3e4c10810e21ce461a209516c69f46770abee6ec210558ed88550122",
     "files": [
         {
             "SPDXID": "SPDXRef-File-1",
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "18ab04769b122d032f7851958d855609fcc6cba4344d6bd99cab5ec6e682ebac"
+                    "checksumValue": "69d580bc4e245e785ef450ab3bdac2816ad0f0401ef20f23edb5f7dc198a3acf"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "5b04be1c90ec9ba3ce9438c206508a29a2d67df6"
+                    "checksumValue": "9c2ef6feeb8ea10d08511e19abf93a114253e181"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/fsharp/src/STRling.FSharp/bin/Release/STRling.FSharp.4.0.3.nupkg!/README.md",
+            "fileName": "bindings/fsharp/src/STRling.FSharp/bin/Release/STRling.FSharp.4.0.4.nupkg!/README.md",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -45,15 +45,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "fea8888f7edacb642e83fb93b6583ce738bca20c1be2f08e18e5833fa9eb91b9"
+                    "checksumValue": "4ba28ac9021135515c7e1c33e59bd6fa7f26354f41e6d437a9573451937f2a07"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "1cd6d36ddf31abc07b66a85563dd15e936ffd0cd"
+                    "checksumValue": "b20d22a98858bfedc318faa8d8f28304b6c6a657"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/fsharp/src/STRling.FSharp/bin/Release/STRling.FSharp.4.0.3.nupkg!/STRling.FSharp.nuspec",
+            "fileName": "bindings/fsharp/src/STRling.FSharp/bin/Release/STRling.FSharp.4.0.4.nupkg!/STRling.FSharp.nuspec",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -72,7 +72,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/fsharp/src/STRling.FSharp/bin/Release/STRling.FSharp.4.0.3.nupkg!/[Content_Types].xml",
+            "fileName": "bindings/fsharp/src/STRling.FSharp/bin/Release/STRling.FSharp.4.0.4.nupkg!/[Content_Types].xml",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -83,15 +83,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "f77fd8dda871a1baac9fb576d50521096705c7ed617a8e71076a2df4ef7557d0"
+                    "checksumValue": "92c6783f3bf1d19aa50883cede7cc4b00192b8ae62515683ffa2dccd6183c1a9"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "ef03d8a2e65e16715f4781954a3f2da9f72fa9ee"
+                    "checksumValue": "070e13a19b2c7fa4ec21f4bb62e6f774fbac2e3d"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/fsharp/src/STRling.FSharp/bin/Release/STRling.FSharp.4.0.3.nupkg!/_rels/.rels",
+            "fileName": "bindings/fsharp/src/STRling.FSharp/bin/Release/STRling.FSharp.4.0.4.nupkg!/_rels/.rels",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -102,15 +102,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "ecc9a33cfe9d0de1ea91ad13702d5252aac2f3510d7b96009f9122e8f9e95a73"
+                    "checksumValue": "1a36a3e3d8dae6587bf7c8ea5069f1da70332a70685795bbeab910e13eca6f5f"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "a41ca0199f0beea8a92653ab4e57f6c614d6c216"
+                    "checksumValue": "bc288bfb2d5fabce54435928af737e3960c53c0e"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/fsharp/src/STRling.FSharp/bin/Release/STRling.FSharp.4.0.3.nupkg!/lib/net9.0/STRling.FSharp.dll",
+            "fileName": "bindings/fsharp/src/STRling.FSharp/bin/Release/STRling.FSharp.4.0.4.nupkg!/lib/net9.0/STRling.FSharp.dll",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -129,7 +129,7 @@
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/fsharp/src/STRling.FSharp/bin/Release/STRling.FSharp.4.0.3.nupkg!/lib/net9.0/STRling.FSharp.xml",
+            "fileName": "bindings/fsharp/src/STRling.FSharp/bin/Release/STRling.FSharp.4.0.4.nupkg!/lib/net9.0/STRling.FSharp.xml",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -140,15 +140,15 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "69156d82e924a333ca1b2041ea55143c232a1e86f6b35b72bc8cb045ea418434"
+                    "checksumValue": "535cbc78ff31a0d22344fa17e79212fa80a161efc48aa7f25796a0d3bb94e77f"
                 },
                 {
                     "algorithm": "SHA1",
-                    "checksumValue": "f5647ea5bdc19de80fae35cd232aca7fc4a134b4"
+                    "checksumValue": "cfec386fadc3303c6a27399d12b3cc1e00e32f18"
                 }
             ],
             "copyrightText": "NOASSERTION",
-            "fileName": "bindings/fsharp/src/STRling.FSharp/bin/Release/STRling.FSharp.4.0.3.nupkg!/package/services/metadata/core-properties/69156d82e924a333ca1b2041ea55143c.psmdcp",
+            "fileName": "bindings/fsharp/src/STRling.FSharp/bin/Release/STRling.FSharp.4.0.4.nupkg!/package/services/metadata/core-properties/535cbc78ff31a0d22344fa17e79212fa.psmdcp",
             "licenseConcluded": "NOASSERTION",
             "licenseInfoInFiles": [
                 "NOASSERTION"
@@ -162,7 +162,7 @@
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "8664ad2f74721e5221cd56fbbfd9543af202e748a67351839bae7eab0051ee61"
+                    "checksumValue": "f0fec47b3e4c10810e21ce461a209516c69f46770abee6ec210558ed88550122"
                 }
             ],
             "copyrightText": "NOASSERTION",
@@ -179,9 +179,9 @@
             "licenseDeclared": "Apache-2.0",
             "name": "STRling.FSharp",
             "packageVerificationCode": {
-                "packageVerificationCodeValue": "96e98033ff400d5143f42d4f54caba05513fd691"
+                "packageVerificationCodeValue": "ee3ec24a4cd98afc59d588cd54fce5ad248d9650"
             },
-            "versionInfo": "4.0.3"
+            "versionInfo": "4.0.4"
         },
         {
             "SPDXID": "SPDXRef-Dependency-1-f3dbe1578f8b",
@@ -209,7 +209,7 @@
             "versionInfo": "9.0.300"
         },
         {
-            "SPDXID": "SPDXRef-Dependency-2-ee8a933e766f",
+            "SPDXID": "SPDXRef-Dependency-2-81889aa7cf6a",
             "annotations": [
                 {
                     "annotationDate": "1970-01-01T00:00:00Z",
@@ -223,7 +223,7 @@
             "externalRefs": [
                 {
                     "referenceCategory": "OTHER",
-                    "referenceLocator": "{\"dependency_root\":\"fsharp-nuget\",\"ecosystem\":\"nuget\",\"name\":\"STRling\",\"version\":\"4.0.3\"}",
+                    "referenceLocator": "{\"dependency_root\":\"fsharp-nuget\",\"ecosystem\":\"nuget\",\"name\":\"STRling\",\"version\":\"4.0.4\"}",
                     "referenceType": "strling-dependency-coordinate"
                 }
             ],
@@ -231,7 +231,7 @@
             "licenseConcluded": "Apache-2.0",
             "licenseDeclared": "Apache-2.0",
             "name": "STRling",
-            "versionInfo": "4.0.3"
+            "versionInfo": "4.0.4"
         },
         {
             "SPDXID": "SPDXRef-Dependency-3-91892588ab6c",
@@ -356,7 +356,7 @@
             "spdxElementId": "SPDXRef-Package"
         },
         {
-            "relatedSpdxElement": "SPDXRef-Dependency-2-ee8a933e766f",
+            "relatedSpdxElement": "SPDXRef-Dependency-2-81889aa7cf6a",
             "relationshipType": "DEPENDS_ON",
             "spdxElementId": "SPDXRef-Package"
         },

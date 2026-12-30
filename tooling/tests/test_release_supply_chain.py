@@ -1178,6 +1178,19 @@ class ReleaseSupplyChainProducerTests(unittest.TestCase):
             )
         self.assertEqual("checksum-document", raised.exception.code)
 
+    def test_fsharp_requires_distinct_equal_length_roots(self) -> None:
+        path = self.first / self.manifest["workflow_policy"]["path"]
+        original = path.read_text(encoding="utf-8")
+        for field in ("path", "working-directory"):
+            for other in (".", ".rebuild"):
+                with self.subTest(field=field, other=other):
+                    edited = original.replace(f"{field}: .primary", f"{field}: {other}")
+                    self.assertNotEqual(edited, original)
+                    path.write_text(edited, encoding="utf-8", newline="\n")
+                    with self.assertRaises(ReleaseSupplyChainError) as raised:
+                        qualify_workflow(self.first, self.manifest)
+                    self.assertEqual("workflow-handoff", raised.exception.code)
+
     def test_workflow_qualification_rejects_missing_exact_handoff(self) -> None:
         path = self.first / self.manifest["workflow_policy"]["path"]
         workflow = path.read_text(encoding="utf-8").replace(

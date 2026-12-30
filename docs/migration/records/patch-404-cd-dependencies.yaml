@@ -1,0 +1,72 @@
+record_version: 2.0.0
+title: Prepare locked dependencies for publication-disabled builds
+status: in_progress
+objective: Exercise the tagged source with the required SDKs and offline dependencies. Preserve all signed artifacts and publisher gates.
+scope:
+    diff:
+        base: f3f99c2a9042f6200d1589f8b2635fc639d33f3f
+        head: working-tree
+    allowed_paths:
+        - docs/migration/records/patch-404-cd-dependencies.yaml
+        - governance/change-control.json
+        - .github/workflows/cd.yml
+        - tooling/release_supply_chain.py
+        - tooling/tests/test_release_supply_chain.py
+    forbidden_paths:
+        - spec/**
+        - bindings/**
+        - .github/workflows/certification-integrity.yml
+        - governance/*trust.json
+        - governance/waivers/**
+        - tests/certification/**
+        - tooling/local_certification_attestation.py
+    expected_files:
+        - docs/migration/records/patch-404-cd-dependencies.yaml
+        - governance/change-control.json
+        - .github/workflows/cd.yml
+        - tooling/release_supply_chain.py
+        - tooling/tests/test_release_supply_chain.py
+    permitted_generated_changes: []
+    expected_generated_outputs: []
+    required_verification_levels:
+        - contract
+        - quality
+    bounded_exemptions: []
+change_classification:
+    semantic_change:
+        level: none
+        evidence: []
+    public_api_change:
+        level: none
+        evidence: []
+        affected_surfaces: []
+    schema_change:
+        level: none
+        evidence: []
+        affected_surfaces: []
+    diagnostic_change:
+        level: none
+        evidence: []
+    target_behavior_change:
+        level: none
+        evidence: []
+    architecture_change:
+        level: none
+        evidence: []
+    generated_output_change:
+        level: none
+        evidence: []
+    documentation_only: false
+    internal_implementation: true
+required_verification:
+    - name: Verify release workflow contract
+      command: python3 -m pytest -q tooling/tests/test_release_supply_chain.py
+      expected_result: Release requirements and guarded publication remain intact.
+checkpoints:
+    - name: Limit changes to uncredentialed dependency preparation
+      status: passed
+      evidence:
+          - check: Compare jobs with the signed source
+            result: passed
+            details: Use separate .primary and .rebuild checkouts for F# because the compiler reserves debug record space from the original path length before path mapping. Validate the checkout identities and both assembly roots. The first and second build commands, capture, consumer checks, certification commands and publication jobs are unchanged.
+commits: []

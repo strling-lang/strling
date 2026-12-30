@@ -1489,8 +1489,23 @@ def qualify_workflow(root: Path, manifest: Mapping[str, object]) -> dict[str, ob
             if step.get("name")
             in {"Assemble first clean source", "Assemble second clean source"}
         ]
+        # F# reserves PE debug data using the unmapped source path length.
+        primary = ".primary" if slug == "fsharp" else "."
+        if slug == "fsharp":
+            checkout_paths = [
+                step["with"].get("path", ".")
+                for step in compile_steps
+                if str(step.get("uses", "")).startswith("actions/checkout@")
+                and step.get("with", {}).get("ref")
+                == "${{ needs.verify-release.outputs.release_ref }}"
+                and step.get("with", {}).get("persist-credentials") is False
+            ]
+            if checkout_paths != [".", primary, ".rebuild"]:
+                raise ReleaseSupplyChainError(
+                    "workflow-handoff", "F# needs distinct equal-length build roots"
+                )
         if assembly != [
-            (".", " ".join(artifact["build_command"])),
+            (primary, " ".join(artifact["build_command"])),
             (".rebuild", " ".join(artifact["build_command"])),
         ]:
             raise ReleaseSupplyChainError(

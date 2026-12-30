@@ -1,5 +1,5 @@
 {
-    "active_task": "docs/migration/records/patch-404-public-verification.yaml",
+    "active_task": "docs/migration/records/patch-404-cd-dependencies.yaml",
     "architecture_rule_registry": "governance/architecture-rules.json",
     "configuration_version": 1,
     "documentation_paths": ["**/*.md", "docs/**"],

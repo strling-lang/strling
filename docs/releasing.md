@@ -105,13 +105,17 @@ python3 -I "$TRUSTED_VERIFIER_ROOT/tooling/local_certification_attestation.py" \
   --release-artifact artifacts/production-certification/<source>/<run>/profile-release.json \
   --evidence release-supply-chain=/absolute/path/to/release-bundle \
   --private-key /secure/path/to/authorized-certifier \
-  --certifier-id strling-local-release-certifier-2026-01 \
+  --certifier-id strling-local-release-certifier-2026-02 \
   --output-dir tests/certification/release-packaging/1.0/current
 python3 -I "$TRUSTED_VERIFIER_ROOT/tooling/local_certification_attestation.py" \
   --repository-root . --trust-root "$TRUSTED_VERIFIER_ROOT" \
   --trust-policy release-certification-trust.json verify \
   --bundle tests/certification/release-packaging/1.0/current
 ```
+
+The active certifier is `strling-local-release-certifier-2026-02` with Ed25519 fingerprint
+`SHA256:F55/9FdAadMAcACdjNzQIxfIQGcosBIxO3x8svuZPmw`. Check the public fingerprint before signing.
+Closed releases retain their original verifier commits and public identities.
 
 The private key is never checked in. Adding or rotating a trusted public key is
 an owner-reviewed governance change. Required evidence remains in the signed

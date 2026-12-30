@@ -6,6 +6,21 @@ import pytest
 from tooling import lab_preview_certification as preview
 
 
+@pytest.mark.parametrize("filename", ["lab-wasm-preview.json", "qualification.json"])
+def test_admission_rejects_changes_to_either_replay(monkeypatch, filename):
+    original = preview.read_json
+
+    def changed(path):
+        data = original(path)
+        if path.name == filename:
+            data.get("artifact", data)["sha256"] = "0" * 64
+        return data
+
+    monkeypatch.setattr(preview, "read_json", changed)
+    with pytest.raises(ValueError, match="original approval|Development replay"):
+        preview.admission(preview.ROOT)
+
+
 @pytest.fixture
 def candidate(tmp_path, monkeypatch):
     inputs = tmp_path / "inputs"

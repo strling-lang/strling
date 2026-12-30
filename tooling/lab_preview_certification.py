@@ -18,6 +18,8 @@ from tooling.release_supply_chain import ReleaseSupplyChainError, _validate_spdx
 ROOT = Path(__file__).resolve().parents[1]
 OPERATION = "certification.lab-wasm-preview"
 RECEIPTS = ("rebuild-1-receipt.json", "rebuild-2-receipt.json")
+RC4_ADMISSION = "00c68ee26d475bb42d1e6b7762b530726bb7c5e3"
+DEVELOPMENT_REPLAY = "06288ce222bb7c5c5e1c8ce4053024aadc79f7e5"
 
 
 def read_json(path: Path) -> dict:
@@ -36,7 +38,30 @@ def require(condition: bool, message: str) -> None:
 
 def admission(root: Path) -> dict:
     entry = read_json(root / "governance/lab-wasm-preview.json")
-    pin = read_json(root / "bindings/lab-wasm/qualification.json")
+
+    def frozen_json(revision: str, path: str) -> dict:
+        return json.loads(
+            subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=root)
+        )
+
+    require(
+        entry == frozen_json(RC4_ADMISSION, "governance/lab-wasm-preview.json"),
+        "RC4 admission differs from the original approval",
+    )
+    # The private development replay can change independently of published RC4.
+    path = "bindings/lab-wasm/qualification.json"
+    pin = frozen_json(entry["source_revision"], path)
+    development = read_json(root / path)
+    require(
+        development == frozen_json(DEVELOPMENT_REPLAY, path)
+        and development.keys() == pin.keys()
+        and all(
+            development[key] == value
+            for key, value in pin.items()
+            if key not in {"bytes", "sha256"}
+        ),
+        "Development replay contract differs from the frozen qualification",
+    )
     require(
         entry["schema_version"] == "1.0.0"
         and entry["scope"] == "browser-compiler-tools-preview"

@@ -10,6 +10,8 @@ scope:
         - docs/migration/records/patch-404-cd-dependencies.yaml
         - governance/change-control.json
         - .github/workflows/cd.yml
+        - tooling/release_supply_chain.py
+        - tooling/tests/test_release_supply_chain.py
     forbidden_paths:
         - spec/**
         - bindings/**
@@ -17,11 +19,13 @@ scope:
         - governance/*trust.json
         - governance/waivers/**
         - tests/certification/**
-        - tooling/**
+        - tooling/local_certification_attestation.py
     expected_files:
         - docs/migration/records/patch-404-cd-dependencies.yaml
         - governance/change-control.json
         - .github/workflows/cd.yml
+        - tooling/release_supply_chain.py
+        - tooling/tests/test_release_supply_chain.py
     permitted_generated_changes: []
     expected_generated_outputs: []
     required_verification_levels:
@@ -64,5 +68,5 @@ checkpoints:
       evidence:
           - check: Compare jobs with the signed source
             result: passed
-            details: Only uncredentialed compile and certification setup and failure diagnostics differ. The first and second build commands, capture, consumer checks, certification commands and publication jobs are unchanged.
+            details: Use separate .primary and .rebuild checkouts for F# because the compiler reserves debug record space from the original path length before path mapping. Validate the checkout identities and both assembly roots. The first and second build commands, capture, consumer checks, certification commands and publication jobs are unchanged.
 commits: []

@@ -1,0 +1,77 @@
+record_version: 2.0.0
+title: Synchronize native package notices and semantic retirement evidence
+status: in_progress
+objective: Reproduce governed projections from the locked crate archive and current active source inventory.
+scope:
+    diff:
+        base: e8253f4956a2f4669f13cf9206c263dcd5a8dd06
+        head: working-tree
+    allowed_paths:
+        - bindings/interop/THIRD_PARTY_NOTICES.txt
+        - docs/migration/records/patch-404-generated-evidence.yaml
+        - governance/change-control.json
+        - tests/architecture/semantic-authority/1.0/evidence.json
+    forbidden_paths:
+        - spec/**
+        - .github/workflows/**
+        - governance/*trust.json
+        - governance/waivers/**
+        - tests/certification/**
+        - tooling/**
+    expected_files:
+        - bindings/interop/THIRD_PARTY_NOTICES.txt
+        - docs/migration/records/patch-404-generated-evidence.yaml
+        - governance/change-control.json
+        - tests/architecture/semantic-authority/1.0/evidence.json
+    permitted_generated_changes:
+        - native-kernel-third-party-notices
+        - semantic-authority-retirement-evidence
+    expected_generated_outputs:
+        - native-kernel-third-party-notices
+        - semantic-authority-retirement-evidence
+    required_verification_levels:
+        - contract
+        - quality
+    bounded_exemptions: []
+change_classification:
+    semantic_change:
+        level: none
+        evidence: []
+    public_api_change:
+        level: none
+        evidence: []
+        affected_surfaces: []
+    schema_change:
+        level: none
+        evidence: []
+        affected_surfaces: []
+    diagnostic_change:
+        level: none
+        evidence: []
+    target_behavior_change:
+        level: none
+        evidence: []
+    architecture_change:
+        level: none
+        evidence: []
+    generated_output_change:
+        level: intentional-correction
+        evidence:
+            - The notice generator verifies the exact new serde_json source archive. Semantic retirement evidence reflects 94 active sources without changing the oracle or scraping counts.
+    documentation_only: false
+    internal_implementation: true
+required_verification:
+    - name: Check native notices
+      command: python3 tooling/release_notices.py --output bindings/interop/THIRD_PARTY_NOTICES.txt --check
+      expected_result: All locked archive identities and license text match.
+    - name: Verify semantic authority
+      command: python3 -m tooling.semantic_authority --check --json
+      expected_result: The current source inventory reproduces without historical data becoming active.
+checkpoints:
+    - name: Reproduce both artifacts
+      status: passed
+      evidence:
+          - check: Inspect output differences
+            result: passed
+            details: Only the serde_json version, archive hash and license paths changed in the notices. Only source count and fingerprint changed in semantic evidence.
+commits: []

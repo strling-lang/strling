@@ -106,7 +106,7 @@
             "id": "semantic-scraping-absent",
             "status": "passed",
             "details": {
-                "active_source_count": 93,
+                "active_source_count": 94,
                 "stdout_or_test_name_authority": []
             }
         }
@@ -120,5 +120,5 @@
         "active_generated_oracle_count": 0,
         "semantic_scraping_count": 0
     },
-    "fingerprint": "sha256:aad59b2438056dc65a887941f89635e0b711565836f2f9b63c73972197a24b0d"
+    "fingerprint": "sha256:9eccda7e9b53f029b789aaf69ae715efd326ed0cbe3dfeef0dcb96c6f9e2f1d3"
 }
